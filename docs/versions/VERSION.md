@@ -1,3 +1,3 @@
-# Version 0.2.2
+# Version 0.2.3
 
-The site remains a dependency-free static website. This patch updates the hero logo and applies the approved proposed background artwork while retaining the LND visual language.
+The site remains a dependency-free static website. This patch makes pages load faster, improves keyboard and accessibility support, finishes the project page layout, and adds a 404 page and link previews.

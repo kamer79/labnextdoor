@@ -3,3 +3,4 @@
   .hero { grid-template-columns:1fr; min-height:auto; padding-top:5rem; overflow:visible; }.hero-mark { order:-1; padding:1.5rem 0 0; }.hero-mark img { width:min(310px,78vw); max-width:100%; }.cards { grid-template-columns:repeat(2,1fr); }.section { padding-top:4rem; }.download-grid { grid-template-columns:repeat(2,1fr); }
 }
 @media (max-width: 520px) { .cards,.download-grid { grid-template-columns:1fr; }.feature { display:block; }.feature-stat { margin-top:1rem; } footer { flex-direction:column; gap:.4rem; }.hero h1 { font-size:clamp(2.7rem,18vw,4.7rem); }.hero-mark { padding-top:1rem; }.hero-mark img { width:min(260px,82vw); } }
+.site-header nav.page-nav { display:flex; position:static; flex-direction:row; padding:0; background:none; border:0; }

@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.2.3 — Speed, accessibility & project pages — 2026-12-05
+- Added web-sized copies of the logo, header icon, favicon and hero background in `assets/optimized/` (page images ~4 MB → ~120 KB). The approved original files are unchanged and kept.
+- Added a skip-to-content link, visible keyboard focus, Escape-to-close for the mobile menu, and an active-section highlight in the menu.
+- Reduced-motion users no longer get card hover movement or smooth scrolling, and the "click a circuit path" hint is hidden for them (the pulse does not run).
+- The hint says "Tap" on touch screens.
+- Replaced the three dead `#` download links with an honest "Coming soon" label.
+- Gave project pages the site header, footer, favicon, circuit background, description and status label.
+- Added a 404 page, link-preview (Open Graph) tags, canonical links, and project pages in `sitemap.xml`.
+- Removed the duplicate, unused uppercase `CSS/` folder (it clashes with `css/` on Windows and macOS).
+
 ## v0.2.2 — Update hero logo and proposed circuit background — 2026-09-18
 - Applied the approved `LND-2D Logo with Navy Blue Backround.png` as the hero artwork.
 - Applied the approved `proposed background.jpg` as the hero background without modifying either asset.

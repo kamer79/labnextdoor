@@ -1,3 +1,21 @@
 .card, .download { transition: transform .2s ease, border-color .2s ease, background .2s ease; }
 .card:hover, .download:hover { transform: translateY(-4px); border-color: var(--orange); background: rgba(28,63,110,.45); }
 .card a span { display:inline-block; transition: transform .2s ease; }.card a:hover span { transform: translate(3px,-3px); }
+
+/* v0.2.3 — accessibility & polish */
+.skip-link { position:absolute; left:1rem; top:-3rem; z-index:10; padding:.6rem 1rem; background:var(--orange); color:var(--mid); font-weight:700; text-decoration:none; }
+.skip-link:focus { top:1rem; }
+a:focus-visible, button:focus-visible { outline:2px solid var(--orange); outline-offset:3px; }
+main:focus, section:focus { outline:none; }
+.download .soon { margin-top:1rem; color:var(--slate); font-weight:700; }
+nav a[aria-current="true"] { color:var(--orange); }
+.page-header { display:flex; align-items:center; justify-content:space-between; }
+.page-body { min-height:60vh; }
+.page-body h1 { font-size:clamp(2.4rem,6vw,4.5rem); line-height:1; letter-spacing:-.04em; margin:.5rem 0 1rem; }
+.page-body .feature { margin-top:2rem; display:block; }
+.page-body .status { display:inline-block; margin-top:.5rem; padding:.2rem .6rem; border:1px solid var(--line); color:var(--blue); font-size:.75rem; letter-spacing:.1em; text-transform:uppercase; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior:auto; }
+  .card, .download, .card a span { transition:none; }
+  .card:hover, .download:hover { transform:none; }
+}
