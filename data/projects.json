@@ -29,7 +29,9 @@
     "slug": "esp32-sensor-node",
     "title": "ESP32 Sensor Nodes",
     "category": "IoT",
-    "status": "in progress"
+    "status": "in progress",
+    "nodes": 7,
+    "built": 1
   },
   {
     "slug": "local-ai-infrastructure",

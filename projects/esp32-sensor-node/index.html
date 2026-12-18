@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ESP32 Sensor Nodes — Lab Next Door</title>
-  <meta name="description" content="ESP32 sensor nodes for presence, light and environmental sensing — a Lab Next Door IoT build.">
+  <meta name="description" content="A family of ESP32 and ESP8266 nodes for presence, air quality, displays and mesh radio, mostly running ESPHome and reporting to Home Assistant.">
   <meta name="theme-color" content="#0D1B2A">
   <link rel="canonical" href="https://kamer79.github.io/labnextdoor/projects/esp32-sensor-node/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Lab Next Door">
   <meta property="og:title" content="ESP32 Sensor Nodes — Lab Next Door">
-  <meta property="og:description" content="ESP32 sensor nodes for presence, light and environmental sensing — a Lab Next Door IoT build.">
+  <meta property="og:description" content="A family of ESP32 and ESP8266 nodes for presence, air quality, displays and mesh radio, mostly running ESPHome and reporting to Home Assistant.">
   <meta property="og:url" content="https://kamer79.github.io/labnextdoor/projects/esp32-sensor-node/">
   <meta property="og:image" content="https://kamer79.github.io/labnextdoor/assets/optimized/social-card.jpg">
   <meta property="og:image:width" content="1200">
@@ -37,11 +37,40 @@
   <main id="main" class="section section-wrap page-body">
     <p class="eyebrow">IOT</p>
     <h1>ESP32 Sensor Nodes</h1>
-    <p class="lead">Presence, light and environmental sensing — documented from wiring to firmware.</p>
-    <span class="status">In progress</span>
-    <div class="feature"><p>Project files and build notes will be added as the node moves from breadboard to enclosure.</p></div>
+    <p class="lead">A growing family of small Wi-Fi boards around the house: presence, air quality, light, a desk status screen and an off-grid mesh radio. Most run ESPHome and report straight to Home Assistant.</p>
+    <span class="status">7 nodes · 1 built · the rest on the bench</span>
+    <section class="feature"><h3>The common recipe</h3><ul>
+      <li><strong>Boards:</strong> ESP32 (WROOM and S3) for new builds; ESP8266 boards for the early ones</li>
+      <li><strong>Firmware:</strong> mostly ESPHome; Meshtastic for the mesh radio</li>
+      <li><strong>Home Assistant:</strong> ESPHome nodes connect to it over the local network</li>
+      <li><strong>Enclosures:</strong> 3D-printed cases planned as nodes leave the bench</li></ul></section>
+    <h2 class="group-title">The nodes</h2>
+    <div class="lessons">
+      <article class="lesson node"><span class="tag">Built</span><h3>MiniBot Desktop Assistant</h3>
+        <dl><dt>Board</dt><dd>ESP32 dev board</dd><dt>Sensors</dt><dd>0.96-inch OLED display</dd><dt>Software</dt><dd>ESPHome</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
+        <p class="lesson-learned">A desk status screen rather than a sensor node: it cycles through the weather, 3D printer status and Spoolman filament levels, all pulled from Home Assistant.</p></article>
+      <article class="lesson node"><span class="tag">Documented</span><h3>Air Quality &amp; Smoke Node</h3>
+        <dl><dt>Board</dt><dd>ESP32</dd><dt>Sensors</dt><dd>SGP30 (TVOC and eCO2) over I2C on GPIO 21/22 · MQ-2 smoke and gas · DHT11/DHT22 temperature and humidity</dd><dt>Software</dt><dd>ESPHome</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
+        <p class="lesson-learned">Build guide and wiring written up. The MQ-2’s heater gets its own 5 V supply rather than power from the board.</p></article>
+      <article class="lesson node"><span class="tag">Documented</span><h3>mmWave Presence &amp; Light Node</h3>
+        <dl><dt>Board</dt><dd>ESP32</dd><dt>Sensors</dt><dd>HLK-LD2410 24 GHz mmWave radar (UART on GPIO 17/16) · BH1750 ambient light</dd><dt>Software</dt><dd>ESPHome</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
+        <p class="lesson-learned">Reports room presence and light level, because mmWave radar can also detect people who are sitting still.</p></article>
+      <article class="lesson node"><span class="tag">Prototyping</span><h3>Presence &amp; Environment Node</h3>
+        <dl><dt>Board</dt><dd>ESP32 WROOM, D1 Mini and NodeMCU (ESP8266)</dd><dt>Sensors</dt><dd>Ai-Thinker Rd-04 10 GHz radar · RCWL-0516 microwave presence · DHT11/DHT22 · passive buzzer · I2S audio experiments</dd><dt>Software</dt><dd>ESPHome</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
+        <p class="lesson-learned">Breadboard prototypes with radar presence sensors, temperature and sound.</p></article>
+      <article class="lesson node"><span class="tag">Planning</span><h3>LoRa Mesh Node</h3>
+        <dl><dt>Board</dt><dd>ESP32 with a LoRa module</dd><dt>Sensors</dt><dd>LoRa radio · 18650 battery with TP4056 charger, power switch and voltage regulator</dd><dt>Software</dt><dd>Meshtastic (browser flasher)</dd><dt>Home Assistant</dt><dd>No — a standalone off-grid mesh node</dd></dl>
+        <p class="lesson-learned">Wiring guide drawn up; a 3D-printed enclosure is planned.</p></article>
+      <article class="lesson node"><span class="tag">Earlier builds</span><h3>Earlier ESP8266 Nodes</h3>
+        <dl><dt>Board</dt><dd>ESP8266 · NodeMCU Lolin · D1 Mini · ESP-01S</dd><dt>Sensors</dt><dd>DHT11/DHT22 temperature and humidity</dd><dt>Software</dt><dd>ESPHome, Tasmota, MQTT and Blynk</dd><dt>Home Assistant</dt><dd>Yes, via ESPHome or MQTT</dd></dl>
+        <p class="lesson-learned">Where it started. These builds taught the power and logic-level lessons on the Lessons page.</p></article>
+      <article class="lesson node"><span class="tag">Design stage</span><h3>TinyML Vibration Monitor</h3>
+        <dl><dt>Board</dt><dd>ESP32-S3 DevKitC-1</dd><dt>Sensors</dt><dd>MPU6050 or ADXL345 accelerometer (proposed)</dd><dt>Software</dt><dd>ESP-DSP with a small autoencoder/MLP model · FreeRTOS · MQTT</dd><dt>Home Assistant</dt><dd>Planned, via MQTT</dd></dl>
+        <p class="lesson-learned">An idea for predictive maintenance: learn a machine’s normal vibration and flag anything unusual. Not built yet.</p></article>
+    </div>
+    <section class="feature"><h3>What went wrong</h3><p>The useful failures from these builds (power, boot pins, logic levels and more) are on the <a href="../../notes/index.html#esp32-electronics">Lessons learned</a> page.</p></section>
   </main>
-  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.7</span></footer>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.8</span></footer>
   <script src="../../js/circuit-background.js"></script>
 </body>
 </html>
