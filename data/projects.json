@@ -45,5 +45,11 @@
     "title": "Local AI & Infrastructure",
     "category": "Homelab",
     "status": "running"
+  },
+  {
+    "slug": "home-automation",
+    "title": "Home Automation",
+    "category": "Smart Home",
+    "status": "running"
   }
 ]

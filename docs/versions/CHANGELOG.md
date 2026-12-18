@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.2.11 — Home Automation page — 2026-12-18
+- New Home Automation page built from confirmed project notes: what feeds Home Assistant, what reads from it, and how Lab Doctor uses it for phone alerts. The Smart Home card now links to it.
+- Local AI & Infrastructure page: Home Assistant is no longer listed as running on the cluster, which wasn't confirmed; it now appears under "Alongside it".
+
 ## v0.2.10 — 3D printing: KlipperScreen controller — 2026-12-18
 - New project page: KlipperScreen Remote Controller (Raspberry Pi 3B touchscreen for a Klipper 3D printer). General information only; no network addresses.
 - The 3D Printing card is now a real project and has moved to "Built & running".
