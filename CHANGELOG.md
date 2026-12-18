@@ -1,6 +1,9 @@
 # Lab Next Door Website — Version History
 
-## v0.2.10 — Bluetooth proxy details — 2026-12-18
+## v0.2.10 — 3D printing: KlipperScreen controller — 2026-12-18
+- New project page: KlipperScreen Remote Controller (Raspberry Pi 3B touchscreen for a Klipper 3D printer). General information only; no network addresses.
+- The 3D Printing card is now a real project and has moved to "Built & running".
+- Five 3D printing lessons added to the Lessons page (26 in total); the home page counter is updated.
 - ESP32 page: the Bluetooth proxy is confirmed as ESPHome on an ESP32 dev board, in a 3D-printed case.
 
 ## v0.2.9 — Local AI & Infrastructure page, Bluetooth proxy — 2026-12-18

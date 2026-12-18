@@ -38,8 +38,8 @@
     <p class="eyebrow">LAB NOTES</p>
     <h1>Break it.<br><span class="accent">Lessons learned.</span></h1>
     <p class="lead">Real failures from building the lab — what broke, why, the fix, and what it taught me. New lessons get added each time a problem is solved.</p>
-    <span class="status">21 lessons so far</span>
-    <p class="jump"><a href="#networking">Networking (3)</a> · <a href="#linux-ssh">Linux &amp; SSH (4)</a> · <a href="#proxmox">Proxmox (4)</a> · <a href="#alerts-smart-home">Alerts &amp; smart home (2)</a> · <a href="#esp32-electronics">ESP32 &amp; electronics (7)</a> · <a href="#apps">Apps (1)</a></p>
+    <span class="status">26 lessons so far</span>
+    <p class="jump"><a href="#networking">Networking (3)</a> · <a href="#linux-ssh">Linux &amp; SSH (4)</a> · <a href="#proxmox">Proxmox (4)</a> · <a href="#alerts-smart-home">Alerts &amp; smart home (2)</a> · <a href="#esp32-electronics">ESP32 &amp; electronics (7)</a> · <a href="#printing-3d">3D printing (5)</a> · <a href="#apps">Apps (1)</a></p>
     <h2 class="group-title" id="networking">Networking</h2>
     <div class="lessons">
       <article class="lesson"><span class="tag">Lab Doctor</span><h3>Downloads crawled while the network looked fine</h3>
@@ -114,6 +114,24 @@
       <article class="lesson"><span class="tag">ESP8266 nodes</span><h3>5 V signals on 3.3 V inputs</h3>
         <dl><dt>The problem</dt><dd>Signals from 5 V parts can damage the board’s 3.3 V inputs.</dd><dt>The fix</dt><dd>Use a voltage divider to bring the signal down to 3.3 V.</dd></dl>
         <p class="lesson-learned"><strong>Lesson:</strong> Check the voltage of every signal before you connect it.</p></article>
+    </div>
+    <h2 class="group-title" id="printing-3d">3D printing</h2>
+    <div class="lessons">
+      <article class="lesson"><span class="tag">KlipperScreen</span><h3>Random freezes and screen glitches on the Pi</h3>
+        <dl><dt>The problem</dt><dd>The Raspberry Pi 3B showed random instability and screen glitches.</dd><dt>The fix</dt><dd>A reliable, good-quality power supply. Undervoltage was the main cause.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> When a Raspberry Pi acts randomly, suspect the power supply first.</p></article>
+      <article class="lesson"><span class="tag">KlipperScreen</span><h3>The screen wouldn’t reconnect after an update</h3>
+        <dl><dt>The problem</dt><dd>After updating Fluidd components (such as the display connector), or after a frozen screen, the screen often didn’t reconnect cleanly.</dd><dt>The fix</dt><dd>Do a full host reboot from Fluidd’s power menu.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> After an update, restart the whole host, not just the service.</p></article>
+      <article class="lesson"><span class="tag">Printer firmware</span><h3>Printer and screen unresponsive after an update</h3>
+        <dl><dt>The problem</dt><dd>A version mismatch between the host and the printer’s controller board (MCU), shown as a <code>STEPPER_STEP_BOTH_EDGE</code> warning, left the printer and screen unresponsive.</dd><dt>The fix</dt><dd>Flash the matching <code>.bin</code> firmware from an SD card, and confirm the file was renamed to <code>.cur</code>, which shows the flash happened.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> Update host and MCU firmware together; a half-update can stop the whole printer.</p></article>
+      <article class="lesson"><span class="tag">KlipperScreen</span><h3>Manual installs that half-worked</h3>
+        <dl><dt>The problem</dt><dd>Manual KlipperScreen installs ended up incomplete: missing git packages or Python version conflicts.</dd><dt>The fix</dt><dd>Install or repair it with KIAUH, then still check the dependencies.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> Use the installer made for the job, then verify it actually finished.</p></article>
+      <article class="lesson"><span class="tag">KlipperScreen</span><h3>“Can’t connect” and timeout errors</h3>
+        <dl><dt>The problem</dt><dd>KlipperScreen failed to connect, or showed protocol and timeout errors.</dd><dt>The fix</dt><dd>Check the chain in order: Moonraker is reachable, the printer’s config files are accessible, fan and LED macros are set up in Fluidd, and the printer’s network address hasn’t changed.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> Work through the connection chain step by step instead of reinstalling.</p></article>
     </div>
     <h2 class="group-title" id="apps">Apps</h2>
     <div class="lessons">

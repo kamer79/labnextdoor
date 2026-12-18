@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KlipperScreen Remote Controller — Lab Next Door</title>
+  <meta name="description" content="A standalone Raspberry Pi touchscreen that controls a Klipper 3D printer over Wi-Fi, with the lessons learned keeping it running.">
+  <meta name="theme-color" content="#0D1B2A">
+  <link rel="canonical" href="https://kamer79.github.io/labnextdoor/projects/klipperscreen-controller/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lab Next Door">
+  <meta property="og:title" content="KlipperScreen Remote Controller — Lab Next Door">
+  <meta property="og:description" content="A standalone Raspberry Pi touchscreen that controls a Klipper 3D printer over Wi-Fi, with the lessons learned keeping it running.">
+  <meta property="og:url" content="https://kamer79.github.io/labnextdoor/projects/klipperscreen-controller/">
+  <meta property="og:image" content="https://kamer79.github.io/labnextdoor/assets/optimized/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Lab Next Door puzzle logo with the tagline Build it. Break it. Fix it. Share it.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/optimized/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../assets/optimized/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="circuitField" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="Lab Next Door home">
+      <img src="../../assets/optimized/lnd-header-logo.webp" alt="" width="44" height="44">
+      <span><strong>LAB NEXT DOOR</strong><small>Still Figuring It Out</small></span>
+    </a>
+    <nav class="page-nav" aria-label="Main navigation"><a href="../../#projects">← All projects</a></nav>
+  </header>
+  <main id="main" class="section section-wrap page-body">
+    <p class="eyebrow">3D PRINTING</p>
+    <h1>KlipperScreen Remote Controller</h1>
+    <p class="lead">A standalone touchscreen for the 3D printer: a Raspberry Pi running KlipperScreen that controls the printer over Wi-Fi.</p>
+    <span class="status">Working since April 2026</span>
+    <section class="feature"><h3>The build</h3><ul><li><strong>Controller:</strong> Raspberry Pi 3B with a 5-inch touchscreen, in its own enclosure</li><li><strong>Software:</strong> KlipperScreen, a touch interface for Klipper printers</li><li><strong>Printer:</strong> Elegoo Neptune 4 Pro running OpenNept4une, a Klipper-based firmware for the Neptune 4 series</li><li><strong>Connection:</strong> Wi-Fi, through the printer’s Moonraker API</li></ul></section>
+    <section class="feature"><h3>The printing stack around it</h3><ul><li><strong>Fluidd:</strong> web interface for the printer</li><li><strong>Moonraker:</strong> the API that KlipperScreen and Fluidd talk to</li><li><strong>Spoolman:</strong> filament spool tracking, also shown on the <a href="../esp32-sensor-node/index.html">MiniBot</a> desk display</li><li><strong>Obico:</strong> remote monitoring</li></ul></section>
+    <section class="feature"><h3>Why standalone</h3><p>The controller is deliberately kept separate from the homelab and the MiniBot desk assistant. When it misbehaves, it can be fixed on its own, without touching anything else.</p></section>
+    <section class="feature"><h3>What went wrong</h3><p>Power, firmware mismatches, installs and timeouts: the troubleshooting lessons are on the <a href="../../notes/index.html#printing-3d">Lessons learned</a> page.</p></section>
+  </main>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.10</span></footer>
+  <script src="../../js/circuit-background.js"></script>
+</body>
+</html>
