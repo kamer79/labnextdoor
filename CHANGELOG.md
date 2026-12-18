@@ -1,5 +1,11 @@
 # Lab Next Door Website — Version History
 
+## v0.2.8 — ESP32 nodes and finishing touches — 2026-12-18
+- The ESP32 Sensor Nodes page now lists seven real nodes (board, sensors, software, Home Assistant, and an honest status from "Built" to "Design stage"), replacing the one-line placeholder.
+- Seven ESP32 and electronics lessons added to the Lessons page (21 in total); the home page counter is updated.
+- Downloads hidden (section and menu link) until there are real files; the folder is kept.
+- The Smart Home card links to its lessons, and the 3D Printing card shows "Coming soon".
+
 ## v0.2.7 — YouTube channel — 2026-12-18
 - The Watch section now links to the YouTube channel @Lab.Nextdoor instead of a "coming soon" placeholder.
 - Every page footer has YouTube and Facebook links.

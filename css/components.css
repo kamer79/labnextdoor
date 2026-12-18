@@ -62,3 +62,4 @@ nav a[aria-current="true"] { color:var(--orange); }
 .video-link:hover .play { transform:scale(1.08); }
 .play { transition:transform .2s ease; }
 .footer-links a { color:var(--off); text-decoration:none; } .footer-links a:hover { color:var(--orange); }
+.card .card-soon { margin-top:auto; color:var(--slate); font-weight:700; font-size:.8rem; letter-spacing:.1em; text-transform:uppercase; }

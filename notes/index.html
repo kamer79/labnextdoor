@@ -38,8 +38,8 @@
     <p class="eyebrow">LAB NOTES</p>
     <h1>Break it.<br><span class="accent">Lessons learned.</span></h1>
     <p class="lead">Real failures from building the lab — what broke, why, the fix, and what it taught me. New lessons get added each time a problem is solved.</p>
-    <span class="status">14 lessons so far</span>
-    <p class="jump"><a href="#networking">Networking (3)</a> · <a href="#linux-ssh">Linux &amp; SSH (4)</a> · <a href="#proxmox">Proxmox (4)</a> · <a href="#alerts-smart-home">Alerts &amp; smart home (2)</a> · <a href="#apps">Apps (1)</a></p>
+    <span class="status">21 lessons so far</span>
+    <p class="jump"><a href="#networking">Networking (3)</a> · <a href="#linux-ssh">Linux &amp; SSH (4)</a> · <a href="#proxmox">Proxmox (4)</a> · <a href="#alerts-smart-home">Alerts &amp; smart home (2)</a> · <a href="#esp32-electronics">ESP32 &amp; electronics (7)</a> · <a href="#apps">Apps (1)</a></p>
     <h2 class="group-title" id="networking">Networking</h2>
     <div class="lessons">
       <article class="lesson"><span class="tag">Lab Doctor</span><h3>Downloads crawled while the network looked fine</h3>
@@ -91,6 +91,30 @@
         <dl><dt>What broke</dt><dd>Alerts stopped arriving on the phone with no error anywhere.</dd><dt>Why</dt><dd>Home Assistant had changed address, or the phone’s alert channel had been set to “Gentle.”</dd><dt>The fix</dt><dd>Reserve Home Assistant’s address on the router, and check the phone’s channel settings. A Telegram fallback now covers Home Assistant being down.</dd></dl>
         <p class="lesson-learned"><strong>Lesson:</strong> An alert system needs its own backup path — and fixed addresses for the things it depends on.</p></article>
     </div>
+    <h2 class="group-title" id="esp32-electronics">ESP32 &amp; electronics</h2>
+    <div class="lessons">
+      <article class="lesson"><span class="tag">MiniBot</span><h3>The display config didn’t match the screen</h3>
+        <dl><dt>The problem</dt><dd>The desk display was first set up as a 1.3-inch OLED, but the module on the bench was a 0.96-inch one.</dd><dt>The fix</dt><dd>The config and the enclosure plan were corrected to 0.96-inch, so the display driver and layout match the real part.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> Check the actual part on the bench before writing the config or designing the case.</p></article>
+      <article class="lesson"><span class="tag">Air quality node</span><h3>The smoke sensor wants more power than the board can give</h3>
+        <dl><dt>The problem</dt><dd>The MQ-2 gas sensor’s heater draws more current than an ESP32 board’s pin can safely supply.</dd><dt>The fix</dt><dd>Power the MQ-2 from a separate 5 V supply or module, not from the board.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> Check a sensor’s current draw before you power it from the board.</p></article>
+      <article class="lesson"><span class="tag">Sensor nodes</span><h3>Boards that won’t boot or flash</h3>
+        <dl><dt>The problem</dt><dd>Sensor data lines on some ESP32 pins can stop the board from booting or flashing.</dd><dt>The fix</dt><dd>Keep sensor lines off the ESP32’s boot (“strapping”) pins.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> Check the pinout for boot pins before you wire, not after it refuses to start.</p></article>
+      <article class="lesson"><span class="tag">Presence node</span><h3>The buzzer didn’t play the right tone</h3>
+        <dl><dt>The problem</dt><dd>A passive buzzer didn’t produce the intended tone.</dd><dt>The fix</dt><dd>Drive it from a properly configured hardware PWM output.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> A passive buzzer is a tiny speaker, not a beeper: it needs a tone signal to play.</p></article>
+      <article class="lesson"><span class="tag">mmWave node</span><h3>A radar sensor that stays silent</h3>
+        <dl><dt>The problem</dt><dd>The LD2410 radar gives no readings if its serial wires aren’t crossed.</dd><dt>The fix</dt><dd>Cross them: the board’s TX goes to the radar’s RX and the board’s RX to the radar’s TX (GPIO 17 and 16 here).</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> When a serial sensor stays silent, check TX/RX first.</p></article>
+      <article class="lesson"><span class="tag">ESP8266 nodes</span><h3>ESP-01S boards browning out on Wi-Fi</h3>
+        <dl><dt>The problem</dt><dd>ESP-01S modules browned out and reset during Wi-Fi power spikes.</dd><dt>The fix</dt><dd>Add a 470–1000 µF capacitor across the module’s power supply.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> Wi-Fi draws power in bursts. Small boards need a capacitor to ride them out.</p></article>
+      <article class="lesson"><span class="tag">ESP8266 nodes</span><h3>5 V signals on 3.3 V inputs</h3>
+        <dl><dt>The problem</dt><dd>Signals from 5 V parts can damage the board’s 3.3 V inputs.</dd><dt>The fix</dt><dd>Use a voltage divider to bring the signal down to 3.3 V.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> Check the voltage of every signal before you connect it.</p></article>
+    </div>
     <h2 class="group-title" id="apps">Apps</h2>
     <div class="lessons">
       <article class="lesson"><span class="tag">MakerMind</span><h3>On-device AI was too slow on a phone</h3>
@@ -98,7 +122,7 @@
         <p class="lesson-learned"><strong>Lesson:</strong> Test on the real device early. What works on a desktop can be unusable on a phone.</p></article>
     </div>
   </main>
-  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.7</span></footer>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.8</span></footer>
   <script src="../js/circuit-background.js"></script>
 </body>
 </html>
