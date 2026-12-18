@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.4 — New projects: Lab Doctor, MakerMind, MakerMind NoteAI — 2026-12-18
+- Split the Projects section into "Built & running" and "On the bench".
+- Added project cards and pages for Lab Doctor (v0.9.9), MakerMind (v2.0.0-alpha1) and MakerMind NoteAI (v0.2.0), written from each project's own README and changelog.
+- Lab Doctor's page describes it in general terms only (no addresses, host names or private setup details) because its source stays private until v1.0.
+- Added the new pages to `sitemap.xml` and `data/projects.json`.
+
 ## v0.2.3 — Speed, accessibility & project pages — 2026-12-05
 - Added web-sized copies of the logo, header icon, favicon and hero background in `assets/optimized/` (page images ~4 MB → ~120 KB). The approved original files are unchanged and kept.
 - Added a skip-to-content link, visible keyboard focus, Escape-to-close for the mobile menu, and an active-section highlight in the menu.

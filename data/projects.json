@@ -1,4 +1,38 @@
 [
-  {"slug":"esp32-sensor-node","title":"ESP32 Sensor Nodes","category":"IoT","status":"in progress"},
-  {"slug":"local-ai-infrastructure","title":"Local AI & Infrastructure","category":"Homelab","status":"exploring"}
+  {
+    "slug": "lab-doctor",
+    "title": "Lab Doctor",
+    "category": "Homelab",
+    "status": "running",
+    "version": "0.9.9",
+    "source": "private until v1.0"
+  },
+  {
+    "slug": "makermind",
+    "title": "MakerMind",
+    "category": "Maker tools",
+    "status": "alpha",
+    "version": "2.0.0-alpha1",
+    "source": "https://github.com/kamer79/makermind"
+  },
+  {
+    "slug": "makermind-noteai",
+    "title": "MakerMind NoteAI",
+    "category": "Maker tools",
+    "status": "released",
+    "version": "0.2.0",
+    "source": "https://github.com/kamer79/MakerMind-NoteAI"
+  },
+  {
+    "slug": "esp32-sensor-node",
+    "title": "ESP32 Sensor Nodes",
+    "category": "IoT",
+    "status": "in progress"
+  },
+  {
+    "slug": "local-ai-infrastructure",
+    "title": "Local AI & Infrastructure",
+    "category": "Homelab",
+    "status": "exploring"
+  }
 ]

@@ -19,3 +19,14 @@ nav a[aria-current="true"] { color:var(--orange); }
   .card, .download, .card a span { transition:none; }
   .card:hover, .download:hover { transform:none; }
 }
+
+/* v0.2.4 — project groups & detail pages */
+.group-title { margin:2.5rem 0 1rem; color:var(--slate); font-size:.75rem; letter-spacing:.16em; text-transform:uppercase; }
+.section-head + .group-title { margin-top:0; }
+.cards-3 { grid-template-columns:repeat(3,1fr); }
+.card-meta { display:block; margin:-.2rem 0 1rem; color:var(--blue); font-size:.75rem; letter-spacing:.06em; }
+.page-body .feature h3 { font-size:1.3rem; margin:0 0 .6rem; }
+.page-body .feature ul { margin:.4rem 0 0; padding-left:1.2rem; color:#b5c1ce; }
+.page-body .feature li { margin:.35rem 0; }
+.page-body .feature li strong { color:var(--off); }
+.page-body .feature + .feature { margin-top:1rem; }
