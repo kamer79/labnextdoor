@@ -13,7 +13,8 @@
     "category": "Maker tools",
     "status": "alpha",
     "version": "2.0.0-alpha1",
-    "source": "https://github.com/kamer79/makermind"
+    "source": "https://github.com/kamer79/makermind",
+    "app": "https://kamer79.github.io/makermind/"
   },
   {
     "slug": "makermind-noteai",
@@ -21,7 +22,8 @@
     "category": "Maker tools",
     "status": "released",
     "version": "0.2.0",
-    "source": "https://github.com/kamer79/MakerMind-NoteAI"
+    "source": "https://github.com/kamer79/MakerMind-NoteAI",
+    "app": "https://kamer79.github.io/MakerMind-NoteAI/"
   },
   {
     "slug": "esp32-sensor-node",
