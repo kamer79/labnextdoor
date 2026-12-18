@@ -52,3 +52,13 @@ nav a[aria-current="true"] { color:var(--orange); }
 @media (max-width: 800px) { .lessons { grid-template-columns:1fr; } }
 @media (max-width: 520px) { .lesson dl { grid-template-columns:1fr; gap:.1rem; } .lesson dd { margin-bottom:.5rem; } }
 .page-body h2.group-title { font-size:.85rem; line-height:1.4; margin:3rem 0 1rem; color:var(--slate); letter-spacing:.16em; }
+
+/* v0.2.7 — YouTube channel link */
+.video-link { text-decoration:none; color:var(--off); gap:.4rem; align-content:center; transition:border-color .2s ease, background .2s ease; }
+.video-link:hover { border-color:var(--orange); background:rgba(28,63,110,.45); }
+.video-link strong { font-size:1.3rem; margin-top:.6rem; }
+.video-link .handle { color:var(--slate); font-size:.9rem; }
+.video-link .video-cta { color:var(--orange); font-weight:700; margin-top:.4rem; }
+.video-link:hover .play { transform:scale(1.08); }
+.play { transition:transform .2s ease; }
+.footer-links a { color:var(--off); text-decoration:none; } .footer-links a:hover { color:var(--orange); }
