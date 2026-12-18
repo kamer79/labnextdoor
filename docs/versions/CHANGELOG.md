@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.6 — Better link previews — 2026-12-18
+- New wide link-preview image (1200 × 630) with the logo, tagline and topics, replacing the small square icon that Facebook cropped and blurred.
+- Browser-tab and phone home-screen icons rebuilt from the clean logo. The old ones came from `favicon.jpg`, a design-sheet image with a white background and a printed "FAVICON / APP ICON (512 × 512)" label, which also showed up in WhatsApp and Facebook previews.
+- The Lessons page and every project page now have their own link-preview title, description and image.
+
 ## v0.2.5 — Break it: lessons learned — 2026-12-18
 - New Lab Notes page (`notes/`) with 14 real lessons learned, grouped by Networking, Linux & SSH, Proxmox, Alerts & smart home and Apps. Each one lists what broke, why, the fix and the lesson.
 - Lessons come from Lab Doctor's "Troubleshooting (real cases)" guide and roadmap and from the MakerMind changelog. Addresses, user names and machine names were removed.
