@@ -1,3 +1,3 @@
-# Version 0.2.2
+# Version 0.2.4
 
-The site remains a dependency-free static website. This patch updates the hero logo and applies the approved proposed background artwork while retaining the LND visual language.
+The site remains a dependency-free static website. This update adds the Lab Doctor, MakerMind and MakerMind NoteAI projects, and groups projects into "Built & running" and "On the bench".

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab Doctor — Lab Next Door</title>
+  <meta name="description" content="Lab Doctor — a troubleshooting tool for a Proxmox homelab: spots known failures, explains them in plain language and alerts your phone.">
+  <meta name="theme-color" content="#0D1B2A">
+  <link rel="canonical" href="https://kamer79.github.io/labnextdoor/projects/lab-doctor/">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/optimized/favicon-32.png">
+  <link rel="apple-touch-icon" href="../../assets/optimized/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="circuitField" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="Lab Next Door home">
+      <img src="../../assets/optimized/lnd-header-logo.webp" alt="" width="44" height="44">
+      <span><strong>LAB NEXT DOOR</strong><small>Still Figuring It Out</small></span>
+    </a>
+    <nav class="page-nav" aria-label="Main navigation"><a href="../../#projects">← All projects</a></nav>
+  </header>
+  <main id="main" class="section section-wrap page-body">
+    <p class="eyebrow">HOMELAB</p>
+    <h1>Lab Doctor</h1>
+    <p class="lead">A troubleshooting tool for a Proxmox homelab. It spots known failures, explains them in plain language with the known fix, and alerts your phone.</p>
+    <span class="status">v0.9.9 · running in the lab</span>
+    <section class="feature"><h3>What it checks</h3><p>Every 5 minutes:</p><ul><li><strong>Cluster &amp; nodes</strong> — quorum, nodes online, disks, guests that should be running, resource pressure</li><li><strong>Storage &amp; backups</strong> — storage availability, last backup age and result, network shares</li><li><strong>Network</strong> — packet loss, a test download (catches a dead internet line), DNS and ad-blocker answers</li><li><strong>Self-hosted apps</strong> — media, photo and AI services answer, plus their own health pages</li></ul><p>Every 6 hours it also compares installed versions with the latest releases.</p></section>
+    <section class="feature"><h3>How it tells you</h3><ul><li>Phone alerts through Home Assistant — critical ones ring even on silent</li><li>A Telegram fallback when Home Assistant itself is down</li><li>An outside heartbeat that notices if power or internet is cut</li><li>Debounced: a problem must last two checks before you are told</li></ul></section>
+    <section class="feature"><h3>Safety first</h3><p>Its checks only look. It changes something only when you approve it — like starting a stopped guest with one click — and every approved action is written to an audit log. Passwords and keys are scrubbed from everything it shows, including the “Generate prompt” report you can paste into an outside AI for a second opinion.</p></section>
+    <section class="feature"><h3>Built with</h3><p>Python 3 standard library only — nothing extra to install. Runs as a small service on a mini PC next to the cluster.</p></section>
+    <section class="feature"><h3>What’s next</h3><p>On the roadmap: splitting the code into modules with automated tests, HTTPS, a service dependency map and grouped incidents. The plan is to publish it as open source (MIT) at v1.0 once it works as a generic, setup-wizard tool.</p></section>
+  </main>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span>v0.2.4</span></footer>
+  <script src="../../js/circuit-background.js"></script>
+</body>
+</html>
