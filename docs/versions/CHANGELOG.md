@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.9 — Local AI & Infrastructure page, Bluetooth proxy — 2026-12-18
+- The Local AI & Infrastructure page now describes the real lab: the 4-node Proxmox cluster and its tie-breaker machine, storage, self-hosted services, Lab Doctor, and the local-first AI experiments. Sourced from Lab Doctor's README and design document; addresses, host names and download tools left out.
+- ESP32 page: added the working Bluetooth proxy for Home Assistant (8 nodes, 2 built).
+- The quorum lesson now includes what the design document records: quorum was lost twice while the node agents force-killed hung mount checks.
+- Home page card texts updated.
+
 ## v0.2.8 — ESP32 nodes and finishing touches — 2026-12-18
 - The ESP32 Sensor Nodes page now lists seven real nodes (board, sensors, software, Home Assistant, and an honest status from "Built" to "Design stage"), replacing the one-line placeholder.
 - Seven ESP32 and electronics lessons added to the Lessons page (21 in total); the home page counter is updated.

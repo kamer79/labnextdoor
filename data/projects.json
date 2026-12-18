@@ -30,13 +30,13 @@
     "title": "ESP32 Sensor Nodes",
     "category": "IoT",
     "status": "in progress",
-    "nodes": 7,
-    "built": 1
+    "nodes": 8,
+    "built": 2
   },
   {
     "slug": "local-ai-infrastructure",
     "title": "Local AI & Infrastructure",
     "category": "Homelab",
-    "status": "exploring"
+    "status": "running"
   }
 ]

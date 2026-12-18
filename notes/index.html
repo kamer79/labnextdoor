@@ -79,7 +79,7 @@
         <dl><dt>What broke</dt><dd>A storage showed as unavailable on some nodes but fine on others.</dd><dt>Why</dt><dd>The folder was mounted on one node, but the storage was defined for all of them.</dd><dt>The fix</dt><dd>In Datacenter → Storage → Edit → Nodes, select only the nodes that actually mount it.</dd></dl>
         <p class="lesson-learned"><strong>Lesson:</strong> Tell Proxmox the truth about where storage lives, or it will keep reporting false alarms.</p></article>
       <article class="lesson"><span class="tag">Lab Doctor</span><h3>The cluster lost quorum after new agents were added</h3>
-        <dl><dt>What broke</dt><dd>On 16 Dec 2026 the cluster lost quorum, shortly after small reporter agents had been added to every node.</dd><dt>Why</dt><dd>Not fully confirmed. The new reporters were the most recent change, so they were the first suspect.</dd><dt>The fix</dt><dd>The reporters were paused. The next version will be lighter (no forced kills, a longer interval) and tested on one node first.</dd></dl>
+        <dl><dt>What broke</dt><dd>The cluster lost quorum twice on 16 Dec 2026 while new reporter agents ran on every node. At the same moment, the kernel log showed the agents force-killing mount checks that had hung.</dd><dt>Why</dt><dd>Not proven, but the timing matched: monitoring that runs on the nodes can hurt the cluster it watches.</dd><dt>The fix</dt><dd>The reporters were paused. The next version will be lighter (no forced kills, a longer interval) and tested on one node first.</dd></dl>
         <p class="lesson-learned"><strong>Lesson:</strong> Roll out anything new to one node first, and pause the latest change before you start digging.</p></article>
     </div>
     <h2 class="group-title" id="alerts-smart-home">Alerts &amp; smart home</h2>
@@ -122,7 +122,7 @@
         <p class="lesson-learned"><strong>Lesson:</strong> Test on the real device early. What works on a desktop can be unusable on a phone.</p></article>
     </div>
   </main>
-  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.8</span></footer>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.9</span></footer>
   <script src="../js/circuit-background.js"></script>
 </body>
 </html>
