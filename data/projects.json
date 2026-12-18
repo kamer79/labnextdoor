@@ -26,6 +26,13 @@
     "app": "https://kamer79.github.io/MakerMind-NoteAI/"
   },
   {
+    "slug": "klipperscreen-controller",
+    "title": "KlipperScreen Remote Controller",
+    "category": "3D Printing",
+    "status": "running",
+    "since": "2026-04"
+  },
+  {
     "slug": "esp32-sensor-node",
     "title": "ESP32 Sensor Nodes",
     "category": "IoT",

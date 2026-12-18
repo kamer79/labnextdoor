@@ -1,5 +1,11 @@
 # Lab Next Door Website — Version History
 
+## v0.2.10 — 3D printing: KlipperScreen controller — 2026-12-18
+- New project page: KlipperScreen Remote Controller (Raspberry Pi 3B touchscreen for a Klipper 3D printer). General information only; no network addresses.
+- The 3D Printing card is now a real project and has moved to "Built & running".
+- Five 3D printing lessons added to the Lessons page (26 in total); the home page counter is updated.
+- ESP32 page: the Bluetooth proxy is confirmed as ESPHome on an ESP32 dev board, in a 3D-printed case.
+
 ## v0.2.9 — Local AI & Infrastructure page, Bluetooth proxy — 2026-12-18
 - The Local AI & Infrastructure page now describes the real lab: the 4-node Proxmox cluster and its tie-breaker machine, storage, self-hosted services, Lab Doctor, and the local-first AI experiments. Sourced from Lab Doctor's README and design document; addresses, host names and download tools left out.
 - ESP32 page: added the working Bluetooth proxy for Home Assistant (8 nodes, 2 built).
