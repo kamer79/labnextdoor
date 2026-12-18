@@ -1,3 +1,3 @@
-# Version 0.2.9
+# Version 0.2.10
 
-The site remains a dependency-free static website. This update fills in the Local AI & Infrastructure page and adds the ESP32 Bluetooth proxy.
+The site remains a dependency-free static website. This patch confirms the ESP32 Bluetooth proxy details.

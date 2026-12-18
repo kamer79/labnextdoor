@@ -1,5 +1,8 @@
 # Lab Next Door Website — Version History
 
+## v0.2.10 — Bluetooth proxy details — 2026-12-18
+- ESP32 page: the Bluetooth proxy is confirmed as ESPHome on an ESP32 dev board, in a 3D-printed case.
+
 ## v0.2.9 — Local AI & Infrastructure page, Bluetooth proxy — 2026-12-18
 - The Local AI & Infrastructure page now describes the real lab: the 4-node Proxmox cluster and its tie-breaker machine, storage, self-hosted services, Lab Doctor, and the local-first AI experiments. Sourced from Lab Doctor's README and design document; addresses, host names and download tools left out.
 - ESP32 page: added the working Bluetooth proxy for Home Assistant (8 nodes, 2 built).

@@ -43,11 +43,11 @@
       <li><strong>Boards:</strong> ESP32 (WROOM and S3) for new builds; ESP8266 boards for the early ones</li>
       <li><strong>Firmware:</strong> mostly ESPHome; Meshtastic for the mesh radio</li>
       <li><strong>Home Assistant:</strong> ESPHome nodes connect to it over the local network</li>
-      <li><strong>Enclosures:</strong> 3D-printed cases planned as nodes leave the bench</li></ul></section>
+      <li><strong>Enclosures:</strong> 3D-printed cases as nodes leave the bench (the Bluetooth proxy already has one)</li></ul></section>
     <h2 class="group-title">The nodes</h2>
     <div class="lessons">
       <article class="lesson node"><span class="tag">Running</span><h3>Bluetooth Proxy for Home Assistant</h3>
-        <dl><dt>Board</dt><dd>ESP32</dd><dt>Sensors</dt><dd>The ESP32’s built-in Bluetooth radio</dd><dt>Software</dt><dd>Bluetooth proxy firmware for Home Assistant</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
+        <dl><dt>Board</dt><dd>ESP32 dev board, in a 3D-printed case</dd><dt>Sensors</dt><dd>The ESP32’s built-in Bluetooth radio</dd><dt>Software</dt><dd>ESPHome (Bluetooth proxy)</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
         <p class="lesson-learned">Working in the house now. It listens for Bluetooth devices and passes them to Home Assistant over Wi-Fi, so Bluetooth gadgets far from the server can still be seen.</p></article>
       <article class="lesson node"><span class="tag">Built</span><h3>MiniBot Desktop Assistant</h3>
         <dl><dt>Board</dt><dd>ESP32 dev board</dd><dt>Sensors</dt><dd>0.96-inch OLED display</dd><dt>Software</dt><dd>ESPHome</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
@@ -73,7 +73,7 @@
     </div>
     <section class="feature"><h3>What went wrong</h3><p>The useful failures from these builds (power, boot pins, logic levels and more) are on the <a href="../../notes/index.html#esp32-electronics">Lessons learned</a> page.</p></section>
   </main>
-  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.9</span></footer>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.10</span></footer>
   <script src="../../js/circuit-background.js"></script>
 </body>
 </html>
