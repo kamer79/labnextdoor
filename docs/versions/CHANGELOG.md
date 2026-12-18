@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.5 — Break it: lessons learned — 2026-12-18
+- New Lab Notes page (`notes/`) with 14 real lessons learned, grouped by Networking, Linux & SSH, Proxmox, Alerts & smart home and Apps. Each one lists what broke, why, the fix and the lesson.
+- Lessons come from Lab Doctor's "Troubleshooting (real cases)" guide and roadmap and from the MakerMind changelog. Addresses, user names and machine names were removed.
+- The home page's unsupported "24+ build notes" figure is replaced with "14 lessons learned" and a "Read the lessons" button.
+- The hero's "Break it." now links to the lessons page.
+
 ## v0.2.4 — New projects: Lab Doctor, MakerMind, MakerMind NoteAI — 2026-12-18
 - Split the Projects section into "Built & running" and "On the bench".
 - Added project cards and pages for Lab Doctor (v0.9.9), MakerMind (v2.0.0-alpha1) and MakerMind NoteAI (v0.2.0), written from each project's own README and changelog.

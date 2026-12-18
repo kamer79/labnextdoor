@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Break it — Lessons learned — Lab Next Door</title>
+  <meta name="description" content="Real failures from building a homelab, smart home and maker projects — what broke, why, the fix and the lesson.">
+  <meta name="theme-color" content="#0D1B2A">
+  <link rel="canonical" href="https://kamer79.github.io/labnextdoor/notes/">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/optimized/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/optimized/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="circuitField" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="../" aria-label="Lab Next Door home">
+      <img src="../assets/optimized/lnd-header-logo.webp" alt="" width="44" height="44">
+      <span><strong>LAB NEXT DOOR</strong><small>Still Figuring It Out</small></span>
+    </a>
+    <nav class="page-nav" aria-label="Main navigation"><a href="../#notes">← Back to the lab</a></nav>
+  </header>
+  <main id="main" class="section section-wrap page-body">
+    <p class="eyebrow">LAB NOTES</p>
+    <h1>Break it.<br><span class="accent">Lessons learned.</span></h1>
+    <p class="lead">Real failures from building the lab — what broke, why, the fix, and what it taught me. New lessons get added each time a problem is solved.</p>
+    <span class="status">14 lessons so far</span>
+    <p class="jump"><a href="#networking">Networking (3)</a> · <a href="#linux-ssh">Linux &amp; SSH (4)</a> · <a href="#proxmox">Proxmox (4)</a> · <a href="#alerts-smart-home">Alerts &amp; smart home (2)</a> · <a href="#apps">Apps (1)</a></p>
+    <h2 class="group-title" id="networking">Networking</h2>
+    <div class="lessons">
+      <article class="lesson"><span class="tag">Lab Doctor</span><h3>Downloads crawled while the network looked fine</h3>
+        <dl><dt>What broke</dt><dd>Downloads ran at about 2.5 KB/s with a six-hour estimate, yet every link light and status page said the network was up.</dd><dt>Why</dt><dd>One internet line on a dual-WAN load-balancing router was dead but was still being given part of the traffic.</dd><dt>The fix</dt><dd>Disable the dead line, or turn on the router’s online detection so it stops using a line that fails.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> “Link up” does not mean “internet works.” Test real throughput. Lab Doctor now runs a test download for exactly this.</p></article>
+      <article class="lesson"><span class="tag">Lab Doctor</span><h3>System updates failed with 404 and certificate errors</h3>
+        <dl><dt>What broke</dt><dd><code>apt update</code> returned 404s and certificate errors from an unfamiliar address.</dd><dt>Why</dt><dd>The router’s DNS answered with the wrong address.</dd><dt>The fix</dt><dd>Point the machine at a public resolver such as 1.1.1.1 or 9.9.9.9.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> When updates fail with certificate errors, suspect DNS first. Lab Doctor now compares the router’s DNS answers with Cloudflare’s every 5 minutes.</p></article>
+      <article class="lesson"><span class="tag">Lab Doctor</span><h3>SSH timed out on the home network</h3>
+        <dl><dt>What broke</dt><dd>SSH from the PC timed out; ping was slow (40–2000 ms) and lost packets. A traceroute showed a <code>100.x.x.x</code> first hop.</dd><dt>Why</dt><dd>Tailscale was routing local traffic through a subnet router over the internet — even at home.</dd><dt>The fix</dt><dd>In the Tailscale tray icon, untick “Use Tailscale subnets” while at home, and tick it again when away.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> A VPN can quietly hijack local traffic. A three-hop traceroute shows the real path in seconds.</p></article>
+    </div>
+    <h2 class="group-title" id="linux-ssh">Linux &amp; SSH</h2>
+    <div class="lessons">
+      <article class="lesson"><span class="tag">Lab Doctor</span><h3>The SSH key was “added” but still asked for a password</h3>
+        <dl><dt>What broke</dt><dd>After adding the key, SSH still asked for a password, and the server’s <code>authorized_keys</code> file was 0 bytes.</dd><dt>Why</dt><dd>The command was typed into a window already logged in to the server, where the PC’s key file doesn’t exist.</dd><dt>The fix</dt><dd>Type <code>exit</code> until the prompt shows the PC again, then repeat the step.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> Read the prompt before you type. It tells you which machine you are on.</p></article>
+      <article class="lesson"><span class="tag">Lab Doctor</span><h3>“No installation candidate” on a fresh Debian install</h3>
+        <dl><dt>What broke</dt><dd><code>apt install openssh-server</code> said the package had no installation candidate.</dd><dt>Why</dt><dd>Skipping software selection in the installer left the system with no Debian mirror configured.</dd><dt>The fix</dt><dd>Write the package sources by hand, then run <code>apt update</code>.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> A minimal install can be too minimal. Check the package sources first.</p></article>
+      <article class="lesson"><span class="tag">Lab Doctor</span><h3>“Command not found” for poweroff</h3>
+        <dl><dt>What broke</dt><dd><code>su -c poweroff</code> answered “command not found.”</dd><dt>Why</dt><dd>Plain <code>su</code> keeps the normal user’s command path, which lacks system commands.</dd><dt>The fix</dt><dd>Use <code>su - -c poweroff</code> (note the extra <code>-</code>).</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> One dash changes the whole environment. Small flags matter.</p></article>
+      <article class="lesson"><span class="tag">Lab Doctor</span><h3>The service stopped whenever nobody was logged in</h3>
+        <dl><dt>What broke</dt><dd>Lab Doctor stopped running after logging out of the machine.</dd><dt>Why</dt><dd>Linux user services stop at logout by default.</dd><dt>The fix</dt><dd>Enable lingering for that user: <code>loginctl enable-linger &lt;user&gt;</code>.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> A service that “works when I’m watching” isn’t done. Test it after you log out.</p></article>
+    </div>
+    <h2 class="group-title" id="proxmox">Proxmox</h2>
+    <div class="lessons">
+      <article class="lesson"><span class="tag">Lab Doctor</span><h3>Proxmox refused a token that was correct</h3>
+        <dl><dt>What broke</dt><dd>Lab Doctor reported “Proxmox refused the token (HTTP 401).”</dd><dt>Why</dt><dd>The secret had been pasted twice — 72 characters instead of 36.</dd><dt>The fix</dt><dd>Store it again. The setup script now detects a double paste. (A 403 instead of a 401 means a missing permission.)</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> Check the length of what you paste — and make tools catch the mistake for you.</p></article>
+      <article class="lesson"><span class="tag">Lab Doctor</span><h3>QDevice setup looped on “Host key verification failed”</h3>
+        <dl><dt>What broke</dt><dd>Adding the cluster’s extra vote (QDevice) kept failing with a host key error.</dd><dt>Why</dt><dd>A node’s SSH didn’t trust the other nodes’ keys under the name being used.</dd><dt>The fix</dt><dd>Connect once to each node using the cluster’s own known-hosts file, or run the commands from each node’s web shell.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> Cluster SSH trust is per name. A key trusted by IP isn’t trusted by host name.</p></article>
+      <article class="lesson"><span class="tag">Lab Doctor</span><h3>Storage “not available” on some nodes only</h3>
+        <dl><dt>What broke</dt><dd>A storage showed as unavailable on some nodes but fine on others.</dd><dt>Why</dt><dd>The folder was mounted on one node, but the storage was defined for all of them.</dd><dt>The fix</dt><dd>In Datacenter → Storage → Edit → Nodes, select only the nodes that actually mount it.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> Tell Proxmox the truth about where storage lives, or it will keep reporting false alarms.</p></article>
+      <article class="lesson"><span class="tag">Lab Doctor</span><h3>The cluster lost quorum after new agents were added</h3>
+        <dl><dt>What broke</dt><dd>On 16 Dec 2026 the cluster lost quorum, shortly after small reporter agents had been added to every node.</dd><dt>Why</dt><dd>Not fully confirmed. The new reporters were the most recent change, so they were the first suspect.</dd><dt>The fix</dt><dd>The reporters were paused. The next version will be lighter (no forced kills, a longer interval) and tested on one node first.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> Roll out anything new to one node first, and pause the latest change before you start digging.</p></article>
+    </div>
+    <h2 class="group-title" id="alerts-smart-home">Alerts &amp; smart home</h2>
+    <div class="lessons">
+      <article class="lesson"><span class="tag">Lab Doctor</span><h3>The Telegram bot never received the message</h3>
+        <dl><dt>What broke</dt><dd>The Telegram test failed with “no chat yet,” although “hi” had been sent to the bot.</dd><dt>Why</dt><dd>The message went to a different bot with the same display name. Only the <strong>@username</strong> is unique.</dd><dt>The fix</dt><dd>Search for the exact @username from BotFather, send “hi” again, and delete any extra bots.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> Names lie; IDs don’t. Always use the unique identifier.</p></article>
+      <article class="lesson"><span class="tag">Lab Doctor</span><h3>Phone alerts silently stopped</h3>
+        <dl><dt>What broke</dt><dd>Alerts stopped arriving on the phone with no error anywhere.</dd><dt>Why</dt><dd>Home Assistant had changed address, or the phone’s alert channel had been set to “Gentle.”</dd><dt>The fix</dt><dd>Reserve Home Assistant’s address on the router, and check the phone’s channel settings. A Telegram fallback now covers Home Assistant being down.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> An alert system needs its own backup path — and fixed addresses for the things it depends on.</p></article>
+    </div>
+    <h2 class="group-title" id="apps">Apps</h2>
+    <div class="lessons">
+      <article class="lesson"><span class="tag">MakerMind</span><h3>On-device AI was too slow on a phone</h3>
+        <dl><dt>What broke</dt><dd>MakerMind’s built-in AI model, which ran inside the browser, was slow and gave poor results on mobile.</dd><dt>Why</dt><dd>A small model running inside a phone’s browser isn’t strong enough for useful project plans.</dd><dt>The fix</dt><dd>It was removed and replaced with a choice of online AI engines, including free options that need no account.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> Test on the real device early. What works on a desktop can be unusable on a phone.</p></article>
+    </div>
+  </main>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span>v0.2.5</span></footer>
+  <script src="../js/circuit-background.js"></script>
+</body>
+</html>
