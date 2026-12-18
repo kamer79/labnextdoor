@@ -2,7 +2,7 @@
 
 ## v0.2.7 — YouTube channel — 2026-12-18
 - The Watch section now links to the YouTube channel @Lab.Nextdoor instead of a "coming soon" placeholder.
-- Every page footer has a YouTube link.
+- Every page footer has YouTube and Facebook links.
 - Header logo rebuilt from the circle only. The source image (`lnd-circle-3d.jpg`) is a design sheet with a printed "CIRCLE LOGO (3D) – DARK BACKGROUND" label.
 
 ## v0.2.6 — Better link previews — 2026-12-18
