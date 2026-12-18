@@ -1,3 +1,3 @@
-# Version 0.2.8
+# Version 0.2.9
 
-The site remains a dependency-free static website. This update fills in the ESP32 Sensor Nodes page, adds ESP32 lessons, and hides unfinished sections.
+The site remains a dependency-free static website. This update fills in the Local AI & Infrastructure page and adds the ESP32 Bluetooth proxy.
