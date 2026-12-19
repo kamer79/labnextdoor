@@ -120,14 +120,26 @@ Illustrations only, not wiring diagrams. See "About schematics" above.
 **E5 · Presence & Environment Node (prototyping)** ✅ done
 > STYLE BLOCK. A busy breadboard prototype on a workbench: small development boards, a radar sensor, a temperature sensor and a tiny buzzer, joined by colourful jumper wires (no green wires). Sticky notes and a multimeter nearby. A "work in progress" feel.
 
-**E6 · LoRa Mesh Node (planning)**
+**E6 · LoRa Mesh Node (planning)** ✅ done
 > STYLE BLOCK. Night landscape with rolling hills. Several small battery-powered nodes on poles pass glowing blue signals to each other in a chain, far from any city lights. Close-up in the foreground: an ESP32 with a small LoRa antenna and a single 18650 battery, next to a pencil sketch of an enclosure.
 
-**E7 · Earlier ESP8266 nodes (earlier builds)**
+**E7 · Earlier ESP8266 nodes** (card removed, not needed)
 > STYLE BLOCK. Nostalgic scene: an old shoebox full of small first-generation Wi-Fi boards, tangled jumper wires and a few temperature sensors. Warm, slightly faded lighting like an old photograph, with one board still blinking a tiny blue LED. "Where it all started" mood.
 
-**E8 · TinyML Vibration Monitor (design stage)**
+**E8 · TinyML Vibration Monitor** (card removed, not needed)
 > STYLE BLOCK. Blueprint-style scene: a translucent ghostly sketch of a small sensor board attached to a running motor. Vibration waves come off the motor. A small neural-network diagram made of glowing blue dots learns the normal wave pattern, and one odd wave spike glows orange. "Idea stage", part sketch and part render.
+
+**E9 · WLED TV Ambient Lighting** ✅ done
+> STYLE BLOCK. A wall-mounted TV showing a colourful abstract sunset, with an LED strip behind it spilling matching blue and orange light onto the wall. On the TV stand, a small ESP32 in a blue printed case and a small HDMI capture box joined by a thin glowing line.
+
+**E10 · Smart Relay Switch** ✅ done
+> STYLE BLOCK. An ESP32 next to a single blue relay module in an open printed case on a workbench, spare pin headers glowing softly for expansion, linked by a glowing line to a wall switch and a warm lit bulb.
+
+**E11 · Lab Doctor ESP32 Sentinel** ✅ done
+> STYLE BLOCK. A small ESP32 in a blue printed case with a friendly cartoon face and one glowing eye, standing guard beside a small server rack, a blue heartbeat line running between them.
+
+**E12 · Plant Irrigation (planned)** ✅ done
+> STYLE BLOCK. Potted plants on a windowsill at night, each with a small moisture probe, fed through thin clear tubes by a tiny pump and an ESP32 in a blue case, beside a pencil sketch of the plan.
 
 ---
 
