@@ -63,3 +63,10 @@ nav a[aria-current="true"] { color:var(--orange); }
 .play { transition:transform .2s ease; }
 .footer-links a { color:var(--off); text-decoration:none; } .footer-links a:hover { color:var(--orange); }
 .card .card-soon { margin-top:auto; color:var(--slate); font-weight:700; font-size:.8rem; letter-spacing:.1em; text-transform:uppercase; }
+
+/* wiring diagrams on node cards */
+.wiring{display:block;margin-top:14px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--mid);text-decoration:none}
+.wiring img{display:block;width:100%;height:auto}
+.wiring span{display:block;padding:8px 12px;font-size:.8rem;color:var(--blue)}
+.wiring:hover,.wiring:focus-visible{border-color:var(--orange)}
+.wiring:hover span{color:var(--orange)}

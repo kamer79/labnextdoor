@@ -54,10 +54,12 @@
         <p class="lesson-learned">A desk status screen rather than a sensor node: it cycles through the weather, 3D printer status and Spoolman filament levels, all pulled from Home Assistant.</p></article>
       <article class="lesson node"><span class="tag">Documented</span><h3>Air Quality &amp; Smoke Node</h3>
         <dl><dt>Board</dt><dd>ESP32</dd><dt>Sensors</dt><dd>SGP30 (TVOC and eCO2) over I2C on GPIO 21/22 · MQ-2 smoke and gas · DHT11/DHT22 temperature and humidity</dd><dt>Software</dt><dd>ESPHome</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
-        <p class="lesson-learned">Build guide and wiring written up. The MQ-2’s heater gets its own 5 V supply rather than power from the board.</p></article>
+        <p class="lesson-learned">Build guide and wiring written up (diagram below). The MQ-2’s heater gets its own 5 V supply rather than power from the board.</p>
+        <a class="wiring" href="../../assets/diagrams/air-quality-node.svg" target="_blank" rel="noopener"><img src="../../assets/diagrams/air-quality-node.svg" alt="Wiring diagram: ESP32 with SGP30 on GPIO 21 and 22, DHT22 on GPIO 4, and MQ-2 on GPIO 34 through a 10k and 15k resistor divider, MQ-2 powered from a separate 5 volt supply" loading="lazy" width="1200" height="1010"><span>Wiring diagram · open full size</span></a></article>
       <article class="lesson node"><span class="tag">Documented</span><h3>mmWave Presence &amp; Light Node</h3>
         <dl><dt>Board</dt><dd>ESP32</dd><dt>Sensors</dt><dd>HLK-LD2410 24 GHz mmWave radar (UART on GPIO 17/16) · BH1750 ambient light</dd><dt>Software</dt><dd>ESPHome</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
-        <p class="lesson-learned">Reports room presence and light level, because mmWave radar can also detect people who are sitting still.</p></article>
+        <p class="lesson-learned">Reports room presence and light level, because mmWave radar can also detect people who are sitting still.</p>
+        <a class="wiring" href="../../assets/diagrams/mmwave-presence-node.svg" target="_blank" rel="noopener"><img src="../../assets/diagrams/mmwave-presence-node.svg" alt="Wiring diagram: ESP32 GPIO 17 to LD2410 RX and GPIO 16 to LD2410 TX, LD2410 on 5 volts, BH1750 on GPIO 21 and 22 at 3.3 volts" loading="lazy" width="1200" height="900"><span>Wiring diagram · open full size</span></a></article>
       <article class="lesson node"><span class="tag">Prototyping</span><h3>Presence &amp; Environment Node</h3>
         <dl><dt>Board</dt><dd>ESP32 WROOM, D1 Mini and NodeMCU (ESP8266)</dd><dt>Sensors</dt><dd>Ai-Thinker Rd-04 10 GHz radar · RCWL-0516 microwave presence · DHT11/DHT22 · passive buzzer · I2S audio experiments</dd><dt>Software</dt><dd>ESPHome</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
         <p class="lesson-learned">Breadboard prototypes with radar presence sensors, temperature and sound.</p></article>
@@ -73,7 +75,7 @@
     </div>
     <section class="feature"><h3>What went wrong</h3><p>The useful failures from these builds (power, boot pins, logic levels and more) are on the <a href="../../notes/index.html#esp32-electronics">Lessons learned</a> page.</p></section>
   </main>
-  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.12</span></footer>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.13</span></footer>
   <script src="../../js/circuit-background.js"></script>
 </body>
 </html>

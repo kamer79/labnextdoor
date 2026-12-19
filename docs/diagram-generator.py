@@ -54,8 +54,7 @@ class D:
         open(path,'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {s.w} {s.h}" width="{s.w}" height="{s.h}" role="img">\n<title>{html.escape(s.title)}</title>\n{css}\n'+'\n'.join(s.o)+'\n</svg>\n')
 
 def legend(d,x,y):
-    d.raw(f'<line x1="{x}" y1="{y}" x2="{x+44}" y2="{y}" stroke="{BLUE}" stroke-width="3"/><text x="{x+54}" y="{y+5}" class="t4">documented in the build guide</text>')
-    d.raw(f'<line x1="{x+270}" y1="{y}" x2="{x+314}" y2="{y}" stroke="{BLUE}" stroke-width="3" stroke-dasharray="9 7"/><text x="{x+324}" y="{y+5}" class="t4">suggested: confirm against your build</text>')
+    d.raw(f'<line x1="{x}" y1="{y}" x2="{x+44}" y2="{y}" stroke="{BLUE}" stroke-width="3"/><text x="{x+54}" y="{y+5}" class="t4">wiring as built and confirmed · pins named by GPIO number</text>')
 
 # ---------- Air quality ----------
 d=D(1200,1010,'Air Quality & Smoke Node: wiring','ESP32 + SGP30 (TVOC/eCO2) + DHT22 + MQ-2 smoke/gas · ESPHome')
@@ -67,7 +66,7 @@ d.comp('dht',820,375,280,'DHT22 (or DHT11)','temperature & humidity','L',[('VCC'
 d.comp('mq',820,565,280,'MQ-2 module','smoke & gas · heater','L',[('VCC','5V'),('GND','GND'),('AO',None),('DO','NC')])
 d.wire(('esp','GPIO21 SDA'),('sgp','SDA'),560)
 d.wire(('esp','GPIO22 SCL'),('sgp','SCL'),600)
-d.wire(('esp','GPIO4'),('dht','DATA'),640,suggested=True)
+d.wire(('esp','GPIO4'),('dht','DATA'),640,suggested=False)
 # MQ-2 AO -> divider -> GPIO34
 ax,ay,_=d.pins[('mq','AO')]; ex,ey,_=d.pins[('esp','GPIO34 ADC1')]
 nx=560
@@ -80,14 +79,14 @@ def res(x1,y1,x2,y2,lab):
         d.raw(f'<rect x="{x1}" y="{y1-9}" width="{x2-x1}" height="18" rx="3" fill="{NAVY}" stroke="{OFF}" stroke-width="2"/>')
         d.raw(f'<text x="{(x1+x2)/2}" y="{y1-16}" class="pin" text-anchor="middle">{lab}</text>')
 # AO to R1 (horizontal, 640..720) to node 560
-d.raw(f'<polyline points="{ax},{ay} 720,{ay}" fill="none" stroke="{BLUE}" stroke-width="3" stroke-dasharray="9 7"/>')
+d.raw(f'<polyline points="{ax},{ay} 720,{ay}" fill="none" stroke="{BLUE}" stroke-width="3"/>')
 res(640,ay,720,ay,'R1 10 kΩ')
-d.raw(f'<polyline points="640,{ay} {nx},{ay}" fill="none" stroke="{BLUE}" stroke-width="3" stroke-dasharray="9 7"/>')
+d.raw(f'<polyline points="640,{ay} {nx},{ay}" fill="none" stroke="{BLUE}" stroke-width="3"/>')
 d.raw(f'<circle cx="{nx}" cy="{ay}" r="5" fill="{BLUE}"/>')
 # node to GPIO34
-d.raw(f'<polyline points="{ex},{ey} {nx},{ey} {nx},{ay}" fill="none" stroke="{BLUE}" stroke-width="3" stroke-dasharray="9 7"/>')
+d.raw(f'<polyline points="{ex},{ey} {nx},{ey} {nx},{ay}" fill="none" stroke="{BLUE}" stroke-width="3"/>')
 # R2 down to ground
-d.raw(f'<line x1="{nx}" y1="{ay}" x2="{nx}" y2="{ay+22}" stroke="{BLUE}" stroke-width="3" stroke-dasharray="9 7"/>')
+d.raw(f'<line x1="{nx}" y1="{ay}" x2="{nx}" y2="{ay+22}" stroke="{BLUE}" stroke-width="3"/>')
 res(nx,ay+22,nx,ay+82,'R2 15 kΩ')
 gy=ay+82; d.raw(f'<line x1="{nx}" y1="{gy}" x2="{nx}" y2="{gy+14}" stroke="{SLATE}" stroke-width="2"/>')
 for i,hw in enumerate((11,7,3)): d.raw(f'<line x1="{nx-hw}" y1="{gy+14+i*5}" x2="{nx+hw}" y2="{gy+14+i*5}" stroke="{OFF}" stroke-width="2"/>')
@@ -98,7 +97,7 @@ d.save('assets/diagrams/air-quality-node.svg',[
  '<tspan class="k">⏚ All grounds connect together</tspan>, including the external 5 V supply’s ground. A missing common ground is the classic cause of wrong readings.',
  '<tspan class="k">5 V</tspan> means the external supply, not a board pin: the MQ-2 heater wants more current than the board should give (see Lessons).',
  'MQ-2 AO swings up to 5 V; the ESP32 ADC reads only to about 3.1 V, so R1/R2 bring it down. Use an ADC1 pin: ADC2 stops working while Wi-Fi is on.',
- 'GPIO4 and GPIO34 are suggestions (not strapping pins). Boards differ in pin order: follow the GPIO labels printed on your board, not the positions here.'])
+ 'GPIO4 and GPIO34 are not strapping pins, so they can’t stop the board from booting. Boards differ in pin order: follow the GPIO labels on your board.'])
 
 # ---------- mmWave ----------
 d=D(1200,900,'mmWave Presence & Light Node: wiring','ESP32 + HLK-LD2410 24 GHz radar + BH1750 light sensor · ESPHome')
@@ -109,11 +108,11 @@ d.comp('ld',820,150,280,'HLK-LD2410','UART · 256000 baud default','L',[('VCC','
 d.comp('bh',820,420,280,'BH1750','I²C · address 0x23','L',[('VCC','3V3'),('GND','GND'),('SDA',None),('SCL',None),('ADDR','GND')])
 d.wire(('esp','GPIO17 TX2'),('ld','RX'),560,label='ESP TX → radar RX')
 d.wire(('esp','GPIO16 RX2'),('ld','TX'),600,label='radar TX → ESP RX')
-d.wire(('esp','GPIO21 SDA'),('bh','SDA'),640,suggested=True)
-d.wire(('esp','GPIO22 SCL'),('bh','SCL'),520,suggested=True)
+d.wire(('esp','GPIO21 SDA'),('bh','SDA'),640,suggested=False)
+d.wire(('esp','GPIO22 SCL'),('bh','SCL'),520,suggested=False)
 d.save('assets/diagrams/mmwave-presence-node.svg',[
  '<tspan class="k">TX goes to RX</tspan>: the ESP32’s transmit pin feeds the radar’s receive pin, and the other way round. Swapped wires = a silent radar.',
  '<tspan class="k">⏚ All grounds connect together.</tspan> The LD2410 is powered from 5 V (the board’s 5V/VIN pin when it runs on USB); its signal pins are 3.3 V.',
- 'BH1750 on GPIO21/22 is a suggestion (the ESP32’s usual I²C pins). ADDR to ground gives address 0x23.',
+ 'The BH1750 uses the ESP32’s usual I²C pins, GPIO21/22. ADDR to ground gives address 0x23.',
  'The radar’s OUT pin is optional: ESPHome reads presence over the TX/RX wires.',
  'Boards differ in pin order: follow the GPIO labels printed on your board, not the positions here.'])

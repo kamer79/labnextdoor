@@ -7,8 +7,7 @@
 <rect width="1200" height="900" fill="#0D1B2A"/>
 <text x="40" y="52" class="t1">mmWave Presence &amp; Light Node: wiring</text>
 <text x="40" y="80" class="t3">ESP32 + HLK-LD2410 24 GHz radar + BH1750 light sensor · ESPHome</text>
-<line x1="40" y1="112" x2="84" y2="112" stroke="#378ADD" stroke-width="3"/><text x="94" y="117" class="t4">documented in the build guide</text>
-<line x1="310" y1="112" x2="354" y2="112" stroke="#378ADD" stroke-width="3" stroke-dasharray="9 7"/><text x="364" y="117" class="t4">suggested: confirm against your build</text>
+<line x1="40" y1="112" x2="84" y2="112" stroke="#378ADD" stroke-width="3"/><text x="94" y="117" class="t4">wiring as built and confirmed · pins named by GPIO number</text>
 <rect x="90" y="170" width="230" height="298" rx="10" fill="#1C3F6E" stroke="#378ADD" stroke-width="2"/>
 <text x="205.0" y="196" class="t2" text-anchor="middle">ESP32 dev board</text>
 <text x="205.0" y="216" class="t4" text-anchor="middle">pins by GPIO name</text>
@@ -81,12 +80,12 @@
 <text x="676.0" y="281" class="t4" text-anchor="middle">ESP TX → radar RX</text>
 <polyline points="348,378 600,378 600,324 792,324" fill="none" stroke="#378ADD" stroke-width="3"/>
 <text x="696.0" y="315" class="t4" text-anchor="middle">radar TX → ESP RX</text>
-<polyline points="348,412 640,412 640,560 792,560" fill="none" stroke="#378ADD" stroke-width="3" stroke-dasharray="9 7"/>
-<polyline points="348,446 520,446 520,594 792,594" fill="none" stroke="#378ADD" stroke-width="3" stroke-dasharray="9 7"/>
+<polyline points="348,412 640,412 640,560 792,560" fill="none" stroke="#378ADD" stroke-width="3"/>
+<polyline points="348,446 520,446 520,594 792,594" fill="none" stroke="#378ADD" stroke-width="3"/>
 <line x1="40" y1="718" x2="1160" y2="718" stroke="#1C3F6E" stroke-width="2"/>
 <text x="40" y="740" class="note"><tspan class="k">TX goes to RX</tspan>: the ESP32’s transmit pin feeds the radar’s receive pin, and the other way round. Swapped wires = a silent radar.</text>
 <text x="40" y="766" class="note"><tspan class="k">⏚ All grounds connect together.</tspan> The LD2410 is powered from 5 V (the board’s 5V/VIN pin when it runs on USB); its signal pins are 3.3 V.</text>
-<text x="40" y="792" class="note">BH1750 on GPIO21/22 is a suggestion (the ESP32’s usual I²C pins). ADDR to ground gives address 0x23.</text>
+<text x="40" y="792" class="note">The BH1750 uses the ESP32’s usual I²C pins, GPIO21/22. ADDR to ground gives address 0x23.</text>
 <text x="40" y="818" class="note">The radar’s OUT pin is optional: ESPHome reads presence over the TX/RX wires.</text>
 <text x="40" y="844" class="note">Boards differ in pin order: follow the GPIO labels printed on your board, not the positions here.</text>
 </svg>
