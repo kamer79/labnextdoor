@@ -83,19 +83,19 @@ Use: STYLE BLOCK + CHARACTER + the prompt.
 
 **P1 · Lab Doctor:** ✅ done (it's the reference image).
 
-**P2 · MakerMind** (`projects/makermind/`)
+**P2 · MakerMind** (`projects/makermind/`) ✅ done
 > The maker sits at the desk on the left, sketching a part on a tablet. On the right, a friendly 3D printer with a cartoon face prints the same part. A glowing blue brain made of circuit lines floats between them, sending small orange sparks of ideas from the tablet to the printer. Blue circuit lines glow in the dark background.
 
-**P3 · MakerMind NoteAI** (`projects/makermind-noteai/`)
+**P3 · MakerMind NoteAI** (`projects/makermind-noteai/`) ✅ done
 > The maker on the left holds a phone and looks pleased. On the right, a messy stack of paper notes lifts off the desk and turns into neat glowing blue cards that sort themselves in the air. One card glows orange as the most important. A friendly little notebook with a cartoon face sits on the desk.
 
-**P4 · KlipperScreen Controller** (`projects/klipperscreen-controller/`)
+**P4 · KlipperScreen Controller** (`projects/klipperscreen-controller/`) ✅ done
 > The maker on the left taps a small 5-inch touchscreen on a stand. The screen shows an abstract layout of blue and orange tiles (no text). On the right, a friendly 3D printer with a cartoon face is printing a blue part, with a warm orange glow from its nozzle. A small bare single-board computer in a printed case sits behind the screen. Blue signal lines link the screen to the printer.
 
-**P5 · ESP32 Sensor Nodes** (`projects/esp32-sensor-node/`)
+**P5 · ESP32 Sensor Nodes** (`projects/esp32-sensor-node/`) ✅ done
 > The maker on the left holds a small ESP32 board in a blue 3D-printed case, with a magnifying glass. On the right, a row of tiny printed sensor nodes with cute cartoon faces stand like little robots. Two are lit up with blue status LEDs, the rest are half-built. Thin blue wireless signal arcs rise from them into the dark background. A soldering iron rests on the desk with a small orange glow at its tip.
 
-**P6 · Local AI & Infrastructure** (`projects/local-ai-infrastructure/`)
+**P6 · Local AI & Infrastructure** (`projects/local-ai-infrastructure/`) ✅ done
 > The maker on the left leans on the desk with a laptop and looks proud. On the right, a neat stack of four mini PCs in a 3D-printed rack, glowing blue, has a friendly cartoon face on the front. A fifth small machine sits slightly apart, wearing a tiny referee whistle (the tie-breaker). Above the rack floats a glowing blue chat bubble with a small orange spark, representing the local AI. Blue network lines join everything.
 
 **P7 · Home Automation** (`projects/home-automation/`)
