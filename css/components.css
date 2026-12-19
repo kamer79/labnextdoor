@@ -79,3 +79,4 @@ nav a[aria-current="true"] { color:var(--orange); }
 .about-figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 @media (max-width:800px){.about-body{grid-template-columns:minmax(0,1fr)}}
 .node-img{display:block;width:calc(100% + 2.8rem);max-width:none;height:auto;margin:-1.4rem -1.4rem 1rem;border-bottom:1px solid var(--line)}
+.node-list{margin:.6rem 0 0;padding-left:1.1rem;color:var(--off);font-size:.92rem}.node-list li{margin:.35rem 0}.node-note{margin:.8rem 0 0;color:#b5c1ce;font-size:.85rem}

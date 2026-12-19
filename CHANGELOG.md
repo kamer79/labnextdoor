@@ -1,5 +1,11 @@
 # Lab Next Door Website — Version History
 
+## v0.2.20 — Lab Doctor ESP32 Sentinel details — 2026-12-19
+- ESP32 page: the Lab Doctor ESP32 Sentinel moves to the Planned section (after Lab Doctor v1.0), with its three jobs: independent watchdog, rack status display and local alarm, plus what is still to be decided.
+- Lab Doctor page: the Sentinel is added to "What's next" as the step after v1.0.
+- Home Automation page: the battery watch now lists its two alert levels (below 20% low, below 10% critical on the alarm channel).
+- ESP32 page: the relay switch card now shows ESPHome and Home Assistant; the WLED card says it is not connected to Home Assistant yet.
+
 ## v0.2.19 — ESP32 projects and automations update — 2026-12-19
 - ESP32 page: new cards for WLED TV ambient lighting, a 1-channel smart relay switch and the Lab Doctor ESP32 Sentinel, each with an illustration.
 - MiniBot card updated: the next version moves to an ESP32-S3 with a microphone, speaker and screen; its Home Assistant display is planned.

@@ -19,9 +19,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/optimized/favicon-32.png">
   <link rel="apple-touch-icon" href="../../assets/optimized/apple-touch-icon.png">
-  <link rel="stylesheet" href="../../css/style.css?v=0.2.19">
-  <link rel="stylesheet" href="../../css/components.css?v=0.2.19">
-  <link rel="stylesheet" href="../../css/responsive.css?v=0.2.19">
+  <link rel="stylesheet" href="../../css/style.css?v=0.2.20">
+  <link rel="stylesheet" href="../../css/components.css?v=0.2.20">
+  <link rel="stylesheet" href="../../css/responsive.css?v=0.2.20">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -37,7 +37,7 @@
   <main id="main" class="section section-wrap page-body">
     <p class="eyebrow">IOT</p>
     <h1>ESP32 Sensor Nodes</h1>
-    <p class="lead">A growing family of small Wi-Fi boards around the house: a Bluetooth proxy, TV ambient lighting, a smart switch, a Lab Doctor sentinel, a desk assistant and sensor nodes for presence, light and air quality. Most report straight to Home Assistant.</p>
+    <p class="lead">A growing family of small Wi-Fi boards around the house: a Bluetooth proxy, TV ambient lighting, a smart switch, a desk assistant and sensor nodes for presence, light and air quality, with a Lab Doctor sentinel on the way. Most report straight to Home Assistant.</p>
     <span class="status">Built, on the bench and planned</span>
     <figure class="page-banner"><img src="../../assets/images/esp32-sensor-node.webp" width="1600" height="900" alt="Cartoon illustration: the maker inspects a small board in a blue printed case through a magnifying glass, beside a row of tiny smiling sensor robots sending wireless signals"></figure>
     <section class="feature"><h3>The common recipe</h3><ul>
@@ -51,14 +51,11 @@
         <dl><dt>Board</dt><dd>ESP32 dev board, in a 3D-printed case</dd><dt>Sensors</dt><dd>The ESP32’s built-in Bluetooth radio</dd><dt>Software</dt><dd>ESPHome (Bluetooth proxy)</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
         <p class="lesson-learned">Working in the house now. It listens for Bluetooth devices and passes them to Home Assistant over Wi-Fi, so Bluetooth gadgets far from the server can still be seen.</p></article>
       <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/wled-ambient.webp" width="1000" height="563" loading="lazy" alt="Illustration: a TV in a dark room with an LED strip behind it glowing in the colours of the picture, and a small ESP32 in a blue case on the TV stand"><span class="tag">Built</span><h3>WLED TV Ambient Lighting</h3>
-        <dl><dt>Board</dt><dd>ESP32</dd><dt>Hardware</dt><dd>LED strip behind the TV · HDMI capture device</dd><dt>Software</dt><dd>WLED</dd></dl>
+        <dl><dt>Board</dt><dd>ESP32</dd><dt>Hardware</dt><dd>LED strip behind the TV · HDMI capture device</dd><dt>Software</dt><dd>WLED</dd><dt>Home Assistant</dt><dd>Not yet, to be added</dd></dl>
         <p class="lesson-learned">Ambient lighting for the TV: an HDMI capture device reads the picture, and the LED strip behind the screen follows its colours.</p></article>
       <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/relay-switch.webp" width="1000" height="563" loading="lazy" alt="Illustration: an ESP32 and a single relay module in an open printed case, wired to a light switch and a glowing bulb"><span class="tag">Built</span><h3>Smart Relay Switch</h3>
-        <dl><dt>Board</dt><dd>ESP32</dd><dt>Hardware</dt><dd>1-channel relay</dd></dl>
+        <dl><dt>Board</dt><dd>ESP32</dd><dt>Hardware</dt><dd>1-channel relay</dd><dt>Software</dt><dd>ESPHome</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
         <p class="lesson-learned">A DIY take on a mini smart switch like the Sonoff Mini. The ESP32 has plenty of spare GPIO pins, so the same switch can grow extra buttons or sensors later.</p></article>
-      <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/sentinel.webp" width="1000" height="563" loading="lazy" alt="Illustration: a small ESP32 in a blue case with a friendly face standing guard beside a server rack"><span class="tag">Lab Doctor</span><h3>Lab Doctor ESP32 Sentinel</h3>
-        <dl><dt>Board</dt><dd>ESP32</dd><dt>Works with</dt><dd><a href="../lab-doctor/index.html">Lab Doctor</a></dd></dl>
-        <p class="lesson-learned">A small ESP32 companion for Lab Doctor, the homelab health monitor. More details as Lab Doctor gets closer to v1.0.</p></article>
       <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/minibot.webp" width="1000" height="563" loading="lazy" alt="Illustration: a small robot-shaped desk gadget whose screen shows weather, 3D printer and filament icons"><span class="tag">Upgrade planned</span><h3>MiniBot Desktop Assistant</h3>
         <dl><dt>Board</dt><dd>ESP32 now · ESP32-S3 for the next version</dd><dt>Hardware</dt><dd>Now: 0.96-inch OLED display · Next: microphone, speaker and a bigger screen</dd><dt>Software</dt><dd>ESPHome</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
         <p class="lesson-learned">A small desk assistant. The next version moves to an ESP32-S3 with a microphone, speaker and screen for a better result. Showing the weather, 3D printer status and filament levels from Home Assistant is planned.</p></article>
@@ -76,6 +73,11 @@
     </div>
     <h2 class="group-title">Planned</h2>
     <div class="lessons">
+      <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/sentinel.webp" width="1000" height="563" loading="lazy" alt="Illustration: a small ESP32 in a blue case with a friendly face standing guard beside a server rack"><span class="tag">Planned · after Lab Doctor v1.0</span><h3>Lab Doctor ESP32 Sentinel</h3>
+        <dl><dt>Board</dt><dd>ESP32, on its own power</dd><dt>Hardware</dt><dd>A small screen and a buzzer or LED on the rack, in a 3D-printed rack mount (parts to be chosen)</dd><dt>Works with</dt><dd><a href="../lab-doctor/index.html">Lab Doctor</a> and Home Assistant</dd></dl>
+        <p class="lesson-learned">Lab Doctor runs on the lab’s mini PC, so if that PC, Home Assistant or the network goes down, it can’t warn anyone, not even about itself. The Sentinel is a separate little board that keeps watching when they’re down. It has three jobs:</p>
+        <ul class="node-list"><li><strong>Independent watchdog:</strong> regularly checks that Lab Doctor, Home Assistant and the main nodes are answering, and notices when Lab Doctor itself goes quiet (who watches the watcher?)</li><li><strong>Rack status display:</strong> all good, a warning, or which node or service is down, at a glance</li><li><strong>Local alarm:</strong> a buzzer or LED for critical problems, so you still hear about them when the internet, Home Assistant or Wi-Fi is down</li></ul>
+        <p class="node-note">Still to decide: how it alerts beyond the buzzer when the network itself is down, whether it gets a small battery, and which screen to use. It adds to Lab Doctor rather than replacing it.</p></article>
       <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/lora-mesh.webp" width="1000" height="563" loading="lazy" alt="Illustration: small battery-powered nodes on poles passing blue signals across dark hills, with an ESP32, LoRa antenna and 18650 battery beside a pencil sketch"><span class="tag">Planning</span><h3>LoRa Mesh Node</h3>
         <dl><dt>Board</dt><dd>ESP32 with a LoRa module</dd><dt>Sensors</dt><dd>LoRa radio · 18650 battery with TP4056 charger, power switch and voltage regulator</dd><dt>Software</dt><dd>Meshtastic (browser flasher)</dd><dt>Home Assistant</dt><dd>No — a standalone off-grid mesh node</dd></dl>
         <p class="lesson-learned">Wiring guide drawn up; a 3D-printed enclosure is planned.</p></article>
@@ -85,7 +87,7 @@
     </div>
     <section class="feature"><h3>What went wrong</h3><p>The useful failures from these builds (power, boot pins, logic levels and more) are on the <a href="../../notes/index.html#esp32-electronics">Lessons learned</a> page.</p></section>
   </main>
-  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.19</span></footer>
-  <script src="../../js/circuit-background.js?v=0.2.19"></script>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.20</span></footer>
+  <script src="../../js/circuit-background.js?v=0.2.20"></script>
 </body>
 </html>
