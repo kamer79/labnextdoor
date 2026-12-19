@@ -94,7 +94,7 @@ for i,hw in enumerate((11,7,3)): d.raw(f'<line x1="{nx-hw}" y1="{gy+14+i*5}" x2=
 d.raw(f'<text x="290" y="{ay+42}" class="t4">divider: 5 V → about 3.0 V at GPIO34</text>')
 # external 5V supply
 d.comp('psu',90,560,230,'External 5 V supply','powers the MQ-2 heater','R',[('+5V','5V'),('GND','GND')])
-d.save('/home/user/labnextdoor/assets/diagrams/air-quality-node.svg',[
+d.save('assets/diagrams/air-quality-node.svg',[
  '<tspan class="k">⏚ All grounds connect together</tspan>, including the external 5 V supply’s ground. A missing common ground is the classic cause of wrong readings.',
  '<tspan class="k">5 V</tspan> means the external supply, not a board pin: the MQ-2 heater wants more current than the board should give (see Lessons).',
  'MQ-2 AO swings up to 5 V; the ESP32 ADC reads only to about 3.1 V, so R1/R2 bring it down. Use an ADC1 pin: ADC2 stops working while Wi-Fi is on.',
@@ -111,7 +111,7 @@ d.wire(('esp','GPIO17 TX2'),('ld','RX'),560,label='ESP TX → radar RX')
 d.wire(('esp','GPIO16 RX2'),('ld','TX'),600,label='radar TX → ESP RX')
 d.wire(('esp','GPIO21 SDA'),('bh','SDA'),640,suggested=True)
 d.wire(('esp','GPIO22 SCL'),('bh','SCL'),520,suggested=True)
-d.save('/home/user/labnextdoor/assets/diagrams/mmwave-presence-node.svg',[
+d.save('assets/diagrams/mmwave-presence-node.svg',[
  '<tspan class="k">TX goes to RX</tspan>: the ESP32’s transmit pin feeds the radar’s receive pin, and the other way round. Swapped wires = a silent radar.',
  '<tspan class="k">⏚ All grounds connect together.</tspan> The LD2410 is powered from 5 V (the board’s 5V/VIN pin when it runs on USB); its signal pins are 3.3 V.',
  'BH1750 on GPIO21/22 is a suggestion (the ESP32’s usual I²C pins). ADDR to ground gives address 0x23.',
