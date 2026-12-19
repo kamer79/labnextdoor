@@ -1,5 +1,11 @@
 # Lab Next Door Website — Version History
 
+## v0.2.18 — ESP32 node pictures — 2026-12-19
+- ESP32 Sensor Nodes page: illustrations at the top of five node cards (Bluetooth Proxy, MiniBot, Air Quality, mmWave Presence, and Presence & Environment), in the same navy, blue and orange style.
+- They are illustrations, not wiring diagrams; the real wiring diagrams are unchanged.
+- Optimized to small WebP files (about 20–55 KB each) and loaded only when scrolled into view.
+- The LoRa, ESP8266 and TinyML cards are still to come.
+
 ## v0.2.17 — Home Automation banner — 2026-12-19
 - Home Automation page: banner illustration in the Lab Doctor style (the maker with a phone dashboard beside a glowing cut-away house connected to one friendly hub). All seven project pages now have a banner.
 - The page has its own link-preview picture (1200×630).
