@@ -105,19 +105,19 @@ Use: STYLE BLOCK + CHARACTER + the prompt.
 
 Illustrations only, not wiring diagrams. See "About schematics" above.
 
-**E1 · Bluetooth Proxy (running)**
+**E1 · Bluetooth Proxy (running)** ✅ done
 > STYLE BLOCK. A small ESP32 development board inside a neat 3D-printed blue case on a shelf. Soft blue Bluetooth-style waves ripple out to a toothbrush, a thermometer and a key tag around the room. A thin glowing line carries them to a distant home hub.
 
-**E2 · MiniBot Desktop Assistant (built)**
+**E2 · MiniBot Desktop Assistant (built)** ✅ done
 > STYLE BLOCK. A cute desk gadget: a tiny 0.96-inch OLED screen on a small board, inside a little printed robot-shaped body. The screen shows simple icons for weather, a 3D printer and a filament spool (no text). Desk with a coffee mug and a keyboard.
 
-**E3 · Air Quality & Smoke Node (documented)**
+**E3 · Air Quality & Smoke Node (documented)** ✅ done
 > STYLE BLOCK. An exploded isometric 3D view of a small sensor node: an ESP32 board, a small gas sensor with a mesh cap, a tiny air-quality sensor board and a temperature sensor, floating apart above an open printed case. Soft wisps of grey smoke curl towards the sensors. Clean dark navy background. Illustration style, not a technical diagram.
 
-**E4 · mmWave Presence & Light Node (documented)**
+**E4 · mmWave Presence & Light Node (documented)** ✅ done
 > STYLE BLOCK. A small flat radar module and an ESP32 in a printed wall-mount case, sending invisible blue radar arcs into a living room. A person sits perfectly still reading on a sofa and is still detected, outlined by a soft blue glow. A small light sensor catches warm orange lamp light.
 
-**E5 · Presence & Environment Node (prototyping)**
+**E5 · Presence & Environment Node (prototyping)** ✅ done
 > STYLE BLOCK. A busy breadboard prototype on a workbench: small development boards, a radar sensor, a temperature sensor and a tiny buzzer, joined by colourful jumper wires (no green wires). Sticky notes and a multimeter nearby. A "work in progress" feel.
 
 **E6 · LoRa Mesh Node (planning)**
