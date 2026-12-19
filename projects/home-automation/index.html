@@ -12,16 +12,16 @@
   <meta property="og:title" content="Home Automation — Lab Next Door">
   <meta property="og:description" content="Home Assistant at the centre of the house: ESPHome nodes, a Bluetooth proxy, a desk status display, 3D printer data and phone alerts from the homelab.">
   <meta property="og:url" content="https://kamer79.github.io/labnextdoor/projects/home-automation/">
-  <meta property="og:image" content="https://kamer79.github.io/labnextdoor/assets/optimized/social-card.jpg">
+  <meta property="og:image" content="https://kamer79.github.io/labnextdoor/assets/optimized/social-home-automation.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Lab Next Door puzzle logo with the tagline Build it. Break it. Fix it. Share it.">
+  <meta property="og:image:alt" content="The Lab Next Door maker holds a phone with a smart home dashboard, beside a glowing blue cut-away house where lights, a water valve and sensors connect to one friendly hub">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/optimized/favicon-32.png">
   <link rel="apple-touch-icon" href="../../assets/optimized/apple-touch-icon.png">
-  <link rel="stylesheet" href="../../css/style.css?v=0.2.16">
-  <link rel="stylesheet" href="../../css/components.css?v=0.2.16">
-  <link rel="stylesheet" href="../../css/responsive.css?v=0.2.16">
+  <link rel="stylesheet" href="../../css/style.css?v=0.2.17">
+  <link rel="stylesheet" href="../../css/components.css?v=0.2.17">
+  <link rel="stylesheet" href="../../css/responsive.css?v=0.2.17">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,13 +39,14 @@
     <h1>Home Automation</h1>
     <p class="lead">Home Assistant sits at the centre of the house. The DIY sensors report to it, the desk display reads from it, and the homelab uses it to reach the phone.</p>
     <span class="status">Running · growing</span>
+    <figure class="page-banner"><img src="../../assets/images/home-automation.webp" width="1600" height="900" alt="The Lab Next Door maker holds a phone with a smart home dashboard, beside a glowing blue cut-away house where lights, a water valve and sensors connect to one friendly hub"></figure>
     <section class="feature"><h3>What feeds Home Assistant</h3><ul><li><strong>ESPHome nodes</strong> built in the lab: a working <a href="../esp32-sensor-node/index.html">Bluetooth proxy</a> in a 3D-printed case, with mmWave presence, light and air-quality nodes on the bench</li><li><strong>Bluetooth devices</strong> picked up through the proxy, even when they are far from the server</li><li><strong>The 3D printer and Spoolman</strong>, so print status and filament levels are available in Home Assistant</li><li><strong>Earlier ESP8266 builds</strong> using ESPHome, Tasmota, MQTT and Blynk</li></ul></section>
     <section class="feature"><h3>What reads from it</h3><ul><li><strong><a href="../esp32-sensor-node/index.html">MiniBot</a> desk display:</strong> cycles through the weather, 3D printer status and Spoolman filament levels, all pulled from Home Assistant</li><li><strong>The phone:</strong> the Home Assistant Companion app</li></ul></section>
     <section class="feature"><h3>The homelab’s voice</h3><p><a href="../lab-doctor/index.html">Lab Doctor</a> uses Home Assistant to reach the phone when something in the lab breaks:</p><ul><li>Critical problems ring on the alarm channel, even when the phone is on silent</li><li>Warnings use a high-priority channel; all-clears a normal one</li><li>An alert with a known fix gets a <strong>Review &amp; approve fix</strong> button. Nothing runs until it is approved</li><li>If Home Assistant itself is down, a Telegram bot takes over</li></ul></section>
     <section class="feature"><h3>What went wrong</h3><p>A phone that stopped getting alerts and a Telegram bot with a twin: the smart home lessons are on the <a href="../../notes/index.html#alerts-smart-home">Lessons learned</a> page.</p></section>
     <section class="feature"><h3>Next</h3><p>Writing up the automations built on these sensors, starting with the presence and light nodes as they leave the bench.</p></section>
   </main>
-  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.16</span></footer>
-  <script src="../../js/circuit-background.js?v=0.2.16"></script>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.17</span></footer>
+  <script src="../../js/circuit-background.js?v=0.2.17"></script>
 </body>
 </html>
