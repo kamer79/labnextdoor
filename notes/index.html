@@ -38,8 +38,8 @@
     <p class="eyebrow">LAB NOTES</p>
     <h1>Break it.<br><span class="accent">Lessons learned.</span></h1>
     <p class="lead">Real failures from building the lab — what broke, why, the fix, and what it taught me. New lessons get added each time a problem is solved.</p>
-    <span class="status">26 lessons so far</span>
-    <p class="jump"><a href="#networking">Networking (3)</a> · <a href="#linux-ssh">Linux &amp; SSH (4)</a> · <a href="#proxmox">Proxmox (4)</a> · <a href="#alerts-smart-home">Alerts &amp; smart home (2)</a> · <a href="#esp32-electronics">ESP32 &amp; electronics (7)</a> · <a href="#printing-3d">3D printing (5)</a> · <a href="#apps">Apps (1)</a></p>
+    <span class="status">27 lessons so far</span>
+    <p class="jump"><a href="#networking">Networking (3)</a> · <a href="#linux-ssh">Linux &amp; SSH (4)</a> · <a href="#proxmox">Proxmox (4)</a> · <a href="#alerts-smart-home">Alerts &amp; smart home (2)</a> · <a href="#esp32-electronics">ESP32 &amp; electronics (7)</a> · <a href="#printing-3d">3D printing (5)</a> · <a href="#lab-doctor-dev">Building Lab Doctor (1)</a> · <a href="#apps">Apps (1)</a></p>
     <h2 class="group-title" id="networking">Networking</h2>
     <div class="lessons">
       <article class="lesson"><span class="tag">Lab Doctor</span><h3>Downloads crawled while the network looked fine</h3>
@@ -133,6 +133,14 @@
         <dl><dt>The problem</dt><dd>KlipperScreen failed to connect, or showed protocol and timeout errors.</dd><dt>The fix</dt><dd>Check the chain in order: Moonraker is reachable, the printer’s config files are accessible, fan and LED macros are set up in Fluidd, and the printer’s network address hasn’t changed.</dd></dl>
         <p class="lesson-learned"><strong>Lesson:</strong> Work through the connection chain step by step instead of reinstalling.</p></article>
     </div>
+    <h2 class="group-title" id="lab-doctor-dev">Building Lab Doctor</h2>
+    <div class="lessons">
+      <article class="lesson"><span class="tag">Lab Doctor</span><h3>Locked out of my own app after an update</h3>
+        <dl><dt>What broke</dt><dd>Right after <strong>Update now</strong>, the open Lab Doctor tab showed “not reachable — retrying…” forever. Lab Doctor itself was running fine on the new version.</dd>
+        <dt>Why</dt><dd>The update replaced the page’s HTTPS certificate. Clicking <em>Proceed</em> on a browser warning trusts <em>that one certificate</em>, not the site. The browser silently refused the new certificate for the page’s background requests; its warning only appears on a full reload. The page just kept retrying, and the tests missed it because they skipped certificate checks.</dd>
+        <dt>The fix</dt><dd>After a few seconds the tab now says <strong>“This tab can’t reach Lab Doctor”</strong>, explains why and offers <strong>Reload page</strong>. After an update it reloads by itself. Installing the Lab Doctor certificate authority once per device avoids the problem entirely.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> A certificate change is a breaking change for every browser that clicked “Proceed.” And never retry silently forever: say what’s wrong and offer the one action that fixes it.</p></article>
+    </div>
     <h2 class="group-title" id="apps">Apps</h2>
     <div class="lessons">
       <article class="lesson"><span class="tag">MakerMind</span><h3>On-device AI was too slow on a phone</h3>
@@ -140,7 +148,7 @@
         <p class="lesson-learned"><strong>Lesson:</strong> Test on the real device early. What works on a desktop can be unusable on a phone.</p></article>
     </div>
   </main>
-  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.11</span></footer>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.12</span></footer>
   <script src="../js/circuit-background.js"></script>
 </body>
 </html>

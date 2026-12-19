@@ -1,3 +1,3 @@
-# Version 0.2.11
+# Version 0.2.12
 
-The site remains a dependency-free static website. This update adds the Home Automation page, so every project card now has its own page.
+The site remains a dependency-free static website. This update brings Lab Doctor to v0.9.13 and adds the certificate lock-out lesson.
