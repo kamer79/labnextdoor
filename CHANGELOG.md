@@ -1,5 +1,11 @@
 # Lab Next Door Website — Version History
 
+## v0.2.13 — ESP32 wiring diagrams — 2026-12-19
+- New wiring diagrams (SVG, site colours) for the Air Quality & Smoke node and the mmWave Presence & Light node, shown on their cards on the ESP32 page with a link to the full-size view.
+- Air Quality: SGP30 on GPIO 21/22, DHT22 on GPIO 4, MQ-2 on GPIO 34 through a 10 kΩ / 15 kΩ divider, MQ-2 heater on its own 5 V supply.
+- mmWave: GPIO 17 → LD2410 RX, GPIO 16 ← LD2410 TX, LD2410 on 5 V, BH1750 on GPIO 21/22.
+- Added `docs/image-prompts.md` (prompts for future site images) and `docs/diagram-generator.py` (rebuilds the diagrams).
+
 ## v0.2.12 — Lab Doctor v0.9.13 and the lock-out lesson — 2026-12-19
 - Lab Doctor page and card updated to v0.9.13: modular code, 61 automated tests, HTTPS with its own name-constrained certificate authority, and the updated roadmap.
 - New lesson "Locked out of my own app after an update" (from Lab Doctor's LESSONS-LEARNED.md), in a new "Building Lab Doctor" group. 27 lessons in total; the home page counter is updated.

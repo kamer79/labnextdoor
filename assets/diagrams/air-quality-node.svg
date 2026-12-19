@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1010" width="1200" height="1010" role="img">
+<title>Air Quality and Smoke Node wiring diagram</title>
+<style>text{font-family:Segoe UI,Roboto,Helvetica,Arial,sans-serif;fill:#F2F4F7}
+.t1{font-size:28px;font-weight:700}.t2{font-size:19px;font-weight:700}.t3{font-size:16px;fill:#9AA5B4}
+.t4{font-size:13px;fill:#9AA5B4}.pin{font-size:15px;font-family:Consolas,Menlo,monospace}.flag{font-size:13px;font-weight:700}
+.note{font-size:15px;fill:#9AA5B4}.k{fill:#F2F4F7;font-weight:700}</style>
+<rect width="1200" height="1010" fill="#0D1B2A"/>
+<text x="40" y="52" class="t1">Air Quality &amp; Smoke Node: wiring</text>
+<text x="40" y="80" class="t3">ESP32 + SGP30 (TVOC/eCO2) + DHT22 + MQ-2 smoke/gas · ESPHome</text>
+<line x1="40" y1="112" x2="84" y2="112" stroke="#378ADD" stroke-width="3"/><text x="94" y="117" class="t4">wiring as built and confirmed · pins named by GPIO number</text>
+<rect x="90" y="170" width="230" height="264" rx="10" fill="#1C3F6E" stroke="#378ADD" stroke-width="2"/>
+<text x="205.0" y="196" class="t2" text-anchor="middle">ESP32 dev board</text>
+<text x="205.0" y="216" class="t4" text-anchor="middle">pins by GPIO name</text>
+<text x="308" y="247" class="pin" text-anchor="end">3V3</text>
+<line x1="320" y1="242" x2="348" y2="242" stroke="#9AA5B4" stroke-width="2"/>
+<rect x="348" y="230" width="58" height="24" rx="12" fill="none" stroke="#378ADD" stroke-width="2"/>
+<text x="377.0" y="247" class="flag" text-anchor="middle" fill="#378ADD">3V3</text>
+<text x="308" y="281" class="pin" text-anchor="end">GND</text>
+<line x1="320" y1="276" x2="348" y2="276" stroke="#9AA5B4" stroke-width="2"/>
+<line x1="348" y1="276" x2="364" y2="276" stroke="#9AA5B4" stroke-width="2"/>
+<line x1="364" y1="265" x2="364" y2="287" stroke="#F2F4F7" stroke-width="2"/>
+<line x1="369" y1="269" x2="369" y2="283" stroke="#F2F4F7" stroke-width="2"/>
+<line x1="374" y1="273" x2="374" y2="279" stroke="#F2F4F7" stroke-width="2"/>
+<text x="308" y="315" class="pin" text-anchor="end">GPIO21 SDA</text>
+<line x1="320" y1="310" x2="348" y2="310" stroke="#9AA5B4" stroke-width="2"/>
+<text x="308" y="349" class="pin" text-anchor="end">GPIO22 SCL</text>
+<line x1="320" y1="344" x2="348" y2="344" stroke="#9AA5B4" stroke-width="2"/>
+<text x="308" y="383" class="pin" text-anchor="end">GPIO4</text>
+<line x1="320" y1="378" x2="348" y2="378" stroke="#9AA5B4" stroke-width="2"/>
+<text x="308" y="417" class="pin" text-anchor="end">GPIO34 ADC1</text>
+<line x1="320" y1="412" x2="348" y2="412" stroke="#9AA5B4" stroke-width="2"/>
+<rect x="820" y="150" width="280" height="196" rx="10" fill="#1C3F6E" stroke="#378ADD" stroke-width="2"/>
+<text x="960.0" y="176" class="t2" text-anchor="middle">SGP30</text>
+<text x="960.0" y="196" class="t4" text-anchor="middle">I²C · address 0x58</text>
+<text x="832" y="227" class="pin">VCC</text>
+<line x1="820" y1="222" x2="792" y2="222" stroke="#9AA5B4" stroke-width="2"/>
+<rect x="734" y="210" width="58" height="24" rx="12" fill="none" stroke="#378ADD" stroke-width="2"/>
+<text x="763.0" y="227" class="flag" text-anchor="middle" fill="#378ADD">3V3</text>
+<text x="832" y="261" class="pin">GND</text>
+<line x1="820" y1="256" x2="792" y2="256" stroke="#9AA5B4" stroke-width="2"/>
+<line x1="792" y1="256" x2="776" y2="256" stroke="#9AA5B4" stroke-width="2"/>
+<line x1="776" y1="245" x2="776" y2="267" stroke="#F2F4F7" stroke-width="2"/>
+<line x1="771" y1="249" x2="771" y2="263" stroke="#F2F4F7" stroke-width="2"/>
+<line x1="766" y1="253" x2="766" y2="259" stroke="#F2F4F7" stroke-width="2"/>
+<text x="832" y="295" class="pin">SDA</text>
+<line x1="820" y1="290" x2="792" y2="290" stroke="#9AA5B4" stroke-width="2"/>
+<text x="832" y="329" class="pin">SCL</text>
+<line x1="820" y1="324" x2="792" y2="324" stroke="#9AA5B4" stroke-width="2"/>
+<rect x="820" y="375" width="280" height="162" rx="10" fill="#1C3F6E" stroke="#378ADD" stroke-width="2"/>
+<text x="960.0" y="401" class="t2" text-anchor="middle">DHT22 (or DHT11)</text>
+<text x="960.0" y="421" class="t4" text-anchor="middle">temperature &amp; humidity</text>
+<text x="832" y="452" class="pin">VCC</text>
+<line x1="820" y1="447" x2="792" y2="447" stroke="#9AA5B4" stroke-width="2"/>
+<rect x="734" y="435" width="58" height="24" rx="12" fill="none" stroke="#378ADD" stroke-width="2"/>
+<text x="763.0" y="452" class="flag" text-anchor="middle" fill="#378ADD">3V3</text>
+<text x="832" y="486" class="pin">DATA</text>
+<line x1="820" y1="481" x2="792" y2="481" stroke="#9AA5B4" stroke-width="2"/>
+<text x="832" y="520" class="pin">GND</text>
+<line x1="820" y1="515" x2="792" y2="515" stroke="#9AA5B4" stroke-width="2"/>
+<line x1="792" y1="515" x2="776" y2="515" stroke="#9AA5B4" stroke-width="2"/>
+<line x1="776" y1="504" x2="776" y2="526" stroke="#F2F4F7" stroke-width="2"/>
+<line x1="771" y1="508" x2="771" y2="522" stroke="#F2F4F7" stroke-width="2"/>
+<line x1="766" y1="512" x2="766" y2="518" stroke="#F2F4F7" stroke-width="2"/>
+<rect x="820" y="565" width="280" height="196" rx="10" fill="#1C3F6E" stroke="#378ADD" stroke-width="2"/>
+<text x="960.0" y="591" class="t2" text-anchor="middle">MQ-2 module</text>
+<text x="960.0" y="611" class="t4" text-anchor="middle">smoke &amp; gas · heater</text>
+<text x="832" y="642" class="pin">VCC</text>
+<line x1="820" y1="637" x2="792" y2="637" stroke="#9AA5B4" stroke-width="2"/>
+<rect x="734" y="625" width="58" height="24" rx="12" fill="none" stroke="#F5800A" stroke-width="2"/>
+<text x="763.0" y="642" class="flag" text-anchor="middle" fill="#F5800A">5V</text>
+<text x="832" y="676" class="pin">GND</text>
+<line x1="820" y1="671" x2="792" y2="671" stroke="#9AA5B4" stroke-width="2"/>
+<line x1="792" y1="671" x2="776" y2="671" stroke="#9AA5B4" stroke-width="2"/>
+<line x1="776" y1="660" x2="776" y2="682" stroke="#F2F4F7" stroke-width="2"/>
+<line x1="771" y1="664" x2="771" y2="678" stroke="#F2F4F7" stroke-width="2"/>
+<line x1="766" y1="668" x2="766" y2="674" stroke="#F2F4F7" stroke-width="2"/>
+<text x="832" y="710" class="pin">AO</text>
+<line x1="820" y1="705" x2="792" y2="705" stroke="#9AA5B4" stroke-width="2"/>
+<text x="832" y="744" class="pin">DO</text>
+<line x1="820" y1="739" x2="792" y2="739" stroke="#9AA5B4" stroke-width="2"/>
+<text x="784" y="744" class="t4" text-anchor="end">not used</text>
+<polyline points="348,310 560,310 560,290 792,290" fill="none" stroke="#378ADD" stroke-width="3"/>
+<polyline points="348,344 600,344 600,324 792,324" fill="none" stroke="#378ADD" stroke-width="3"/>
+<polyline points="348,378 640,378 640,481 792,481" fill="none" stroke="#378ADD" stroke-width="3"/>
+<polyline points="792,705 720,705" fill="none" stroke="#378ADD" stroke-width="3"/>
+<rect x="640" y="696" width="80" height="18" rx="3" fill="#0D1B2A" stroke="#F2F4F7" stroke-width="2"/>
+<text x="680.0" y="689" class="pin" text-anchor="middle">R1 10 kΩ</text>
+<polyline points="640,705 560,705" fill="none" stroke="#378ADD" stroke-width="3"/>
+<circle cx="560" cy="705" r="5" fill="#378ADD"/>
+<polyline points="348,412 560,412 560,705" fill="none" stroke="#378ADD" stroke-width="3"/>
+<line x1="560" y1="705" x2="560" y2="727" stroke="#378ADD" stroke-width="3"/>
+<rect x="551" y="727" width="18" height="60" rx="3" fill="#0D1B2A" stroke="#F2F4F7" stroke-width="2"/>
+<text x="578" y="762.0" class="pin">R2 15 kΩ</text>
+<line x1="560" y1="787" x2="560" y2="801" stroke="#9AA5B4" stroke-width="2"/>
+<line x1="549" y1="801" x2="571" y2="801" stroke="#F2F4F7" stroke-width="2"/>
+<line x1="553" y1="806" x2="567" y2="806" stroke="#F2F4F7" stroke-width="2"/>
+<line x1="557" y1="811" x2="563" y2="811" stroke="#F2F4F7" stroke-width="2"/>
+<text x="290" y="747" class="t4">divider: 5 V → about 3.0 V at GPIO34</text>
+<rect x="90" y="560" width="230" height="128" rx="10" fill="#1C3F6E" stroke="#378ADD" stroke-width="2"/>
+<text x="205.0" y="586" class="t2" text-anchor="middle">External 5 V supply</text>
+<text x="205.0" y="606" class="t4" text-anchor="middle">powers the MQ-2 heater</text>
+<text x="308" y="637" class="pin" text-anchor="end">+5V</text>
+<line x1="320" y1="632" x2="348" y2="632" stroke="#9AA5B4" stroke-width="2"/>
+<rect x="348" y="620" width="58" height="24" rx="12" fill="none" stroke="#F5800A" stroke-width="2"/>
+<text x="377.0" y="637" class="flag" text-anchor="middle" fill="#F5800A">5V</text>
+<text x="308" y="671" class="pin" text-anchor="end">GND</text>
+<line x1="320" y1="666" x2="348" y2="666" stroke="#9AA5B4" stroke-width="2"/>
+<line x1="348" y1="666" x2="364" y2="666" stroke="#9AA5B4" stroke-width="2"/>
+<line x1="364" y1="655" x2="364" y2="677" stroke="#F2F4F7" stroke-width="2"/>
+<line x1="369" y1="659" x2="369" y2="673" stroke="#F2F4F7" stroke-width="2"/>
+<line x1="374" y1="663" x2="374" y2="669" stroke="#F2F4F7" stroke-width="2"/>
+<line x1="40" y1="854" x2="1160" y2="854" stroke="#1C3F6E" stroke-width="2"/>
+<text x="40" y="876" class="note"><tspan class="k">⏚ All grounds connect together</tspan>, including the external 5 V supply’s ground. A missing common ground is the classic cause of wrong readings.</text>
+<text x="40" y="902" class="note"><tspan class="k">5 V</tspan> means the external supply, not a board pin: the MQ-2 heater wants more current than the board should give (see Lessons).</text>
+<text x="40" y="928" class="note">MQ-2 AO swings up to 5 V; the ESP32 ADC reads only to about 3.1 V, so R1/R2 bring it down. Use an ADC1 pin: ADC2 stops working while Wi-Fi is on.</text>
+<text x="40" y="954" class="note">GPIO4 and GPIO34 are not strapping pins, so they can’t stop the board from booting. Boards differ in pin order: follow the GPIO labels on your board.</text>
+</svg>
