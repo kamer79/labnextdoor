@@ -7,21 +7,32 @@ Each prompt is written to fill one specific spot on the website.
 
 ## 1. How to use these prompts
 
-**Paste the style block first, then the prompt.**
-Every image starts with the same style block, so the whole site looks like one series.
+**The pattern: the Lab Doctor banner.**
+The Lab Doctor page banner (`assets/images/lab-doctor.webp`) is the reference look. Every new image should feel like it belongs next to it.
+- **Room:** a dark navy room with deep blue ambient light.
+- **Glow:** bright neon-blue lines (heartbeat, circuit or signal lines) floating in the background.
+- **Orange:** used only for one or two accents: an alert, a highlight or a warm desk light.
+- **Composition:** the maker on the left doing something, and the project's "hero object" on the right with a friendly cartoon face where it fits.
+- **Desk props:** a coffee mug, a small plant pot and a phone or screen.
 
-> **STYLE BLOCK:** 3D animated-film style, soft clay-like materials, warm cinematic lighting, clean uncluttered composition, friendly and slightly humorous mood. Colour palette: deep navy (#0D1B2A) and dark blue (#1C3F6E) backgrounds, bright blue (#378ADD) light and glow accents, orange (#F5800A) highlights. No green anywhere. No text, no letters, no logos, no watermarks.
+If your image tool accepts a reference picture, upload the Lab Doctor banner with every prompt.
+
+**Paste the style block first, then the character, then the prompt.**
+
+> **STYLE BLOCK:** 3D animated-film style, soft rounded shapes, cosy cinematic lighting. Dark navy room (#0D1B2A) with deep blue ambient light (#1C3F6E), glowing neon-blue lines and accents (#378ADD) floating in the background, one or two warm orange accents (#F5800A) for alerts or highlights only, warm orange rim light on the desk. Wide 16:9 composition: main character on the left, hero object on the right, desk props in the foreground (coffee mug, small potted plant, phone). Keep all important parts inside the middle 80% of the picture. No green surfaces or green lights (plant leaves are fine). No text, no letters, no logos, no watermarks.
 
 **Use the same main character every time.**
-This description comes from your own earlier prompt, so change it if you like:
+Your Lab Doctor banner and your About portrait show slightly different versions of you (curly hair vs short hair). I based this on the **About portrait**, because it's the image people see as "you" on the home page. Change it if you prefer the other.
 
-> **CHARACTER:** the Lab Next Door maker, a friendly man in his 40s with short dark hair and a light stubble, wearing a blue shirt with rolled-up sleeves.
+> **CHARACTER:** the Lab Next Door maker, a friendly Middle-Eastern man in his 40s, short dark hair greying at the sides, neat salt-and-pepper stubble, black rectangular glasses, blue button-up shirt with rolled-up sleeves, black smartwatch, warm confident smile.
+
+**Where banners go on the site:** directly under the status line at the top of each project page, exactly like Lab Doctor. Each banner also becomes that page's link-preview picture, cropped to 1200 × 630. That's why the important parts must stay inside the middle 80%.
 
 **Sizes to ask for:**
 
 | Where it goes | Shape | Size |
 |---|---|---|
-| Project cards and page banners | wide (16:9) | 1600 × 900 |
+| Project page banners (the Lab Doctor spot) | wide (16:9) | at least 1600 × 900 |
 | ESP32 node cards and lesson banners | 4:3 | 1200 × 900 |
 | Journey chapters | wide (16:9) | 1600 × 900 |
 
@@ -66,30 +77,29 @@ This description comes from your own earlier prompt, so change it if you like:
 
 ---
 
-## 3. Project cards (home page and the top of each project page)
+## 3. Project page banners (same spot as Lab Doctor)
 
-**P1 · Lab Doctor**
-> STYLE BLOCK. A friendly cartoon doctor's stethoscope, made of glowing blue cable, listening to a small server rack that has a calm face. Floating heartbeat lines in blue, one small orange alert bubble. A phone nearby shows an alert badge (no readable text). Dark navy background, hospital-meets-homelab humour.
+Use: STYLE BLOCK + CHARACTER + the prompt.
 
-**P2 · MakerMind**
-> STYLE BLOCK. A glowing blue brain made of circuit traces floats above a 3D printer, sending ideas to it as small orange sparks. Sketches of parts and gears orbit around the brain. Clean dark navy background.
+**P1 · Lab Doctor:** ✅ done (it's the reference image).
 
-**P3 · MakerMind NoteAI**
-> STYLE BLOCK. An open notebook whose handwritten pages lift off and turn into neat floating cards, sorted by a soft blue glow. A small orange spark marks the most important card. Phone and laptop in the background, minimalist.
+**P2 · MakerMind** (`projects/makermind/`) ✅ done
+> The maker sits at the desk on the left, sketching a part on a tablet. On the right, a friendly 3D printer with a cartoon face prints the same part. A glowing blue brain made of circuit lines floats between them, sending small orange sparks of ideas from the tablet to the printer. Blue circuit lines glow in the dark background.
 
-**P4 · KlipperScreen Controller**
-> STYLE BLOCK. Close-up of a small 5-inch touchscreen mounted next to a 3D printer, showing an abstract printer-control layout made of blue and orange tiles (no text). A finger taps the screen. Behind it, a small bare single-board computer in a printed case. Workshop lighting.
+**P3 · MakerMind NoteAI** (`projects/makermind-noteai/`) ✅ done
+> The maker on the left holds a phone and looks pleased. On the right, a messy stack of paper notes lifts off the desk and turns into neat glowing blue cards that sort themselves in the air. One card glows orange as the most important. A friendly little notebook with a cartoon face sits on the desk.
 
-**P5 · ESP32 Sensor Nodes**
-> STYLE BLOCK. Eight tiny printed enclosures standing in a row like little robots. Each holds a small circuit board, with tiny antennas, sensors and LEDs glowing blue and orange. Two of them are finished and lit up, the rest are half-built with parts beside them. Workbench with a soldering iron.
+**P4 · KlipperScreen Controller** (`projects/klipperscreen-controller/`) ✅ done
+> The maker on the left taps a small 5-inch touchscreen on a stand. The screen shows an abstract layout of blue and orange tiles (no text). On the right, a friendly 3D printer with a cartoon face is printing a blue part, with a warm orange glow from its nozzle. A small bare single-board computer in a printed case sits behind the screen. Blue signal lines link the screen to the printer.
 
-**P6 · Local AI & Infrastructure**
-> STYLE BLOCK. A neat cluster of four mini PCs stacked in a 3D-printed rack, joined by blue light. A fifth small machine sits slightly apart like a referee holding a tiny whistle (the tie-breaker). Above them floats a small glowing AI chat bubble. Dark navy server room, cosy rather than corporate.
+**P5 · ESP32 Sensor Nodes** (`projects/esp32-sensor-node/`) ✅ done
+> The maker on the left holds a small ESP32 board in a blue 3D-printed case, with a magnifying glass. On the right, a row of tiny printed sensor nodes with cute cartoon faces stand like little robots. Two are lit up with blue status LEDs, the rest are half-built. Thin blue wireless signal arcs rise from them into the dark background. A soldering iron rests on the desk with a small orange glow at its tip.
 
-**P7 · Home Automation**
-> STYLE BLOCK. Cut-away cartoon house with rooms lit in blue. Thin glowing lines connect sensors, lights, a water valve and a phone to one central glowing hub in the middle of the house. A desk screen in one room shows weather and printer icons (no text). Warm night scene.
+**P6 · Local AI & Infrastructure** (`projects/local-ai-infrastructure/`) ✅ done
+> The maker on the left leans on the desk with a laptop and looks proud. On the right, a neat stack of four mini PCs in a 3D-printed rack, glowing blue, has a friendly cartoon face on the front. A fifth small machine sits slightly apart, wearing a tiny referee whistle (the tie-breaker). Above the rack floats a glowing blue chat bubble with a small orange spark, representing the local AI. Blue network lines join everything.
 
----
+**P7 · Home Automation** (`projects/home-automation/`)
+> The maker on the left holds a phone that shows a simple blue and orange tile dashboard (no text). On the right, a glowing blue cut-away model of a small house sits on the desk, with tiny lit rooms, a water valve, a light bulb and sensors. Thin glowing lines connect them all to one friendly hub with a cartoon face in the middle of the house. One orange alert bubble pops up above the valve.
 
 ## 4. ESP32 nodes (one card each on the ESP32 page)
 
@@ -154,7 +164,7 @@ Illustrations only, not wiring diagrams. See "About schematics" above.
 **X1 · 404 page** ("page not found")
 > STYLE BLOCK + CHARACTER. The maker holds a flashlight in a dark server room, looking behind a rack for a missing page. Only a stray cable and a curious small robot are there. Playful.
 
-**X2 · About section portrait**
+**X2 · About section portrait:** ✅ done (now on the home page).
 > STYLE BLOCK + CHARACTER. Friendly half-body portrait of the maker at his workbench, holding a small printed enclosure, with a 3D printer and a small server rack softly blurred behind him. Smiling at the camera.
 
 ---

@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.16 — Project page banners — 2026-12-19
+- Banner illustrations in the Lab Doctor style (navy, neon blue, orange accents) on five more project pages: MakerMind, MakerMind NoteAI, KlipperScreen Controller, ESP32 Sensor Nodes and Local AI & Infrastructure.
+- Each page now has its own link-preview picture (1200×630).
+- Made with Canva's image generator using the Lab Doctor banner and the About portrait as references; optimized to WebP (about 90–110 KB each).
+- The Home Automation banner is still to come.
+
 ## v0.2.15 — First illustrations — 2026-12-19
 - Lab Doctor page: illustration banner (a doctor listening to a smiling server), also used as that page's link-preview image.
 - Home page About section: illustration of the maker at the workbench, beside the text (stacks on phones).
