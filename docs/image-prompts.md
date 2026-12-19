@@ -98,7 +98,7 @@ Use: STYLE BLOCK + CHARACTER + the prompt.
 **P6 · Local AI & Infrastructure** (`projects/local-ai-infrastructure/`) ✅ done
 > The maker on the left leans on the desk with a laptop and looks proud. On the right, a neat stack of four mini PCs in a 3D-printed rack, glowing blue, has a friendly cartoon face on the front. A fifth small machine sits slightly apart, wearing a tiny referee whistle (the tie-breaker). Above the rack floats a glowing blue chat bubble with a small orange spark, representing the local AI. Blue network lines join everything.
 
-**P7 · Home Automation** (`projects/home-automation/`)
+**P7 · Home Automation** (`projects/home-automation/`) ✅ done
 > The maker on the left holds a phone that shows a simple blue and orange tile dashboard (no text). On the right, a glowing blue cut-away model of a small house sits on the desk, with tiny lit rooms, a water valve, a light bulb and sensors. Thin glowing lines connect them all to one friendly hub with a cartoon face in the middle of the house. One orange alert bubble pops up above the valve.
 
 ## 4. ESP32 nodes (one card each on the ESP32 page)

@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.17 — Home Automation banner — 2026-12-19
+- Home Automation page: banner illustration in the Lab Doctor style (the maker with a phone dashboard beside a glowing cut-away house connected to one friendly hub). All seven project pages now have a banner.
+- The page has its own link-preview picture (1200×630).
+- Banner optimized to WebP (about 100 KB).
+
 ## v0.2.16 — Project page banners — 2026-12-19
 - Banner illustrations in the Lab Doctor style (navy, neon blue, orange accents) on five more project pages: MakerMind, MakerMind NoteAI, KlipperScreen Controller, ESP32 Sensor Nodes and Local AI & Infrastructure.
 - Each page now has its own link-preview picture (1200×630).
