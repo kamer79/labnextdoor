@@ -12,16 +12,16 @@
   <meta property="og:title" content="Lab Doctor — Lab Next Door">
   <meta property="og:description" content="Lab Doctor — a troubleshooting tool for a Proxmox homelab: spots known failures, explains them in plain language and alerts your phone.">
   <meta property="og:url" content="https://kamer79.github.io/labnextdoor/projects/lab-doctor/">
-  <meta property="og:image" content="https://kamer79.github.io/labnextdoor/assets/optimized/social-card.jpg">
+  <meta property="og:image" content="https://kamer79.github.io/labnextdoor/assets/optimized/social-lab-doctor.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Lab Next Door puzzle logo with the tagline Build it. Break it. Fix it. Share it.">
+  <meta property="og:image:alt" content="Cartoon illustration: a doctor listens to a smiling home server with a glowing stethoscope while a phone shows an alert">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/optimized/favicon-32.png">
   <link rel="apple-touch-icon" href="../../assets/optimized/apple-touch-icon.png">
-  <link rel="stylesheet" href="../../css/style.css?v=0.2.14">
-  <link rel="stylesheet" href="../../css/components.css?v=0.2.14">
-  <link rel="stylesheet" href="../../css/responsive.css?v=0.2.14">
+  <link rel="stylesheet" href="../../css/style.css?v=0.2.15">
+  <link rel="stylesheet" href="../../css/components.css?v=0.2.15">
+  <link rel="stylesheet" href="../../css/responsive.css?v=0.2.15">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,7 @@
     <h1>Lab Doctor</h1>
     <p class="lead">A troubleshooting tool for a Proxmox homelab. It spots known failures, explains them in plain language with the known fix, and alerts your phone.</p>
     <span class="status">v0.9.13 · running in the lab</span>
+    <figure class="page-banner"><img src="../../assets/images/lab-doctor.webp" width="1600" height="900" alt="Cartoon illustration: a doctor listens to a smiling home server with a glowing stethoscope while a heartbeat line glows behind it and a phone on the desk shows an alert bell"></figure>
     <section class="feature"><h3>What it checks</h3><p>Every 5 minutes:</p><ul><li><strong>Cluster &amp; nodes</strong> — quorum, nodes online, disks, guests that should be running, resource pressure</li><li><strong>Storage &amp; backups</strong> — storage availability, last backup age and result, network shares</li><li><strong>Network</strong> — packet loss, a test download (catches a dead internet line), DNS and ad-blocker answers</li><li><strong>Self-hosted apps</strong> — media, photo and AI services answer, plus their own health pages</li></ul><p>Every 6 hours it also compares installed versions with the latest releases.</p></section>
     <section class="feature"><h3>How it tells you</h3><ul><li>Phone alerts through Home Assistant — critical ones ring even on silent</li><li>A Telegram fallback when Home Assistant itself is down</li><li>An outside heartbeat that notices if power or internet is cut</li><li>Debounced: a problem must last two checks before you are told</li></ul></section>
     <section class="feature"><h3>Safety first</h3><p>Its checks only look. It changes something only when you approve it — like starting a stopped guest with one click — and every approved action is written to an audit log. Passwords and keys are scrubbed from everything it shows, including the “Generate prompt” report you can paste into an outside AI for a second opinion.</p></section>
@@ -46,7 +47,7 @@
     <section class="feature"><h3>What’s next</h3><p>On the roadmap: a dependency map (service → guest → node → storage and network), grouped incidents so one fault raises one alert instead of many, and deeper backup checks. The plan is to publish it as open source (MIT) at v1.0 once it works as a generic, setup-wizard tool.</p></section>
     <section class="feature"><h3>What went wrong</h3><p>Real incidents from building it, including the update that locked a browser tab out of its own app, are on the <a href="../../notes/index.html#lab-doctor-dev">Lessons learned</a> page.</p></section>
   </main>
-  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.14</span></footer>
-  <script src="../../js/circuit-background.js?v=0.2.14"></script>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.15</span></footer>
+  <script src="../../js/circuit-background.js?v=0.2.15"></script>
 </body>
 </html>

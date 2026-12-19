@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.15 — First illustrations — 2026-12-19
+- Lab Doctor page: illustration banner (a doctor listening to a smiling server), also used as that page's link-preview image.
+- Home page About section: illustration of the maker at the workbench, beside the text (stacks on phones).
+- Images optimized to WebP (about 110–130 KB each).
+
 ## v0.2.14 — Layout fix after updates — 2026-12-19
 - Fixed the ESP32 page spilling off the right side on laptops. A browser could keep the old style file after the update, which left the wiring diagrams at full size and stretched the cards.
 - Style and script links now carry the site version (`?v=0.2.14`), so every update loads the matching style file.

@@ -71,3 +71,10 @@ nav a[aria-current="true"] { color:var(--orange); }
 .wiring span{display:block;padding:8px 12px;font-size:.8rem;color:var(--blue)}
 .wiring:hover,.wiring:focus-visible{border-color:var(--orange)}
 .wiring:hover span{color:var(--orange)}
+
+/* v0.2.15 illustrations */
+.page-banner{margin:1.5rem 0 0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.page-banner img,.about-figure img{display:block;width:100%;height:auto}
+.about-body{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2rem;align-items:center}
+.about-figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+@media (max-width:800px){.about-body{grid-template-columns:minmax(0,1fr)}}
