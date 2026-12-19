@@ -19,9 +19,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/optimized/favicon-32.png">
   <link rel="apple-touch-icon" href="../../assets/optimized/apple-touch-icon.png">
-  <link rel="stylesheet" href="../../css/style.css?v=0.2.18">
-  <link rel="stylesheet" href="../../css/components.css?v=0.2.18">
-  <link rel="stylesheet" href="../../css/responsive.css?v=0.2.18">
+  <link rel="stylesheet" href="../../css/style.css?v=0.2.19">
+  <link rel="stylesheet" href="../../css/components.css?v=0.2.19">
+  <link rel="stylesheet" href="../../css/responsive.css?v=0.2.19">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -37,12 +37,12 @@
   <main id="main" class="section section-wrap page-body">
     <p class="eyebrow">IOT</p>
     <h1>ESP32 Sensor Nodes</h1>
-    <p class="lead">A growing family of small Wi-Fi boards around the house: a Bluetooth proxy, presence, air quality, light, a desk status screen and an off-grid mesh radio. Most run ESPHome and report straight to Home Assistant.</p>
-    <span class="status">8 nodes · 2 built · the rest on the bench</span>
+    <p class="lead">A growing family of small Wi-Fi boards around the house: a Bluetooth proxy, TV ambient lighting, a smart switch, a Lab Doctor sentinel, a desk assistant and sensor nodes for presence, light and air quality. Most report straight to Home Assistant.</p>
+    <span class="status">Built, on the bench and planned</span>
     <figure class="page-banner"><img src="../../assets/images/esp32-sensor-node.webp" width="1600" height="900" alt="Cartoon illustration: the maker inspects a small board in a blue printed case through a magnifying glass, beside a row of tiny smiling sensor robots sending wireless signals"></figure>
     <section class="feature"><h3>The common recipe</h3><ul>
       <li><strong>Boards:</strong> ESP32 (WROOM and S3) for new builds; ESP8266 boards for the early ones</li>
-      <li><strong>Firmware:</strong> mostly ESPHome; Meshtastic for the mesh radio</li>
+      <li><strong>Firmware:</strong> mostly ESPHome; WLED for the lighting; Meshtastic for the planned mesh radio</li>
       <li><strong>Home Assistant:</strong> ESPHome nodes connect to it over the local network</li>
       <li><strong>Enclosures:</strong> 3D-printed cases as nodes leave the bench (the Bluetooth proxy already has one)</li></ul></section>
     <h2 class="group-title">The nodes</h2>
@@ -50,9 +50,18 @@
       <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/bluetooth-proxy.webp" width="1000" height="563" loading="lazy" alt="Illustration: an ESP32 in a blue 3D-printed case sending Bluetooth waves to a toothbrush, a thermometer and a key tag"><span class="tag">Running</span><h3>Bluetooth Proxy for Home Assistant</h3>
         <dl><dt>Board</dt><dd>ESP32 dev board, in a 3D-printed case</dd><dt>Sensors</dt><dd>The ESP32’s built-in Bluetooth radio</dd><dt>Software</dt><dd>ESPHome (Bluetooth proxy)</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
         <p class="lesson-learned">Working in the house now. It listens for Bluetooth devices and passes them to Home Assistant over Wi-Fi, so Bluetooth gadgets far from the server can still be seen.</p></article>
-      <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/minibot.webp" width="1000" height="563" loading="lazy" alt="Illustration: a small robot-shaped desk gadget whose screen shows weather, 3D printer and filament icons"><span class="tag">Built</span><h3>MiniBot Desktop Assistant</h3>
-        <dl><dt>Board</dt><dd>ESP32 dev board</dd><dt>Sensors</dt><dd>0.96-inch OLED display</dd><dt>Software</dt><dd>ESPHome</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
-        <p class="lesson-learned">A desk status screen rather than a sensor node: it cycles through the weather, 3D printer status and Spoolman filament levels, all pulled from Home Assistant.</p></article>
+      <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/wled-ambient.webp" width="1000" height="563" loading="lazy" alt="Illustration: a TV in a dark room with an LED strip behind it glowing in the colours of the picture, and a small ESP32 in a blue case on the TV stand"><span class="tag">Built</span><h3>WLED TV Ambient Lighting</h3>
+        <dl><dt>Board</dt><dd>ESP32</dd><dt>Hardware</dt><dd>LED strip behind the TV · HDMI capture device</dd><dt>Software</dt><dd>WLED</dd></dl>
+        <p class="lesson-learned">Ambient lighting for the TV: an HDMI capture device reads the picture, and the LED strip behind the screen follows its colours.</p></article>
+      <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/relay-switch.webp" width="1000" height="563" loading="lazy" alt="Illustration: an ESP32 and a single relay module in an open printed case, wired to a light switch and a glowing bulb"><span class="tag">Built</span><h3>Smart Relay Switch</h3>
+        <dl><dt>Board</dt><dd>ESP32</dd><dt>Hardware</dt><dd>1-channel relay</dd></dl>
+        <p class="lesson-learned">A DIY take on a mini smart switch like the Sonoff Mini. The ESP32 has plenty of spare GPIO pins, so the same switch can grow extra buttons or sensors later.</p></article>
+      <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/sentinel.webp" width="1000" height="563" loading="lazy" alt="Illustration: a small ESP32 in a blue case with a friendly face standing guard beside a server rack"><span class="tag">Lab Doctor</span><h3>Lab Doctor ESP32 Sentinel</h3>
+        <dl><dt>Board</dt><dd>ESP32</dd><dt>Works with</dt><dd><a href="../lab-doctor/index.html">Lab Doctor</a></dd></dl>
+        <p class="lesson-learned">A small ESP32 companion for Lab Doctor, the homelab health monitor. More details as Lab Doctor gets closer to v1.0.</p></article>
+      <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/minibot.webp" width="1000" height="563" loading="lazy" alt="Illustration: a small robot-shaped desk gadget whose screen shows weather, 3D printer and filament icons"><span class="tag">Upgrade planned</span><h3>MiniBot Desktop Assistant</h3>
+        <dl><dt>Board</dt><dd>ESP32 now · ESP32-S3 for the next version</dd><dt>Hardware</dt><dd>Now: 0.96-inch OLED display · Next: microphone, speaker and a bigger screen</dd><dt>Software</dt><dd>ESPHome</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
+        <p class="lesson-learned">A small desk assistant. The next version moves to an ESP32-S3 with a microphone, speaker and screen for a better result. Showing the weather, 3D printer status and filament levels from Home Assistant is planned.</p></article>
       <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/air-quality.webp" width="1000" height="563" loading="lazy" alt="Illustration: exploded view of an air quality node, with an ESP32, gas sensor and temperature sensor above an open printed case and wisps of smoke"><span class="tag">Documented</span><h3>Air Quality &amp; Smoke Node</h3>
         <dl><dt>Board</dt><dd>ESP32</dd><dt>Sensors</dt><dd>SGP30 (TVOC and eCO2) over I2C on GPIO 21/22 · MQ-2 smoke and gas · DHT11/DHT22 temperature and humidity</dd><dt>Software</dt><dd>ESPHome</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
         <p class="lesson-learned">Build guide and wiring written up (diagram below). The MQ-2’s heater gets its own 5 V supply rather than power from the board.</p>
@@ -64,19 +73,19 @@
       <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/presence-environment.webp" width="1000" height="563" loading="lazy" alt="Illustration: a breadboard prototype with small boards, sensors and jumper wires next to a multimeter"><span class="tag">Prototyping</span><h3>Presence &amp; Environment Node</h3>
         <dl><dt>Board</dt><dd>ESP32 WROOM, D1 Mini and NodeMCU (ESP8266)</dd><dt>Sensors</dt><dd>Ai-Thinker Rd-04 10 GHz radar · RCWL-0516 microwave presence · DHT11/DHT22 · passive buzzer · I2S audio experiments</dd><dt>Software</dt><dd>ESPHome</dd><dt>Home Assistant</dt><dd>Yes</dd></dl>
         <p class="lesson-learned">Breadboard prototypes with radar presence sensors, temperature and sound.</p></article>
-      <article class="lesson node"><span class="tag">Planning</span><h3>LoRa Mesh Node</h3>
+    </div>
+    <h2 class="group-title">Planned</h2>
+    <div class="lessons">
+      <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/lora-mesh.webp" width="1000" height="563" loading="lazy" alt="Illustration: small battery-powered nodes on poles passing blue signals across dark hills, with an ESP32, LoRa antenna and 18650 battery beside a pencil sketch"><span class="tag">Planning</span><h3>LoRa Mesh Node</h3>
         <dl><dt>Board</dt><dd>ESP32 with a LoRa module</dd><dt>Sensors</dt><dd>LoRa radio · 18650 battery with TP4056 charger, power switch and voltage regulator</dd><dt>Software</dt><dd>Meshtastic (browser flasher)</dd><dt>Home Assistant</dt><dd>No — a standalone off-grid mesh node</dd></dl>
         <p class="lesson-learned">Wiring guide drawn up; a 3D-printed enclosure is planned.</p></article>
-      <article class="lesson node"><span class="tag">Earlier builds</span><h3>Earlier ESP8266 Nodes</h3>
-        <dl><dt>Board</dt><dd>ESP8266 · NodeMCU Lolin · D1 Mini · ESP-01S</dd><dt>Sensors</dt><dd>DHT11/DHT22 temperature and humidity</dd><dt>Software</dt><dd>ESPHome, Tasmota, MQTT and Blynk</dd><dt>Home Assistant</dt><dd>Yes, via ESPHome or MQTT</dd></dl>
-        <p class="lesson-learned">Where it started. These builds taught the power and logic-level lessons on the Lessons page.</p></article>
-      <article class="lesson node"><span class="tag">Design stage</span><h3>TinyML Vibration Monitor</h3>
-        <dl><dt>Board</dt><dd>ESP32-S3 DevKitC-1</dd><dt>Sensors</dt><dd>MPU6050 or ADXL345 accelerometer (proposed)</dd><dt>Software</dt><dd>ESP-DSP with a small autoencoder/MLP model · FreeRTOS · MQTT</dd><dt>Home Assistant</dt><dd>Planned, via MQTT</dd></dl>
-        <p class="lesson-learned">An idea for predictive maintenance: learn a machine’s normal vibration and flag anything unusual. Not built yet.</p></article>
+      <article class="lesson node"><img class="node-img" src="../../assets/images/esp32/plant-irrigation.webp" width="1000" height="563" loading="lazy" alt="Illustration: potted plants on a windowsill with moisture probes and thin tubes fed by a small pump and an ESP32 in a blue case, beside a pencil sketch of the plan"><span class="tag">Planning</span><h3>Plant Irrigation</h3>
+        <dl><dt>Board</dt><dd>ESP32</dd><dt>Home Assistant</dt><dd>Planned</dd></dl>
+        <p class="lesson-learned">Automatic watering for the plants. In the planning stage.</p></article>
     </div>
     <section class="feature"><h3>What went wrong</h3><p>The useful failures from these builds (power, boot pins, logic levels and more) are on the <a href="../../notes/index.html#esp32-electronics">Lessons learned</a> page.</p></section>
   </main>
-  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.18</span></footer>
-  <script src="../../js/circuit-background.js?v=0.2.18"></script>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.19</span></footer>
+  <script src="../../js/circuit-background.js?v=0.2.19"></script>
 </body>
 </html>

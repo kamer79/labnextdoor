@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.2.19 — ESP32 projects and automations update — 2026-12-19
+- ESP32 page: new cards for WLED TV ambient lighting, a 1-channel smart relay switch and the Lab Doctor ESP32 Sentinel, each with an illustration.
+- MiniBot card updated: the next version moves to an ESP32-S3 with a microphone, speaker and screen; its Home Assistant display is planned.
+- New "Planned" section with the LoRa mesh node and plant irrigation, both illustrated.
+- Removed the TinyML vibration monitor and earlier ESP8266 cards.
+- Home Automation page: new Automations section (battery watch for sensors, cameras and the door lock; 3D printer and filament alerts with Klipper, Moonraker and Spoolman; Lab Doctor alerts).
+
 ## v0.2.18 — ESP32 node pictures — 2026-12-19
 - ESP32 Sensor Nodes page: illustrations at the top of five node cards (Bluetooth Proxy, MiniBot, Air Quality, mmWave Presence, and Presence & Environment), in the same navy, blue and orange style.
 - They are illustrations, not wiring diagrams; the real wiring diagrams are unchanged.
