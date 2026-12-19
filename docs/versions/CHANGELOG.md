@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.2.22 — Home page polish — 2026-12-19
+- "On the bench" projects now sit in a 3-column row on wide screens, so there is no empty gap after the third card.
+- The three "On the bench" cards get a status line, matching the cards above them.
+- The "27 lessons learned" counter is now a link to the Lessons page.
+- The footer on every page shows when the site was last updated (Dec 2026) next to the version.
+- Removed a folder of test screenshots that had been published by mistake.
+
 ## v0.2.21 — About the maker — 2026-12-19
 - Home page: the About section now has a "Who's behind the lab" card introducing Karim Amer, an electrical and electronics engineer (telecom, 25 years of experience) from Cairo, Egypt, with how the tinkering and the smart home journey began.
 

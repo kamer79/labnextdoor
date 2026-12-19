@@ -81,3 +81,4 @@ nav a[aria-current="true"] { color:var(--orange); }
 .node-img{display:block;width:calc(100% + 2.8rem);max-width:none;height:auto;margin:-1.4rem -1.4rem 1rem;border-bottom:1px solid var(--line)}
 .node-list{margin:.6rem 0 0;padding-left:1.1rem;color:var(--off);font-size:.92rem}.node-list li{margin:.35rem 0}.node-note{margin:.8rem 0 0;color:#b5c1ce;font-size:.85rem}
 .about-me{margin-top:2.5rem;padding:1.6rem;border:1px solid var(--line);border-left:3px solid var(--orange);border-radius:12px;background:rgba(28,63,110,.25)}.about-me .eyebrow{margin:0}.about-me h3{font-size:1.8rem;margin:.4rem 0 .3rem}.about-me .about-role{color:var(--orange);font-size:.9rem;font-weight:700;margin:0 0 1rem}.about-me p{color:#b5c1ce;max-width:75ch}
+.stat-link{text-decoration:none;border-radius:12px;padding:.6rem .9rem;transition:background .2s ease}.stat-link:hover,.stat-link:focus-visible{background:rgba(28,63,110,.45)}.stat-link:hover span{color:var(--orange)}
