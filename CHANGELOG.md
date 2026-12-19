@@ -1,5 +1,8 @@
 # Lab Next Door Website — Version History
 
+## v0.2.21 — About the maker — 2026-12-19
+- Home page: the About section now has a "Who's behind the lab" card introducing Karim Amer, an electrical and electronics engineer (telecom, 25 years of experience) from Cairo, Egypt, with how the tinkering and the smart home journey began.
+
 ## v0.2.20 — Lab Doctor ESP32 Sentinel details — 2026-12-19
 - ESP32 page: the Lab Doctor ESP32 Sentinel moves to the Planned section (after Lab Doctor v1.0), with its three jobs: independent watchdog, rack status display and local alarm, plus what is still to be decided.
 - Lab Doctor page: the Sentinel is added to "What's next" as the step after v1.0.
