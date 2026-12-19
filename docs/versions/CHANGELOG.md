@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.2.12 — Lab Doctor v0.9.13 and the lock-out lesson — 2026-12-19
+- Lab Doctor page and card updated to v0.9.13: modular code, 61 automated tests, HTTPS with its own name-constrained certificate authority, and the updated roadmap.
+- New lesson "Locked out of my own app after an update" (from Lab Doctor's LESSONS-LEARNED.md), in a new "Building Lab Doctor" group. 27 lessons in total; the home page counter is updated.
+
 ## v0.2.11 — Home Automation page — 2026-12-18
 - New Home Automation page built from confirmed project notes: what feeds Home Assistant, what reads from it, and how Lab Doctor uses it for phone alerts. The Smart Home card now links to it.
 - Local AI & Infrastructure page: Home Assistant is no longer listed as running on the cluster, which wasn't confirmed; it now appears under "Alongside it".
