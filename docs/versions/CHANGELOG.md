@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.14 — Layout fix after updates — 2026-12-19
+- Fixed the ESP32 page spilling off the right side on laptops. A browser could keep the old style file after the update, which left the wiring diagrams at full size and stretched the cards.
+- Style and script links now carry the site version (`?v=0.2.14`), so every update loads the matching style file.
+- The lesson and node grids can no longer be widened by their contents.
+
 ## v0.2.13 — ESP32 wiring diagrams — 2026-12-19
 - New wiring diagrams (SVG, site colours) for the Air Quality & Smoke node and the mmWave Presence & Light node, shown on their cards on the ESP32 page with a link to the full-size view.
 - Air Quality: SGP30 on GPIO 21/22, DHT22 on GPIO 4, MQ-2 on GPIO 34 through a 10 kΩ / 15 kΩ divider, MQ-2 heater on its own 5 V supply.
