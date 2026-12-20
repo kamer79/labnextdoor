@@ -3,6 +3,7 @@
 ## v0.2.24 — Why "Still Figuring It Out" — 2026-12-20
 - About section: new "Why 'Still Figuring It Out'?" part with Karim's puzzle story (500 to 10,000 pieces), his own rule "it's not the game, it's your brain", where the puzzle logo comes from, and a link to the lessons learned.
 - The hero button "Why 'Still Figuring It Out'?" now jumps straight to that answer.
+- Link to the BEITech podcast episode where Karim tells the story (in Arabic), including a direct link to the puzzle part at 47:09.
 
 ## v0.2.23 — Home lab benefits for everyone — 2026-12-20
 - New page "What a home lab can do for you" for non-technical visitors: the idea in one picture (devices → a small computer at home → your phone), seven everyday benefits with simple icons (home movie library, photo backup at home, fewer ads, one app for smart devices, battery warnings, alerts when something breaks, safe access from anywhere), and an honest "What it really takes".
