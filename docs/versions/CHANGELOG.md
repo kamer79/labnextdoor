@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.23 — Home lab benefits for everyone — 2026-12-20
+- New page "What a home lab can do for you" for non-technical visitors: the idea in one picture (devices → a small computer at home → your phone), seven everyday benefits with simple icons (home movie library, photo backup at home, fewer ads, one app for smart devices, battery warnings, alerts when something breaks, safe access from anywhere), and an honest "What it really takes".
+- Home page: a "New to all this?" teaser under the hero, linking to the new page.
+- Added the new page to the sitemap.
+
 ## v0.2.22 — Home page polish — 2026-12-19
 - "On the bench" projects now sit in a 3-column row on wide screens, so there is no empty gap after the third card.
 - The three "On the bench" cards get a status line, matching the cards above them.
