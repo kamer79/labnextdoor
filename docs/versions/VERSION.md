@@ -1,5 +1,5 @@
-# Version 0.2.24
+# Version 0.2.25
 
-The site remains a dependency-free static website. This update explains the "Still Figuring It Out" motto and the puzzle logo in the About section.
+The site remains a dependency-free static website. This update adds the water valve lesson (28 lessons).
 
 When bumping the version, also update every `?v=` in the page links and the "updated" month in the footer.

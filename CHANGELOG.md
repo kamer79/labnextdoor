@@ -1,5 +1,9 @@
 # Lab Next Door Website — Version History
 
+## v0.2.25 — The water valve lesson — 2026-12-20
+- New lesson "The main water valve was out of reach" in the "Alerts & smart home" group: the main shut-off valve sat outside the apartment in the building's service shaft with no power nearby, solved with an inline Z-Wave valve controller powered by a low-current cable from the kitchen window. Links to the BEITech podcast at 3:30. 28 lessons.
+- Home page counter updated to 28 lessons learned.
+
 ## v0.2.24 — Why "Still Figuring It Out" — 2026-12-20
 - About section: new "Why 'Still Figuring It Out'?" part with Karim's puzzle story (500 to 10,000 pieces), his own rule "it's not the game, it's your brain", where the puzzle logo comes from, and a link to the lessons learned.
 - The hero button "Why 'Still Figuring It Out'?" now jumps straight to that answer.
