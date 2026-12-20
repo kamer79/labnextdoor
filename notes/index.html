@@ -19,9 +19,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/optimized/favicon-32.png">
   <link rel="apple-touch-icon" href="../assets/optimized/apple-touch-icon.png">
-  <link rel="stylesheet" href="../css/style.css?v=0.2.24">
-  <link rel="stylesheet" href="../css/components.css?v=0.2.24">
-  <link rel="stylesheet" href="../css/responsive.css?v=0.2.24">
+  <link rel="stylesheet" href="../css/style.css?v=0.2.25">
+  <link rel="stylesheet" href="../css/components.css?v=0.2.25">
+  <link rel="stylesheet" href="../css/responsive.css?v=0.2.25">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -38,7 +38,7 @@
     <p class="eyebrow">LAB NOTES</p>
     <h1>Break it.<br><span class="accent">Lessons learned.</span></h1>
     <p class="lead">Real failures from building the lab — what broke, why, the fix, and what it taught me. New lessons get added each time a problem is solved.</p>
-    <span class="status">27 lessons so far</span>
+    <span class="status">28 lessons so far</span>
     <p class="jump"><a href="#networking">Networking (3)</a> · <a href="#linux-ssh">Linux &amp; SSH (4)</a> · <a href="#proxmox">Proxmox (4)</a> · <a href="#alerts-smart-home">Alerts &amp; smart home (2)</a> · <a href="#esp32-electronics">ESP32 &amp; electronics (7)</a> · <a href="#printing-3d">3D printing (5)</a> · <a href="#lab-doctor-dev">Building Lab Doctor (1)</a> · <a href="#apps">Apps (1)</a></p>
     <h2 class="group-title" id="networking">Networking</h2>
     <div class="lessons">
@@ -90,6 +90,10 @@
       <article class="lesson"><span class="tag">Lab Doctor</span><h3>Phone alerts silently stopped</h3>
         <dl><dt>What broke</dt><dd>Alerts stopped arriving on the phone with no error anywhere.</dd><dt>Why</dt><dd>Home Assistant had changed address, or the phone’s alert channel had been set to “Gentle.”</dd><dt>The fix</dt><dd>Reserve Home Assistant’s address on the router, and check the phone’s channel settings. A Telegram fallback now covers Home Assistant being down.</dd></dl>
         <p class="lesson-learned"><strong>Lesson:</strong> An alert system needs its own backup path — and fixed addresses for the things it depends on.</p></article>
+      <article class="lesson" id="water-valve"><span class="tag">Smart home</span><h3>The main water valve was out of reach</h3>
+        <dl><dt>The problem</dt><dd>A leak while the family is travelling could ruin the parquet floors, but the main water shut-off valve wasn’t inside the apartment.</dd><dt>Why it was hard</dt><dd>The plumbing layout put the valve outside, down in the building’s service shaft next to the water meter, with no power outlet anywhere near it.</dd><dt>The fix</dt><dd>An inline Z-Wave valve controller fitted on the main pipe, powered through a low-current cable run from the kitchen window down to the shaft. The Z-Wave hub stays inside the apartment, so the water can be shut off remotely from the phone.</dd></dl>
+        <p class="lesson-learned"><strong>Lesson:</strong> The best automation solves a real household problem, not a gadget wish. And when the device can’t sit where the power is, bring a thin cable to the device.</p>
+        <p class="lesson-source">Told in the <a href="https://www.youtube.com/watch?v=vRmeLGDpkKg&amp;t=210s" target="_blank" rel="noopener">BEITech podcast, from 3:30 ↗</a> (in Arabic)</p></article>
     </div>
     <h2 class="group-title" id="esp32-electronics">ESP32 &amp; electronics</h2>
     <div class="lessons">
@@ -148,7 +152,7 @@
         <p class="lesson-learned"><strong>Lesson:</strong> Test on the real device early. What works on a desktop can be unusable on a phone.</p></article>
     </div>
   </main>
-  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.24 · updated Dec 2026</span></footer>
-  <script src="../js/circuit-background.js?v=0.2.24"></script>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.25 · updated Dec 2026</span></footer>
+  <script src="../js/circuit-background.js?v=0.2.25"></script>
 </body>
 </html>

@@ -95,3 +95,4 @@ nav a[aria-current="true"] { color:var(--orange); }
 @media (max-width:560px){.benefit:last-child:nth-child(3n+1){display:flex}.benefit:last-child:nth-child(3n+1) h3{margin-top:.8rem}}
 .why{margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid var(--line);scroll-margin-top:6rem}.why h3{font-size:1.3rem;margin:0 0 .6rem;color:var(--off)}.why p{color:#b5c1ce}.why em{color:var(--orange);font-style:normal;font-weight:700}.why a{color:var(--orange)}
 .why .why-podcast{font-size:.9rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:10px;background:rgba(28,63,110,.25)}
+.lesson-source{margin:.6rem 0 0;color:var(--slate);font-size:.8rem}.lesson-source a{color:var(--orange)}
