@@ -1,5 +1,8 @@
 # Lab Next Door Website — Version History
 
+## v0.2.26 — Water valve lesson details — 2026-12-20
+- Water valve lesson: adds the Leak Gopher Z-Wave valve controller on SmartThings (later mixed with Home Assistant), the GE Z-Wave remote that closes the valve indoors even when the hub or internet is down, the ground-floor valve versus the 2nd-floor apartment, and the lesson "Sometimes a long wire is smarter than a battery."
+
 ## v0.2.25 — The water valve lesson — 2026-12-20
 - New lesson "The main water valve was out of reach" in the "Alerts & smart home" group: the main shut-off valve sat outside the apartment in the building's service shaft with no power nearby, solved with an inline Z-Wave valve controller powered by a low-current cable from the kitchen window. Links to the BEITech podcast at 3:30. 28 lessons.
 - Home page counter updated to 28 lessons learned.
