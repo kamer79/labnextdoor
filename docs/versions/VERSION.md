@@ -1,5 +1,5 @@
-# Version 0.2.32
+# Version 0.2.33
 
-The site remains a dependency-free static website. This update replaces the background with an interactive circuit diagram and adds a "Play with the circuit" control.
+The site remains a dependency-free static website. This update calms the labels (sentence case, no section numbers) and makes cards solid over the circuit background.
 
 When bumping the version, also update every `?v=` in the page links and the "updated" month in the footer.
