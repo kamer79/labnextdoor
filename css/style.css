@@ -1,6 +1,7 @@
+@font-face { font-family:"Inter"; src:url("../assets/fonts/inter-latin-wght.woff2") format("woff2"); font-weight:100 900; font-style:normal; font-display:swap; }
 :root {
   --mid: #0D1B2A; --deep: #1C3F6E; --blue: #378ADD; --orange: #F5800A;
-  --slate: #6B7280; --off: #F2F4F7; --line: rgba(55,138,221,.2);
+  --slate: #8A94A6; --off: #F2F4F7; --line: rgba(55,138,221,.2);
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
