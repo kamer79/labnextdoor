@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.34 — Reading text never sits on the bare circuit
+
+- The About section's text (intro and "Why Still Figuring It Out") now sits in a card, like the rest of the page.
+- The intro paragraph under the title on every inner page sits on a soft dark patch, so it reads clearly over the circuit.
+
 ## v0.2.33 — Calmer labels and solid boxes
 
 - Small labels above headings and on cards are now in sentence case instead of spaced-out ALL CAPS (for example "Homelab", "New to all this?", "Lab notes").
