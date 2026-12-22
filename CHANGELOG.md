@@ -1,5 +1,11 @@
 # Lab Next Door Website — Version History
 
+## v0.2.33 — Calmer labels and solid boxes
+
+- Small labels above headings and on cards are now in sentence case instead of spaced-out ALL CAPS (for example "Homelab", "New to all this?", "Lab notes").
+- Removed the 01–04 numbers on the home page sections, and the extra "THE LAB" label above "Projects".
+- Cards and boxes are now 86% opaque: the circuit and its moving current show faintly through them without getting in the way of the text.
+
 ## v0.2.32 — Circuit-diagram background you can play with
 
 - New background on every page: a faint circuit diagram with +5V and GND rails, resistors, capacitors, inductors, diodes, LEDs and chips (ESP32, ATmega328, LM7805 and others).
