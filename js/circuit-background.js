@@ -127,18 +127,6 @@ if (canvas && ctx) {
     activate(pick(choices.length ? choices : paths.map((_, index) => index)));
   }
 
-  function distanceToPath(path, px, py) {
-    let nearest = Infinity;
-    path.segments.forEach(segment => {
-      const { from, to } = segment;
-      const dx = to.x - from.x;
-      const dy = to.y - from.y;
-      const ratio = clamp(((px - from.x) * dx + (py - from.y) * dy) / (dx * dx + dy * dy || 1), 0, 1);
-      nearest = Math.min(nearest, Math.hypot(px - (from.x + ratio * dx), py - (from.y + ratio * dy)));
-    });
-    return nearest;
-  }
-
   function frame(now) {
     ctx.clearRect(0, 0, width, height);
     paths.forEach(drawPath);
@@ -157,22 +145,8 @@ if (canvas && ctx) {
     requestAnimationFrame(frame);
   }
 
-  function handlePointer(event) {
-    if (event.target.closest && event.target.closest('a,button')) return;
-    const x = event.clientX;
-    const y = event.clientY;
-    let nearestIndex = -1;
-    let nearest = Infinity;
-    paths.forEach((path, index) => {
-      const distance = distanceToPath(path, x, y);
-      if (distance < nearest) { nearest = distance; nearestIndex = index; }
-    });
-    if (nearestIndex >= 0 && nearest < 80) activate(nearestIndex);
-  }
-
   reducedMotionQuery.addEventListener?.('change', event => { reducedMotion = event.matches; active = null; });
   addEventListener('resize', rebuild, { passive: true });
-  addEventListener('pointerup', handlePointer, { passive: true });
   rebuild();
   requestAnimationFrame(frame);
 }

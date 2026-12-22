@@ -1,5 +1,10 @@
 # Lab Next Door Website — Version History
 
+## v0.2.31 — Remove the circuit tap hint
+
+- Removed "Click/Tap a circuit path in the background". Tapping didn't visibly work, because the animated circuit sits behind the hero picture.
+- Removed the unused tap code. The automatic light pulses in the background still run.
+
 ## v0.2.30 — Design review fixes
 
 - Phone menu works again (the open style had been lost in v0.2.2).
