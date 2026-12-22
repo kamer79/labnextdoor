@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.2.32 — Circuit-diagram background you can play with
+
+- New background on every page: a faint circuit diagram with +5V and GND rails, resistors, capacitors, inductors, diodes, LEDs and chips (ESP32, ATmega328, LM7805 and others).
+- Glowing current flows exactly along the wires, from +5V to GND. LEDs light up, resistors glow and chips flash as it passes.
+- Tap or click a wire to send current along it. The hero hint is back, because tapping now works.
+- New "Play with the circuit" button (bottom right) with Current and Speed sliders, Pause, New circuit and Reset. A visitor's settings are remembered on their device. Defaults: 12 dots at 1.4x speed.
+- The hero no longer uses a still background picture (removed hero-background.webp); the hero text sits on a soft dark patch for readability. Inner pages show the circuit dimmer.
+- Visitors who turn off motion see the circuit still, with no button.
+
 ## v0.2.31 — Remove the circuit tap hint
 
 - Removed "Click/Tap a circuit path in the background". Tapping didn't visibly work, because the animated circuit sits behind the hero picture.
