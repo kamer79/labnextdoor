@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.2.28 — Lab Doctor screenshots — 2026-12-22
+- Lab Doctor page: new "What it looks like" section with the two screenshots from the project's README (demo lab with made-up names): the healthy overview, and a node-down incident shown as one problem with its cause and fix. The PayPal button in the original screenshot was cropped out; optimized to WebP (about 25–40 KB each).
+- Lab Doctor page: new "How it was built (with AI)" section, a short version of the README's own section: who did what, how every change is checked, and how the optional built-in AI differs.
+
 ## v0.2.27 — Lab Doctor 1.0 is public — 2026-12-22
 - Lab Doctor page rewritten for the first public release (v1.0.1, MIT license): a release box with links to the GitHub repository and the install guide, the one-line install command and setup wizard, what you need, the dependency map and "one fault, one alert" incidents, safe updates, 18 modules and 140 automated tests, and the new roadmap.
 - Home page card: v1.0.1 · open source (MIT).
