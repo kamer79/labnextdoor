@@ -1,5 +1,10 @@
 # Lab Next Door Website — Version History
 
+## v0.2.27 — Lab Doctor 1.0 is public — 2026-12-22
+- Lab Doctor page rewritten for the first public release (v1.0.1, MIT license): a release box with links to the GitHub repository and the install guide, the one-line install command and setup wizard, what you need, the dependency map and "one fault, one alert" incidents, safe updates, 18 modules and 140 automated tests, and the new roadmap.
+- Home page card: v1.0.1 · open source (MIT).
+- ESP32 page: the Sentinel card is now labelled "Planned · Lab Doctor add-on".
+
 ## v0.2.26 — Water valve lesson details — 2026-12-20
 - Water valve lesson: adds the Leak Gopher Z-Wave valve controller on SmartThings (later mixed with Home Assistant), the GE Z-Wave remote that closes the valve indoors even when the hub or internet is down, the ground-floor valve versus the 2nd-floor apartment, and the lesson "Sometimes a long wire is smarter than a battery."
 
