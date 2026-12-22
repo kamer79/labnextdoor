@@ -122,3 +122,7 @@ nav a[aria-current="true"] { color:var(--orange); }
 /* Inner pages have no hero patch, so the circuit stays dimmer there. */
 body:not(:has(.hero)) #circuitField{opacity:.55}
 .hint{margin:1.4rem 0 0;color:var(--slate);font-size:.8rem}
+/* Reading text never sits straight on the circuit. */
+.about-body > div:first-child{padding:1.6rem;border:1px solid var(--line);border-radius:12px;background:rgba(17,36,59,.86)}
+.page-body > .lead,.page-body > .jump{position:relative}
+.page-body > .lead::before,.page-body > .jump::before{content:"";position:absolute;inset:-1.4rem -2.2rem;z-index:-1;pointer-events:none;background:radial-gradient(farthest-side,rgba(13,27,42,.92) 60%,rgba(13,27,42,0))}
