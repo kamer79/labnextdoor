@@ -97,3 +97,4 @@ nav a[aria-current="true"] { color:var(--orange); }
 .why .why-podcast{font-size:.9rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:10px;background:rgba(28,63,110,.25)}
 .lesson-source{margin:.6rem 0 0;color:var(--slate);font-size:.8rem}.lesson-source a{color:var(--orange)}
 .page-body .release{border-left:3px solid var(--orange)}.page-body .release .actions{margin-top:1rem}.cmd{margin:.8rem 0;padding:.9rem 1rem;background:rgba(13,27,42,.75);border:1px solid var(--line);border-radius:8px;overflow-x:auto}.cmd code{color:var(--off);font-size:.85rem;white-space:pre}
+.shot{margin:1rem 0 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#0d1117}.shot img{display:block;width:100%;height:auto}.shot figcaption{padding:.6rem .9rem;color:#b5c1ce;font-size:.85rem;background:rgba(28,63,110,.35);border-top:1px solid var(--line)}
