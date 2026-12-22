@@ -8,6 +8,7 @@
 - On phones the headline shows on the first screen; the logo is smaller and sits above it.
 - The hero logo's square edge fades into the background.
 - Project pages use a correct heading order (h1 → h2) for screen readers and search engines.
+- Hero background cropped to the circuit pattern only (it was a phone screenshot with a status bar and black bands).
 
 ## v0.2.29 — "How it was built" in Karim's voice — 2026-12-22
 - Lab Doctor page: the "How it was built (with AI)" section now speaks in the first person ("working with me", "I decided…", "my own lab"), matching the README.
