@@ -1,5 +1,9 @@
 # Lab Next Door Website — Version History
 
+## v0.2.36 — Home page mentions the design studio
+
+- The "New to all this?" box on the home page now lists "your own design studio" with the other everyday benefits, so visitors know the Penpot card is there.
+
 ## v0.2.35 — A self-hosted design studio, and a picture for lost visitors
 
 - Local AI & Infrastructure: Penpot joins "What runs on it", a free, open-source, self-hosted alternative to Canva and Figma. The site's newer pictures are drawn in it, with Claude helping through Penpot's MCP server.
