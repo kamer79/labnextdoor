@@ -76,6 +76,7 @@ nav a[aria-current="true"] { color:var(--orange); }
 .page-banner{margin:1.5rem 0 0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .page-banner img,.about-figure img{display:block;width:100%;height:auto}
 .about-body{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2rem;align-items:center}
+.lost-figure{margin:1.6rem 0;border:1px solid var(--line);border-radius:12px;overflow:hidden}.lost-figure img{display:block;width:100%;height:auto}
 .about-figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 @media (max-width:800px){.about-body{grid-template-columns:minmax(0,1fr)}}
 .node-img{display:block;width:calc(100% + 2.8rem);max-width:none;height:auto;margin:-1.4rem -1.4rem 1rem;border-bottom:1px solid var(--line)}
@@ -90,6 +91,9 @@ nav a[aria-current="true"] { color:var(--orange); }
 .everyday-teaser{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;margin-top:2rem;padding:1.6rem;border:1px solid var(--line);border-left:3px solid var(--orange);border-radius:12px;background:rgba(17,36,59,.86)}.everyday-teaser h2{font-size:clamp(1.4rem,2.6vw,2rem)!important;margin:.3rem 0 .5rem!important;line-height:1.15!important}.everyday-teaser p{color:#b5c1ce;margin:0;max-width:62ch}.everyday-teaser .btn{flex:none}
 @media (max-width:900px){.benefits{grid-template-columns:repeat(2,minmax(0,1fr))}.how-flow{grid-template-columns:1fr}.how-arrow{transform:rotate(90deg);justify-self:center}}
 @media (max-width:560px){.benefits{grid-template-columns:1fr}.everyday-teaser{flex-direction:column;align-items:flex-start}}
+.benefits{grid-template-columns:repeat(6,minmax(0,1fr))}.benefit{grid-column:span 2}.benefit:nth-last-child(2):nth-child(3n+1),.benefit:last-child:nth-child(3n+2){grid-column:span 3}
+@media (max-width:900px){.benefits{grid-template-columns:repeat(2,minmax(0,1fr))}.benefit,.benefit:nth-last-child(2):nth-child(3n+1),.benefit:last-child:nth-child(3n+2){grid-column:auto}}
+@media (max-width:560px){.benefits{grid-template-columns:1fr}}
 .benefit:last-child:nth-child(3n+1){grid-column:1/-1;display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:1.2rem;align-items:start}.benefit:last-child:nth-child(3n+1) svg{grid-row:1/4}.benefit:last-child:nth-child(3n+1) h3{margin-top:0}
 @media (max-width:900px){.benefit:last-child:nth-child(3n+1){grid-column:1/-1}}
 @media (max-width:560px){.benefit:last-child:nth-child(3n+1){display:flex}.benefit:last-child:nth-child(3n+1) h3{margin-top:.8rem}}

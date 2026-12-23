@@ -1,5 +1,12 @@
 # Lab Next Door Website — Version History
 
+## v0.2.35 — A self-hosted design studio, and a picture for lost visitors
+
+- Local AI & Infrastructure: Penpot joins "What runs on it", a free, open-source, self-hosted alternative to Canva and Figma. The site's newer pictures are drawn in it, with Claude helping through Penpot's MCP server.
+- What a home lab can do for you: new card, "Your own design studio" (Powered by Penpot).
+- Home Automation: Claude Code connected to Home Assistant through its MCP server app, listed as in testing and read-only.
+- The "page not found" page now has its own picture: the maker searching a dark server room with a flashlight (a lightweight vector drawing, made with Penpot).
+
 ## v0.2.34 — Reading text never sits on the bare circuit
 
 - The About section's text (intro and "Why Still Figuring It Out") now sits in a card, like the rest of the page.

@@ -173,7 +173,7 @@ Illustrations only, not wiring diagrams. See "About schematics" above.
 
 ## 6. Optional extras
 
-**X1 · 404 page** ("page not found")
+**X1 · 404 page** ("page not found") ✅ done (drawn as a vector picture, made with Penpot)
 > STYLE BLOCK + CHARACTER. The maker holds a flashlight in a dark server room, looking behind a rack for a missing page. Only a stray cable and a curious small robot are there. Playful.
 
 **X2 · About section portrait:** ✅ done (now on the home page).
