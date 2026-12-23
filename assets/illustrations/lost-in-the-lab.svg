@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#081321"/>
+      <stop offset="1" stop-color="#0D1B2A"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E2034"/>
+      <stop offset="1" stop-color="#08121F"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFF1D6" stop-opacity="0.75"/>
+      <stop offset="0.5" stop-color="#FFE2B3" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#FFD699" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE2B3" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFE2B3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lens" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.4" stop-color="#FFE9C4"/>
+      <stop offset="1" stop-color="#FFE9C4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Room -->
+  <rect id="room" width="1600" height="900" fill="url(#room)"/>
+  <rect id="floor" y="780" width="1600" height="120" fill="url(#floor)"/>
+  <line x1="0" y1="780" x2="1600" y2="780" stroke="#1C3F6E" stroke-width="2"/>
+
+  <!-- Rack A (behind the maker) -->
+  <g id="rack-a">
+    <rect x="110" y="230" width="230" height="550" rx="10" fill="#10243A"/>
+    <rect x="128" y="250" width="194" height="512" rx="6" fill="#142B49"/>
+    <g fill="#0C1C2F">
+      <rect x="140" y="268" width="170" height="34" rx="4"/><rect x="140" y="314" width="170" height="34" rx="4"/>
+      <rect x="140" y="360" width="170" height="34" rx="4"/><rect x="140" y="406" width="170" height="34" rx="4"/>
+      <rect x="140" y="452" width="170" height="34" rx="4"/><rect x="140" y="498" width="170" height="34" rx="4"/>
+      <rect x="140" y="544" width="170" height="34" rx="4"/><rect x="140" y="590" width="170" height="34" rx="4"/>
+      <rect x="140" y="636" width="170" height="34" rx="4"/><rect x="140" y="682" width="170" height="34" rx="4"/>
+    </g>
+    <g fill="#378ADD">
+      <circle cx="292" cy="285" r="4"/><circle cx="292" cy="331" r="4"/><circle cx="292" cy="423" r="4"/>
+      <circle cx="292" cy="469" r="4"/><circle cx="292" cy="561" r="4"/><circle cx="292" cy="653" r="4"/>
+    </g>
+    <g fill="#F5800A"><circle cx="278" cy="377" r="4"/><circle cx="278" cy="607" r="4"/></g>
+  </g>
+
+  <!-- Rack C (far right, in the dark) -->
+  <g id="rack-c">
+    <rect x="1390" y="260" width="200" height="520" rx="10" fill="#0F2237"/>
+    <rect x="1406" y="278" width="168" height="484" rx="6" fill="#12263F"/>
+    <g fill="#0B1A2C">
+      <rect x="1418" y="296" width="144" height="32" rx="4"/><rect x="1418" y="340" width="144" height="32" rx="4"/>
+      <rect x="1418" y="384" width="144" height="32" rx="4"/><rect x="1418" y="428" width="144" height="32" rx="4"/>
+      <rect x="1418" y="472" width="144" height="32" rx="4"/><rect x="1418" y="516" width="144" height="32" rx="4"/>
+      <rect x="1418" y="560" width="144" height="32" rx="4"/><rect x="1418" y="604" width="144" height="32" rx="4"/>
+    </g>
+    <g fill="#378ADD" opacity="0.8"><circle cx="1546" cy="312" r="4"/><circle cx="1546" cy="400" r="4"/><circle cx="1546" cy="532" r="4"/></g>
+  </g>
+
+  <!-- Rack B (lit by the flashlight) -->
+  <g id="rack-b">
+    <rect x="1080" y="190" width="260" height="590" rx="10" fill="#1C3F6E"/>
+    <rect x="1098" y="210" width="224" height="552" rx="6" fill="#22497D"/>
+    <g fill="#163357">
+      <rect x="1112" y="228" width="196" height="36" rx="4"/><rect x="1112" y="276" width="196" height="36" rx="4"/>
+      <rect x="1112" y="324" width="196" height="36" rx="4"/><rect x="1112" y="372" width="196" height="36" rx="4"/>
+      <rect x="1112" y="420" width="196" height="36" rx="4"/><rect x="1112" y="468" width="196" height="36" rx="4"/>
+      <rect x="1112" y="516" width="196" height="36" rx="4"/><rect x="1112" y="564" width="196" height="36" rx="4"/>
+      <rect x="1112" y="612" width="196" height="36" rx="4"/><rect x="1112" y="660" width="196" height="36" rx="4"/>
+    </g>
+    <g fill="#5BA8F0">
+      <circle cx="1290" cy="246" r="4"/><circle cx="1290" cy="294" r="4"/><circle cx="1290" cy="390" r="4"/>
+      <circle cx="1290" cy="486" r="4"/><circle cx="1290" cy="582" r="4"/><circle cx="1290" cy="678" r="4"/>
+    </g>
+    <circle cx="1276" cy="438" r="4" fill="#F5800A"/>
+    <!-- An empty slot: where the missing page should be -->
+    <rect x="1112" y="372" width="196" height="36" rx="4" fill="#0A1626"/>
+  </g>
+
+  <!-- Stray cable hanging from the empty slot -->
+  <path id="stray-cable" d="M1120 392 C 1040 400, 1060 520, 1010 600 S 900 740, 960 768 S 1060 770, 1000 752" fill="none" stroke="#F5800A" stroke-width="9" stroke-linecap="round"/>
+  <rect x="978" y="742" width="34" height="20" rx="4" fill="#C9670A" transform="rotate(-12 995 752)"/>
+  <rect x="966" y="748" width="14" height="6" rx="2" fill="#E6ECF3" transform="rotate(-12 995 752)"/>
+
+  <!-- Curious little robot peeking from behind Rack B -->
+  <g id="robot">
+    <line x1="1060" y1="616" x2="1052" y2="586" stroke="#E6ECF3" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="1051" cy="582" r="8" fill="#F5800A"/>
+    <rect x="1010" y="616" width="96" height="74" rx="22" fill="#E6ECF3"/>
+    <rect x="1022" y="630" width="72" height="44" rx="14" fill="#0D1B2A"/>
+    <circle cx="1043" cy="652" r="10" fill="#378ADD"/>
+    <circle cx="1073" cy="652" r="10" fill="#378ADD"/>
+    <circle cx="1046" cy="648" r="3.5" fill="#FFFFFF"/>
+    <circle cx="1076" cy="648" r="3.5" fill="#FFFFFF"/>
+    <rect x="1022" y="690" width="70" height="90" rx="16" fill="#D3DCE7"/>
+    <rect x="1064" y="696" width="22" height="34" rx="11" fill="#E6ECF3" transform="rotate(-25 1075 713)"/>
+    <rect x="1080" y="682" width="22" height="20" rx="10" fill="#E6ECF3"/>
+  </g>
+  <!-- Rack B's edge stays in front of the robot's body -->
+  <rect x="1080" y="600" width="26" height="180" fill="#1C3F6E"/>
+
+  <!-- Flashlight beam and the spot it makes -->
+  <polygon id="beam" points="772,418 1360,210 1360,770" fill="url(#beam)"/>
+  <ellipse cx="1120" cy="540" rx="230" ry="250" fill="url(#spot)"/>
+  <g fill="#FFF3DC" opacity="0.7">
+    <circle cx="900" cy="410" r="2.5"/><circle cx="980" cy="470" r="2"/><circle cx="1040" cy="380" r="2.5"/>
+    <circle cx="1150" cy="330" r="2"/><circle cx="860" cy="455" r="1.8"/><circle cx="1210" cy="600" r="2.2"/>
+  </g>
+
+  <!-- The maker -->
+  <g id="maker">
+    <ellipse cx="530" cy="782" rx="120" ry="12" fill="#050B14" opacity="0.6"/>
+    <!-- legs and shoes -->
+    <rect x="482" y="560" width="46" height="210" rx="18" fill="#1A2A44"/>
+    <rect x="536" y="560" width="46" height="210" rx="18" fill="#22355A"/>
+    <ellipse cx="500" cy="772" rx="40" ry="14" fill="#0E1624"/>
+    <ellipse cx="566" cy="772" rx="42" ry="14" fill="#0E1624"/>
+    <!-- back arm -->
+    <rect x="452" y="388" width="40" height="170" rx="20" fill="#2C74BE"/>
+    <circle cx="472" cy="566" r="18" fill="#D99B73"/>
+    <!-- shirt -->
+    <path d="M466 380 Q 530 352 598 380 L 606 572 Q 532 592 458 572 Z" fill="#378ADD"/>
+    <path d="M532 368 L 508 378 L 518 404 L 532 386 L 546 404 L 556 378 Z" fill="#5BA8F0"/><path d="M532 386 L 524 372 L 540 372 Z" fill="#D99B73"/>
+    <line x1="532" y1="420" x2="532" y2="560" stroke="#2C74BE" stroke-width="3"/>
+    <!-- neck and head -->
+    <rect x="514" y="330" width="34" height="40" rx="10" fill="#D99B73"/>
+    <circle cx="536" cy="290" r="60" fill="#E2A982"/>
+    <circle cx="492" cy="298" r="14" fill="#D99B73"/>
+    <path d="M478 278 Q 474 220 532 222 Q 592 220 598 262 Q 566 250 530 256 Q 500 260 494 292 Z" fill="#2B2B33"/>
+    <path d="M492 300 Q 496 352 540 356 Q 584 352 594 306 Q 584 324 560 330 Q 538 336 512 324 Q 498 316 492 300 Z" fill="#3A2C25"/>
+    <path d="M548 322 Q 560 318 568 322" fill="none" stroke="#7A3E2E" stroke-width="4" stroke-linecap="round"/>
+    <!-- glasses -->
+    <rect x="532" y="270" width="34" height="26" rx="8" fill="#BFE0FF" fill-opacity="0.25" stroke="#10161F" stroke-width="5"/>
+    <rect x="572" y="270" width="28" height="26" rx="8" fill="#BFE0FF" fill-opacity="0.25" stroke="#10161F" stroke-width="5"/>
+    <line x1="566" y1="281" x2="572" y2="281" stroke="#10161F" stroke-width="4"/>
+    <line x1="532" y1="280" x2="502" y2="284" stroke="#10161F" stroke-width="4"/>
+    <circle cx="552" cy="284" r="4.5" fill="#10161F"/>
+    <circle cx="588" cy="284" r="4" fill="#10161F"/>
+    <path d="M536 258 Q 550 250 564 258" fill="none" stroke="#2B2B33" stroke-width="5" stroke-linecap="round"/>
+    <path d="M574 258 Q 586 252 598 260" fill="none" stroke="#2B2B33" stroke-width="5" stroke-linecap="round"/>
+    <!-- front arm holding the flashlight -->
+    <path d="M574 392 Q 640 410 690 420" fill="none" stroke="#378ADD" stroke-width="40" stroke-linecap="round"/>
+    <path d="M660 418 L 712 424" fill="none" stroke="#D99B73" stroke-width="30" stroke-linecap="round"/>
+    <rect x="700" y="404" width="64" height="30" rx="8" fill="#2E3A4D" transform="rotate(-6 732 419)"/>
+    <rect x="752" y="398" width="22" height="42" rx="6" fill="#9AA7B8" transform="rotate(-6 763 419)"/>
+    <circle cx="722" cy="428" r="16" fill="#E2A982"/>
+  </g>
+  <circle cx="776" cy="418" r="26" fill="url(#lens)"/>
+</svg>
