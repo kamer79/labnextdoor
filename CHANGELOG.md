@@ -1,5 +1,11 @@
 # Lab Next Door Website — Version History
 
+## v0.2.38 — A picture for the everyday page
+
+- "What a home lab can do for you" now opens with its own flat cartoon, drawn in Penpot: a family on the sofa, a small home computer that connects everything, and a cloud left outside.
+- Sharing the everyday page or the lessons page now shows its own picture instead of the general site card.
+- MakerMind is shown as v2.0.0, its first stable release, no longer alpha.
+
 ## v0.2.37 — Pictures for the lessons page
 
 - Lessons page: each of the eight groups now opens with its own flat cartoon, drawn in Penpot (WebP, loaded only when needed).

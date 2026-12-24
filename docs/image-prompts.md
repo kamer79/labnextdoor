@@ -176,6 +176,9 @@ Illustrations only, not wiring diagrams. See "About schematics" above.
 **X1 · 404 page** ("page not found") ✅ done (drawn as a vector picture, made with Penpot)
 > STYLE BLOCK + CHARACTER. The maker holds a flashlight in a dark server room, looking behind a rack for a missing page. Only a stray cable and a curious small robot are there. Playful.
 
+**X3 · Everyday page banner** (`everyday/`) ✅ done (flat drawing, made with Penpot)
+> The maker, a woman and a little girl relax on the sofa in the evening. A small smiling computer on a shelf connects a lamp, a camera, a TV, a door lock and a phone with blue lines. A sad cloud is left outside the window.
+
 **X2 · About section portrait:** ✅ done (now on the home page).
 > STYLE BLOCK + CHARACTER. Friendly half-body portrait of the maker at his workbench, holding a small printed enclosure, with a 3D printer and a small server rack softly blurred behind him. Smiling at the camera.
 
