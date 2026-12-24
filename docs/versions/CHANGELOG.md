@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.2.41 — In her own words
+
+- My journey: the little girl now says "Aexa", the way she really says it.
+
 ## v0.2.40 — My journey
 
 - New page, "My journey": the story of the lab in five short chapters, from vendor jail to 3D-printed racks, with what each step taught me. Linked from the About section.
