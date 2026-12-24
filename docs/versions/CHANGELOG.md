@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.37 — Pictures for the lessons page
+
+- Lessons page: each of the eight groups now opens with its own flat cartoon, drawn in Penpot (WebP, loaded only when needed).
+- "Page not found" picture: the maker is redrawn to match the rest of the site (grey sides, stubble, open blue shirt over a light T-shirt).
+
 ## v0.2.36 — Home page mentions the design studio
 
 - The "New to all this?" box on the home page now lists "your own design studio" with the other everyday benefits, so visitors know the Penpot card is there.

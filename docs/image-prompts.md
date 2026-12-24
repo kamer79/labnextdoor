@@ -145,28 +145,28 @@ Illustrations only, not wiring diagrams. See "About schematics" above.
 
 ## 5. Lessons page (one banner per group)
 
-**L1 · Networking**
+**L1 · Networking** ✅ done (flat drawing, made with Penpot)
 > STYLE BLOCK + CHARACTER. The maker looks puzzled at a home router while tiny packets (small glowing cubes) queue in a traffic jam on a cable highway. A few cubes take a wrong exit. Funny "the network looks fine but…" mood.
 
-**L2 · Linux & SSH**
+**L2 · Linux & SSH** ✅ done (flat drawing, made with Penpot)
 > STYLE BLOCK + CHARACTER. The maker holds a large glowing key in front of a heavy door that still asks for a password. The door shows a small padlock icon with a question mark (no text). Behind him, a terminal window glows on a monitor with abstract lines only, no readable text.
 
-**L3 · Proxmox**
+**L3 · Proxmox** ✅ done (flat drawing, made with Penpot)
 > STYLE BLOCK. Four mini PCs sit at a round meeting table like a committee, trying to vote. One chair is empty and they look nervous. A small fifth machine (the tie-breaker) walks in holding a voting card. Humorous, about cluster quorum.
 
-**L4 · Alerts & smart home**
+**L4 · Alerts & smart home** ✅ done (flat drawing, made with Penpot)
 > STYLE BLOCK + CHARACTER. The maker sleeps peacefully while a phone on the bedside table is silent, but a tiny alarm bell icon is stuck in a cloud outside the window, unable to get in. Gentle humour about alerts that silently stopped.
 
-**L5 · ESP32 & electronics**
+**L5 · ESP32 & electronics** ✅ done (flat drawing, made with Penpot)
 > STYLE BLOCK + CHARACTER. Workbench at night. The maker holds a small development board with a tiny puff of smoke and a surprised face. On the bench: a multimeter, a breadboard, a power supply and a little "too much voltage" lightning bolt icon in orange (no text). Lesson-learned humour.
 
-**L6 · 3D printing**
+**L6 · 3D printing** ✅ done (flat drawing, made with Penpot)
 > STYLE BLOCK + CHARACTER. A 3D printer with a frozen touchscreen next to it, with a frost and ice effect on the screen. The maker gently warms it up with a hair dryer as a joke. A spool of blue filament and a small print on the bed.
 
-**L7 · Building Lab Doctor** (the "Locked out" lesson)
+**L7 · Building Lab Doctor** ✅ done (flat drawing, made with Penpot) (the "Locked out" lesson)
 > STYLE BLOCK + CHARACTER. A friendly browser window as a nightclub entrance, with a bouncer (a cartoon padlock with arms) blocking the maker's own app from coming in. The app is a small cute server with a doctor's stethoscope. The maker presses a big glowing orange reload button. Funny, warm.
 
-**L8 · Apps**
+**L8 · Apps** ✅ done (flat drawing, made with Penpot)
 > STYLE BLOCK + CHARACTER. The maker watches a smartphone that is visibly sweating and struggling to lift a heavy glowing AI brain like a weightlifter. Light, humorous.
 
 ---

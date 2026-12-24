@@ -20,9 +20,9 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/optimized/favicon-32.png">
   <link rel="apple-touch-icon" href="../assets/optimized/apple-touch-icon.png">
   <link rel="preload" href="../assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/style.css?v=0.2.36">
-  <link rel="stylesheet" href="../css/components.css?v=0.2.36">
-  <link rel="stylesheet" href="../css/responsive.css?v=0.2.36">
+  <link rel="stylesheet" href="../css/style.css?v=0.2.37">
+  <link rel="stylesheet" href="../css/components.css?v=0.2.37">
+  <link rel="stylesheet" href="../css/responsive.css?v=0.2.37">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -42,6 +42,7 @@
     <span class="status">28 lessons so far</span>
     <p class="jump"><a href="#networking">Networking (3)</a> · <a href="#linux-ssh">Linux &amp; SSH (4)</a> · <a href="#proxmox">Proxmox (4)</a> · <a href="#alerts-smart-home">Alerts &amp; smart home (2)</a> · <a href="#esp32-electronics">ESP32 &amp; electronics (7)</a> · <a href="#printing-3d">3D printing (5)</a> · <a href="#lab-doctor-dev">Building Lab Doctor (1)</a> · <a href="#apps">Apps (1)</a></p>
     <h2 class="group-title" id="networking">Networking</h2>
+    <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/networking.webp" width="1600" height="900" loading="lazy" alt="Cartoon of the maker scratching his head: small blue packets queue in a traffic jam on a cable highway, orange ones take the wrong exit, and a smiling router says all is fine."></figure>
     <div class="lessons">
       <article class="lesson"><span class="tag">Lab Doctor</span><h3>Downloads crawled while the network looked fine</h3>
         <dl><dt>What broke</dt><dd>Downloads ran at about 2.5 KB/s with a six-hour estimate, yet every link light and status page said the network was up.</dd><dt>Why</dt><dd>One internet line on a dual-WAN load-balancing router was dead but was still being given part of the traffic.</dd><dt>The fix</dt><dd>Disable the dead line, or turn on the router’s online detection so it stops using a line that fails.</dd></dl>
@@ -54,6 +55,7 @@
         <p class="lesson-learned"><strong>Lesson:</strong> A VPN can quietly hijack local traffic. A three-hop traceroute shows the real path in seconds.</p></article>
     </div>
     <h2 class="group-title" id="linux-ssh">Linux &amp; SSH</h2>
+    <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/linux-ssh.webp" width="1600" height="900" loading="lazy" alt="Cartoon of the maker holding a large glowing key up to a heavy door, while a suspicious padlock still asks for a password."></figure>
     <div class="lessons">
       <article class="lesson"><span class="tag">Lab Doctor</span><h3>The SSH key was “added” but still asked for a password</h3>
         <dl><dt>What broke</dt><dd>After adding the key, SSH still asked for a password, and the server’s <code>authorized_keys</code> file was 0 bytes.</dd><dt>Why</dt><dd>The command was typed into a window already logged in to the server, where the PC’s key file doesn’t exist.</dd><dt>The fix</dt><dd>Type <code>exit</code> until the prompt shows the PC again, then repeat the step.</dd></dl>
@@ -69,6 +71,7 @@
         <p class="lesson-learned"><strong>Lesson:</strong> A service that “works when I’m watching” isn’t done. Test it after you log out.</p></article>
     </div>
     <h2 class="group-title" id="proxmox">Proxmox</h2>
+    <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/proxmox.webp" width="1600" height="900" loading="lazy" alt="Cartoon of four nervous mini PCs at a round table, tied two votes against two, as a small fifth machine walks in with the deciding vote."></figure>
     <div class="lessons">
       <article class="lesson"><span class="tag">Lab Doctor</span><h3>Proxmox refused a token that was correct</h3>
         <dl><dt>What broke</dt><dd>Lab Doctor reported “Proxmox refused the token (HTTP 401).”</dd><dt>Why</dt><dd>The secret had been pasted twice — 72 characters instead of 36.</dd><dt>The fix</dt><dd>Store it again. The setup script now detects a double paste. (A 403 instead of a 401 means a missing permission.)</dd></dl>
@@ -84,6 +87,7 @@
         <p class="lesson-learned"><strong>Lesson:</strong> Roll out anything new to one node first, and pause the latest change before you start digging.</p></article>
     </div>
     <h2 class="group-title" id="alerts-smart-home">Alerts &amp; smart home</h2>
+    <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/alerts-smart-home.webp" width="1600" height="900" loading="lazy" alt="Cartoon of the maker asleep beside a silent phone, while a worried alarm bell is stuck in a cloud outside the window."></figure>
     <div class="lessons">
       <article class="lesson"><span class="tag">Lab Doctor</span><h3>The Telegram bot never received the message</h3>
         <dl><dt>What broke</dt><dd>The Telegram test failed with “no chat yet,” although “hi” had been sent to the bot.</dd><dt>Why</dt><dd>The message went to a different bot with the same display name. Only the <strong>@username</strong> is unique.</dd><dt>The fix</dt><dd>Search for the exact @username from BotFather, send “hi” again, and delete any extra bots.</dd></dl>
@@ -97,6 +101,7 @@
         <p class="lesson-source">Told in the <a href="https://www.youtube.com/watch?v=vRmeLGDpkKg&amp;t=210s" target="_blank" rel="noopener">BEITech podcast, from 3:30 ↗</a> (in Arabic)</p></article>
     </div>
     <h2 class="group-title" id="esp32-electronics">ESP32 &amp; electronics</h2>
+    <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/esp32-electronics.webp" width="1600" height="900" loading="lazy" alt="Cartoon of the surprised maker holding a smoking development board wired to a power supply, with a large orange lightning bolt above the workbench."></figure>
     <div class="lessons">
       <article class="lesson"><span class="tag">MiniBot</span><h3>The display config didn’t match the screen</h3>
         <dl><dt>The problem</dt><dd>The desk display was first set up as a 1.3-inch OLED, but the module on the bench was a 0.96-inch one.</dd><dt>The fix</dt><dd>The config and the enclosure plan were corrected to 0.96-inch, so the display driver and layout match the real part.</dd></dl>
@@ -121,6 +126,7 @@
         <p class="lesson-learned"><strong>Lesson:</strong> Check the voltage of every signal before you connect it.</p></article>
     </div>
     <h2 class="group-title" id="printing-3d">3D printing</h2>
+    <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/printing-3d.webp" width="1600" height="900" loading="lazy" alt="Cartoon of the maker warming a frozen, shivering touchscreen with a hair dryer, next to a 3D printer, while a tired power adapter sits under the table."></figure>
     <div class="lessons">
       <article class="lesson"><span class="tag">KlipperScreen</span><h3>Random freezes and screen glitches on the Pi</h3>
         <dl><dt>The problem</dt><dd>The Raspberry Pi 3B showed random instability and screen glitches.</dd><dt>The fix</dt><dd>A reliable, good-quality power supply. Undervoltage was the main cause.</dd></dl>
@@ -139,6 +145,7 @@
         <p class="lesson-learned"><strong>Lesson:</strong> Work through the connection chain step by step instead of reinstalling.</p></article>
     </div>
     <h2 class="group-title" id="lab-doctor-dev">Building Lab Doctor</h2>
+    <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/lab-doctor-dev.webp" width="1600" height="900" loading="lazy" alt="Cartoon of the maker pressing a big orange reload button, while a padlock bouncer keeps a small server with a stethoscope out of a browser window."></figure>
     <div class="lessons">
       <article class="lesson"><span class="tag">Lab Doctor</span><h3>Locked out of my own app after an update</h3>
         <dl><dt>What broke</dt><dd>Right after <strong>Update now</strong>, the open Lab Doctor tab showed “not reachable — retrying…” forever. Lab Doctor itself was running fine on the new version.</dd>
@@ -147,13 +154,14 @@
         <p class="lesson-learned"><strong>Lesson:</strong> A certificate change is a breaking change for every browser that clicked “Proceed.” And never retry silently forever: say what’s wrong and offer the one action that fixes it.</p></article>
     </div>
     <h2 class="group-title" id="apps">Apps</h2>
+    <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/apps.webp" width="1600" height="900" loading="lazy" alt="Cartoon of the maker with a coffee, watching a sweating smartphone struggle to lift a heavy glowing AI brain."></figure>
     <div class="lessons">
       <article class="lesson"><span class="tag">MakerMind</span><h3>On-device AI was too slow on a phone</h3>
         <dl><dt>What broke</dt><dd>MakerMind’s built-in AI model, which ran inside the browser, was slow and gave poor results on mobile.</dd><dt>Why</dt><dd>A small model running inside a phone’s browser isn’t strong enough for useful project plans.</dd><dt>The fix</dt><dd>It was removed and replaced with a choice of online AI engines, including free options that need no account.</dd></dl>
         <p class="lesson-learned"><strong>Lesson:</strong> Test on the real device early. What works on a desktop can be unusable on a phone.</p></article>
     </div>
   </main>
-  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.36 · updated Dec 2026</span></footer>
-  <script src="../js/circuit-background.js?v=0.2.36"></script>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.37 · updated Dec 2026</span></footer>
+  <script src="../js/circuit-background.js?v=0.2.37"></script>
 </body>
 </html>
