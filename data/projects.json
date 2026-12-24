@@ -11,7 +11,7 @@
     "slug": "makermind",
     "title": "MakerMind",
     "category": "Maker tools",
-    "status": "alpha",
+    "status": "released",
     "version": "2.0.0",
     "source": "https://github.com/kamer79/makermind",
     "app": "https://kamer79.github.io/makermind/"
