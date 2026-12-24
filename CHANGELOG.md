@@ -4,6 +4,7 @@
 
 - Lessons page: each of the eight groups now opens with its own flat cartoon, drawn in Penpot (WebP, loaded only when needed).
 - "Page not found" picture: the maker is redrawn to match the rest of the site (grey sides, stubble, open blue shirt over a light T-shirt).
+- Pages no longer slide sideways on phones (the soft patch behind the intro text was wider than the screen).
 
 ## v0.2.36 — Home page mentions the design studio
 
