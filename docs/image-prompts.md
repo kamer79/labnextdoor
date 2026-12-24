@@ -52,7 +52,9 @@ Your Lab Doctor banner and your About portrait show slightly different versions 
 
 ---
 
-## 2. Journey (for a future "My journey" page, using your script)
+## 2. Journey (the "My journey" page)
+
+✅ The page is live with flat drawings made in Penpot (`assets/images/journey/`). The prompts below are kept for possible 3D versions later.
 
 **J0 · Introduction: The goal**
 > STYLE BLOCK + CHARACTER. Close-up of a 3D printer printing a small blue enclosure, glowing nozzle and orange light. In the soft-focus background the maker smiles at the camera from a tidy home lab desk with a small server rack. Wide shot, cinematic depth of field.

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My journey — Lab Next Door</title>
+  <meta name="description" content="How I went from a phone full of smart home apps to one brain, a home lab and two 3D printers: vendor jail, a Raspberry Pi, a very long wire and what each step taught me.">
+  <meta name="theme-color" content="#0D1B2A">
+  <link rel="canonical" href="https://kamer79.github.io/labnextdoor/journey/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lab Next Door">
+  <meta property="og:title" content="My journey — Lab Next Door">
+  <meta property="og:description" content="How I went from a phone full of smart home apps to one brain, a home lab and two 3D printers: vendor jail, a Raspberry Pi, a very long wire and what each step taught me.">
+  <meta property="og:url" content="https://kamer79.github.io/labnextdoor/journey/">
+  <meta property="og:image" content="https://kamer79.github.io/labnextdoor/assets/optimized/social-journey.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cartoon illustration: the maker and a puppy walk along a glowing wire, from tangled gadgets under a stern cloud, past a small computer, a server rack and a 3D printer, to a warm, lit house">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/optimized/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/optimized/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css?v=0.2.40">
+  <link rel="stylesheet" href="../css/components.css?v=0.2.40">
+  <link rel="stylesheet" href="../css/responsive.css?v=0.2.40">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="circuitField" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="../" aria-label="Lab Next Door home">
+      <img src="../assets/optimized/lnd-header-logo.webp" alt="" width="44" height="44">
+      <span><strong>LAB NEXT DOOR</strong><small>Still Figuring It Out</small></span>
+    </a>
+    <nav class="page-nav" aria-label="Main navigation"><a href="../">← Home</a></nav>
+  </header>
+  <main id="main" class="section section-wrap page-body">
+    <p class="eyebrow">The story behind the lab</p>
+    <h1>My <span class="accent">journey</span></h1>
+    <p class="lead">A smart home isn’t really about gadgets. It’s about building something you can rely on. This is how I went from a phone full of apps that depended on other people’s clouds to a home lab I run myself, and how 3D printing became my secret weapon.</p>
+
+    <figure class="page-banner"><img src="../assets/images/journey/banner.webp" width="1600" height="900" alt="Cartoon illustration: the maker and a puppy walk along a glowing wire, from tangled gadgets under a stern cloud, past a small computer, a server rack and a 3D printer, to a warm, lit house"></figure>
+
+    <div class="journey">
+      <section class="feature chapter"><figure class="page-banner"><img src="../assets/images/journey/vendor-jail.webp" width="1600" height="900" loading="lazy" alt="Cartoon illustration: the maker holds a suitcase with circuit boards sticking out and looks at a smart plug, a bulb and a speaker locked in separate cells, each guarded by a stern cloud, while a puppy holds the keys in its mouth"></figure><p class="eyebrow">Chapter 1</p><h2>Vendor jail</h2><p>In the beginning, you couldn’t find much in Egypt, so I bought whatever I could find online: Sonoff, Tuya, Alexa. Each one had its own app and its own cloud, and none of them talked to each other.</p><p>Other parts came by “suitcase logistics”: a friend of a friend would bring a small parcel from abroad.</p><p class="learned"><strong>What I learned:</strong> depending on the cloud is a trap. I needed one brain that brings everything together in one place.</p></section>
+      <section class="feature chapter"><figure class="page-banner"><img src="../assets/images/journey/one-brain.webp" width="1600" height="900" loading="lazy" alt="Cartoon illustration: a small smiling Raspberry Pi computer conducts an orchestra of a happy smart plug, bulb and speaker, while the maker waves and a puppy howls along"></figure><p class="eyebrow">Chapter 2</p><h2>One brain for everything</h2><p>I found that brain: <strong>Home Assistant</strong>, a free app that brings all your smart devices into one place, whatever the brand. I put it on a Raspberry Pi 3B, a computer the size of a bank card.</p><p>Getting it to run was a struggle, and I had to learn Python and MQTT from scratch. Watching DrZzs’s videos, I also discovered Tasmota, free software that let my Sonoff devices work without their cloud.</p><p>Once Home Assistant was alive, everything changed. All those separate apps became one.</p><p class="learned"><strong>What I learned:</strong> if you want it to be reliable, keep the control at home.</p></section>
+      <section class="feature chapter"><figure class="page-banner"><img src="../assets/images/journey/stronger-home.webp" width="1600" height="900" loading="lazy" alt="Cartoon illustration: the maker carries the little computer on an orange cushion to two bigger computers with open arms, with a safety net below, while a puppy pulls a cable"></figure><p class="eyebrow">Chapter 3</p><h2>A stronger home for the brain</h2><p>The brain was fine, but the little Pi under it was reaching its limit. I didn’t wait for its memory card to fail. I moved to an Intel NUC and an HP EliteDesk running Proxmox, which lets one machine do the work of many, with each service in its own box.</p><p>The hard part was the small USB Zigbee stick: getting it to reach Home Assistant through all those layers.</p><p class="learned"><strong>What I learned:</strong> this is your safety net. Restoring a backup takes seconds, not hours.</p></section>
+      <section class="feature chapter"><figure class="page-banner"><img src="../assets/images/journey/long-wire.webp" width="1600" height="900" loading="lazy" alt="Cartoon illustration: the maker leans out of an upstairs window with a long orange cable that runs down the building to a smiling water valve, while a puppy reaches for it and an empty battery looks on"></figure><p class="eyebrow">Chapter 4</p><h2>The long wire</h2><p>I wanted to control a water valve on the ground floor. I live upstairs, and there’s no power next to the meter.</p><p>So I ran a long low-voltage cable out of my window and down the side of the building, to a motorised valve controller called Leak Gopher. Then I had to make it work with a mix of SmartThings and Home Assistant. It still works today.</p><p class="learned"><strong>What I learned:</strong> sometimes a long wire is smarter than a battery.</p></section>
+      <section class="feature chapter"><figure class="page-banner"><img src="../assets/images/journey/factory.webp" width="1600" height="900" loading="lazy" alt="Cartoon illustration: the maker holds up a printed bracket beside two smiling 3D printers, with a messy pile of boards on the left and a tidy printed rack on the right, where a puppy sleeps on top"></figure><p class="eyebrow">Chapter 5</p><h2>The factory</h2><p>By then I had bare circuit boards and a messy pile of servers. So I started designing and printing my own cases and stackable racks. Today there are two 3D printers in the lab.</p><p class="learned"><strong>What I learned:</strong> I don’t buy brackets anymore. I print them.</p></section>
+    </div>
+
+    <section class="feature takes"><figure class="page-banner"><img src="../assets/images/journey/tun-livi-tv-off.webp" width="1600" height="900" loading="lazy" alt="Cartoon illustration: a little girl dressed like the maker points at a smart speaker and says: Alexa, tun livi TV off. The TV falls asleep while the maker and a puppy watch"></figure><h2>Where it is now</h2><p>That single Pi has grown into a four-machine cluster, with a home that finally works for me. It still breaks sometimes, and I write down <a href="../notes/index.html">what I learn each time</a>.</p><p>It works for everyone, even a little girl who copies the way I talk to it, in her own style: “Alexa, tun livi TV off.”</p><p>And the little Pi? It never retired. Today it runs the <a href="../projects/klipperscreen-controller/index.html">touchscreen for my 3D printer</a>.</p><p>If you’re stuck in vendor jail, or can’t find the parts where you live, remember: the community and a bit of DIY can solve almost anything.</p><p><em>Still figuring it out.</em></p></section>
+    <div class="actions"><a class="btn primary" href="../everyday/index.html">What a home lab can do for you</a><a class="btn ghost" href="../#projects">See the projects</a></div>
+  </main>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.40 · updated Dec 2026</span></footer>
+  <script src="../js/circuit-background.js?v=0.2.40"></script>
+</body>
+</html>

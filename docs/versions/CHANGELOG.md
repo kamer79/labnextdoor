@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.40 — My journey
+
+- New page, "My journey": the story of the lab in five short chapters, from vendor jail to 3D-printed racks, with what each step taught me. Linked from the About section.
+- A banner and a cartoon for every chapter, drawn in Penpot. A golden retriever puppy hides in each one. Sharing the page shows its own picture.
+
 ## v0.2.39 — What's new in MakerMind 2.0
 
 - MakerMind page: added tasks with a progress bar, and backup and restore to a file, both new in v2.0.0.

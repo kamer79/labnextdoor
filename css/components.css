@@ -133,3 +133,11 @@ body:not(:has(.hero)) #circuitField{opacity:.55}
 .lesson-banner{margin:0 0 1rem}
 /* v0.2.37 — the soft patches behind intro text must not widen the page on small screens */
 @media (max-width:800px){main{overflow-x:clip}}
+/* v0.2.40 — the My journey page: chapters on one line, like a wire with a node at each step */
+.journey{position:relative;margin-top:2.5rem;padding-left:2rem;border-left:2px solid var(--line)}
+.page-body .journey .chapter{position:relative;margin-top:1.5rem}.page-body .journey .chapter:first-child{margin-top:0}
+.journey .chapter::before{content:"";position:absolute;left:calc(-2rem - 8px);top:2rem;width:12px;height:12px;border-radius:50%;background:var(--navy,#0D1B2A);border:2px solid var(--blue)}
+.journey .chapter .eyebrow{margin:0 0 .3rem}.journey .learned{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--off)}.journey .learned strong{color:var(--orange)}
+.journey,.journey + .takes{max-width:52rem}@media (max-width:800px){.journey{margin-left:8px}}
+@media (max-width:560px){.journey{padding-left:1.1rem}.journey .chapter::before{left:calc(-1.1rem - 8px)}}
+.journey .chapter .page-banner,.journey + .takes .page-banner{margin:0 0 1.2rem}
