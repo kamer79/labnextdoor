@@ -1,5 +1,9 @@
 # Lab Next Door Website — Version History
 
+## v0.2.39 — What's new in MakerMind 2.0
+
+- MakerMind page: added tasks with a progress bar, and backup and restore to a file, both new in v2.0.0.
+
 ## v0.2.38 — A picture for the everyday page
 
 - "What a home lab can do for you" now opens with its own flat cartoon, drawn in Penpot: a family on the sofa, a small home computer that connects everything, and a cloud left outside.

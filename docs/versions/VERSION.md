@@ -1,5 +1,5 @@
-# Version 0.2.38
+# Version 0.2.39
 
-The site remains a dependency-free static website. This update adds a banner to the "What a home lab can do for you" page, and gives that page and the lessons page their own link-preview pictures.
+The site remains a dependency-free static website. This update adds MakerMind 2.0's new features to its page.
 
 When bumping the version, also update every `?v=` in the page links and the "updated" month in the footer.
