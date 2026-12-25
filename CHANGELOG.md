@@ -1,5 +1,11 @@
 # Lab Next Door Website — Version History
 
+## v0.2.42 — A place for the videos
+
+- YouTube section on the home page, now called "Watch me figure it out": a list of videos with a picture, length and short description, newest first.
+- First in the list: "Welcome to Lab Next Door", the channel's opening video. Then the BEITech podcast episode (in Arabic).
+- The pictures are stored on this site, so nothing loads from YouTube until a visitor clicks.
+
 ## v0.2.41 — In her own words
 
 - My journey: the little girl now says "Aexa", the way she really says it.

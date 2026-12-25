@@ -54,14 +54,22 @@ nav a[aria-current="true"] { color:var(--orange); }
 @media (max-width: 520px) { .lesson dl { grid-template-columns:1fr; gap:.1rem; } .lesson dd { margin-bottom:.5rem; } }
 .page-body h2.group-title { font-size:1rem; line-height:1.4; margin:3rem 0 1rem; color:var(--slate); letter-spacing:0; }
 
-/* v0.2.7 — YouTube channel link */
-.video-link { text-decoration:none; color:var(--off); gap:.4rem; align-content:center; transition:border-color .2s ease, background .2s ease; }
-.video-link:hover { border-color:var(--orange); background:rgba(20,43,73,.9); }
-.video-link strong { font-size:1.3rem; margin-top:.6rem; }
-.video-link .handle { color:var(--slate); font-size:.9rem; }
-.video-link .video-cta { color:var(--orange); font-weight:700; margin-top:.4rem; }
-.video-link:hover .play { transform:scale(1.08); }
-.play { transition:transform .2s ease; }
+/* v0.2.42 — video list */
+.videos { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.video-card { display:flex; flex-direction:column; border:1px solid var(--line); background:rgba(17,36,59,.86); color:var(--off); text-decoration:none; transition:border-color .2s ease, background .2s ease; }
+.video-card:hover { border-color:var(--orange); background:rgba(20,43,73,.9); }
+.video-thumb { position:relative; display:block; }
+.video-thumb img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; }
+.video-thumb .play { position:absolute; left:.6rem; bottom:.6rem; width:42px; height:42px; padding-left:.15rem; transition:transform .2s ease; }
+.video-card:hover .play { transform:scale(1.08); }
+.video-time { position:absolute; right:.6rem; bottom:.6rem; padding:.1rem .45rem; background:rgba(13,27,42,.88); font-size:.8rem; font-weight:600; }
+.video-text { display:flex; flex-direction:column; flex:1; padding:1.2rem 1.4rem 1.4rem; }
+.video-text strong { margin:.4rem 0 .5rem; font-size:1.3rem; line-height:1.25; }
+.video-desc { margin-bottom:1rem; color:#b5c1ce; font-size:.95rem; }
+.video-cta { margin-top:auto; color:var(--orange); font-weight:700; }
+.videos-more { margin:1.5rem 0 0; }
+@media (max-width: 700px) { .videos { grid-template-columns:minmax(0,1fr); } }
+@media (prefers-reduced-motion: reduce) { .video-card, .video-thumb .play { transition:none; } .video-card:hover .play { transform:none; } }
 .footer-links a { color:var(--off); text-decoration:none; } .footer-links a:hover { color:var(--orange); }
 .card .card-soon { margin-top:auto; color:var(--slate); font-weight:600; font-size:.85rem; }
 
