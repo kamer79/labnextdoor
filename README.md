@@ -1,6 +1,6 @@
 # Lab Next Door
 
-**Current version: v0.3.0**
+**Current version: v0.3.1**
 
 > Still Figuring It Out
 

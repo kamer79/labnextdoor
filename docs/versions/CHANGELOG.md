@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.3.1 — Same style on every card
+
+- Home page: new flat pictures for the Projects and About cards, drawn in Penpot like the others.
+- Lab Doctor page: what is new in version 1.1, and an updated "What's next" list.
+
 ## v0.3.0 — A front door
 
 - New home page: six picture cards, one for each part of the site. Details show when the mouse is over a card, or on a phone when the card reaches the middle of the screen.
