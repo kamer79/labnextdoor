@@ -1,5 +1,5 @@
-# Version 0.3.1
+# Version 0.3.2
 
-The site remains a dependency-free static website. This update adds flat Penpot pictures for the Projects and About cards on the home page, and the Lab Doctor 1.1 news.
+The site remains a dependency-free static website. This update adds a picture to each of the eight cards on the Everyday page.
 
 When bumping the version, also update every `?v=` in the page links and the "updated" month in the footer.

@@ -187,3 +187,6 @@ footer{font-size:.82rem}.footer-links a{display:inline-block;padding:.6rem .3rem
 .page-body .status{font-size:.82rem}.page-body .jump{scroll-margin-top:7rem;font-size:.95rem}.page-body .jump a{display:inline-block;padding:.4rem 0}
 .to-topics{margin:1rem 0 0;font-size:.9rem}.to-topics a{display:inline-block;padding:.6rem 0;color:var(--orange);text-decoration:none}
 @media (max-width:520px){.lesson dl{grid-template-columns:1fr}}
+
+/* v0.3.2: pictures on the everyday cards */
+.benefit{overflow:hidden}.benefit>img{display:block;width:calc(100% + 2.8rem);max-width:none;height:auto;margin:-1.4rem -1.4rem 0}

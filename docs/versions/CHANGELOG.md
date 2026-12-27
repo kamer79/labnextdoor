@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.2 — A picture for every benefit
+
+- "What a home lab can do for you": each of the eight cards now has its own cartoon, drawn in Penpot, in place of the small icon.
+
 ## v0.3.1 — Same style on every card
 
 - Home page: new flat pictures for the Projects and About cards, drawn in Penpot like the others.
