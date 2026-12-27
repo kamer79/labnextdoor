@@ -149,3 +149,41 @@ body:not(:has(.hero)) #circuitField{opacity:.55}
 .journey,.journey + .takes{max-width:52rem}@media (max-width:800px){.journey{margin-left:8px}}
 @media (max-width:560px){.journey{padding-left:1.1rem}.journey .chapter::before{left:calc(-1.1rem - 8px)}}
 .journey .chapter .page-banner,.journey + .takes .page-banner{margin:0 0 1.2rem}
+
+/* v0.3.0 — the home page is a front door: one card per section */
+.hero.hero-compact{min-height:0;grid-template-columns:minmax(0,1fr) auto;gap:2rem;padding:1.8rem 0 1.6rem}
+.hero.hero-compact h1{font-size:clamp(2.3rem,4.6vw,3.9rem);line-height:1;letter-spacing:-.05em;margin:.5rem 0 .8rem}
+.hero-compact .break-link{white-space:nowrap}main:has(.doors) + footer{margin-top:3rem}
+.hero-compact .eyebrow,.hero-compact .lead{margin:0}
+.hero-compact .hero-mark{padding:0}.hero-compact .hero-mark img{width:clamp(110px,16vw,190px)}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.door{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:#07111f;color:var(--off);text-decoration:none;transition:border-color .2s ease}
+.door img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:transform .5s ease}
+.door-text{position:absolute;inset:auto 0 0;display:block;padding:.7rem 1rem .8rem;background:rgba(13,27,42,.95);border-top:1px solid var(--line)}
+.door-text .tag,.door-text strong{display:block}.door-text .tag{font-size:.8rem}.door-text strong{font-size:1.2rem;line-height:1.25}
+.door-more{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .3s ease,opacity .3s ease}
+.door-more > span{overflow:hidden;min-height:0;color:#b5c1ce;font-size:.92rem;line-height:1.45}
+.door-more > span::before{content:"";display:block;height:.35rem}
+.door:hover,.door:focus-visible,.door.is-open{border-color:var(--orange)}
+.door:hover .door-more,.door:focus-visible .door-more,.door.is-open .door-more,html:not(.js-ready) .door-more{grid-template-rows:1fr;opacity:1}
+.door:hover img,.door.is-open img{transform:scale(1.03)}
+@media (max-width:350px){.door{aspect-ratio:4/3}}
+.hint.section-wrap{margin:1.2rem auto 0}
+@media (max-width:1060px){.doors{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.doors{grid-template-columns:minmax(0,1fr)}.hero.hero-compact{grid-template-columns:minmax(0,1fr);padding:1.4rem 0}.hero-compact .hero-mark{display:none}.hero.hero-compact h1{font-size:clamp(1.8rem,9.6vw,3.4rem)}.hero-compact .lead{font-size:1rem}}
+@media (prefers-reduced-motion:reduce){.door,.door img,.door-more{transition:none}.door:hover img,.door.is-open img{transform:none}}
+/* The same menu on every page */
+nav a{padding:.45rem 0}nav a[aria-current]{color:var(--orange)}
+.menu{min-width:44px;min-height:44px;margin-right:-.6rem;cursor:pointer}
+@media (max-width:800px){nav a{padding:.7rem 0;font-size:1rem}nav{gap:0}}
+.crumb{margin:0 0 1rem;font-size:.9rem}.crumb a{display:inline-block;padding:.6rem 0;color:var(--off);text-decoration:none}.crumb a:hover{color:var(--orange)}
+.page-body{padding-top:3.5rem}
+.why h2{font-size:1.3rem;margin:0 0 .6rem}.about-me h2{font-size:1.8rem;margin:.4rem 0 .3rem}.page-body .about-body{margin-top:2rem}
+/* Easier to tap and read */
+.card{position:relative}.card a::after{content:"";position:absolute;inset:0}
+footer{font-size:.82rem}.footer-links a{display:inline-block;padding:.6rem .3rem}footer > span{padding:.6rem 0}footer > .footer-links{padding:0}
+.brand small{font-size:.75rem}.card-meta{font-size:.82rem}.lesson dt{font-size:.82rem;letter-spacing:.06em;padding-top:.1rem}.lesson dl{grid-template-columns:7rem 1fr}
+.benefit-tech{font-size:.82rem}.benefit-tech a{display:inline-block;padding:.5rem 0}
+.page-body .status{font-size:.82rem}.page-body .jump{scroll-margin-top:7rem;font-size:.95rem}.page-body .jump a{display:inline-block;padding:.4rem 0}
+.to-topics{margin:1rem 0 0;font-size:.9rem}.to-topics a{display:inline-block;padding:.6rem 0;color:var(--orange);text-decoration:none}
+@media (max-width:520px){.lesson dl{grid-template-columns:1fr}}

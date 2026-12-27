@@ -1,5 +1,5 @@
-# Version 0.2.42
+# Version 0.3.0
 
-The site remains a dependency-free static website. This update adds a video list to the YouTube section of the home page.
+The site remains a dependency-free static website. This update turns the home page into six cards, one per section, and adds Projects, Videos and About pages.
 
 When bumping the version, also update every `?v=` in the page links and the "updated" month in the footer.

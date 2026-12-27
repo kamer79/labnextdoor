@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.3.0 — A front door
+
+- New home page: six picture cards, one for each part of the site. Details show when the mouse is over a card, or on a phone when the card reaches the middle of the screen.
+- New pages for Projects, Videos and About, which used to be long sections on the home page. Old links to those sections still work.
+- The same menu on every page, now with Everyday and My journey in it.
+- Lessons page: a "Back to topics" link after every group, and larger labels.
+- Easier to tap on a phone: a bigger menu button, bigger footer links, and whole project cards that open the project.
+- Lab Doctor is shown as v1.1.2.
+
 ## v0.2.42 — A place for the videos
 
 - YouTube section on the home page, now called "Watch me figure it out": a list of videos with a picture, length and short description, newest first.

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Lab Next Door</title>
+  <meta name="description" content="Lab Doctor, MakerMind, a KlipperScreen controller, ESP32 sensor nodes and more: what is built and running in the lab, and what is on the bench.">
+  <meta name="theme-color" content="#0D1B2A">
+  <link rel="canonical" href="https://kamer79.github.io/labnextdoor/projects/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lab Next Door">
+  <meta property="og:title" content="Projects — Lab Next Door">
+  <meta property="og:description" content="Lab Doctor, MakerMind, a KlipperScreen controller, ESP32 sensor nodes and more: what is built and running in the lab, and what is on the bench.">
+  <meta property="og:url" content="https://kamer79.github.io/labnextdoor/projects/">
+  <meta property="og:image" content="https://kamer79.github.io/labnextdoor/assets/optimized/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Lab Next Door puzzle logo with the tagline Build it. Break it. Fix it. Share it.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/optimized/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/optimized/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css?v=0.3.0">
+  <link rel="stylesheet" href="../css/components.css?v=0.3.0">
+  <link rel="stylesheet" href="../css/responsive.css?v=0.3.0">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="circuitField" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="../" aria-label="Lab Next Door home">
+      <img src="../assets/optimized/lnd-header-logo.webp" alt="" width="44" height="44">
+      <span><strong>LAB NEXT DOOR</strong><small>Still Figuring It Out</small></span>
+    </a>
+    <button class="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">☰</button>
+    <nav id="nav" aria-label="Main navigation"><a href="../everyday/">Everyday</a><a href="../projects/" aria-current="page">Projects</a><a href="../notes/">Lessons</a><a href="../videos/">Videos</a><a href="../journey/">My journey</a><a href="../about/">About</a></nav>
+  </header>
+  <main id="main" class="section section-wrap page-body">
+    <p class="eyebrow">Built here, used here</p>
+    <h1>Projects</h1>
+    <p class="lead">What is running in the lab today, and what is still on the bench.</p>
+      <h2 class="group-title">Built &amp; running</h2>
+      <div class="cards">
+        <article class="card"><span class="tag">Homelab</span><h3>Lab Doctor</h3><p>Watches a Proxmox homelab, explains failures in plain language and alerts your phone. Fixes only with your approval. Free and open source.</p><small class="card-meta">v1.1.2 · open source (MIT)</small><a href="lab-doctor/index.html">See the project</a></article>
+        <article class="card"><span class="tag">Maker tools</span><h3>MakerMind</h3><p>An AI project copilot: capture an idea by voice or text and turn it into a project blueprint.</p><small class="card-meta">v2.0.0</small><a href="makermind/index.html">See the project</a></article>
+        <article class="card"><span class="tag">Maker tools</span><h3>MakerMind NoteAI</h3><p>Offline-first notes with stylus handwriting and meeting recording, transcribed on the device.</p><small class="card-meta">v0.2.0</small><a href="makermind-noteai/index.html">See the project</a></article>
+        <article class="card"><span class="tag">3D Printing</span><h3>KlipperScreen Controller</h3><p>A standalone Raspberry Pi touchscreen that controls the Klipper 3D printer over Wi-Fi.</p><small class="card-meta">working since April 2026</small><a href="klipperscreen-controller/index.html">See the build</a></article>
+      </div>
+      <h2 class="group-title">On the bench</h2>
+      <div class="cards cards-3">
+        <article class="card"><span class="tag">IoT</span><h3>ESP32 Sensor Nodes</h3><p>ESP32 builds from a working Bluetooth proxy to TV ambient lighting, a smart switch and presence and air-quality nodes, mostly ESPHome and Home Assistant.</p><small class="card-meta">Bluetooth proxy running · more on the bench</small><a href="esp32-sensor-node/index.html">See the build</a></article>
+        <article class="card"><span class="tag">Homelab</span><h3>Local AI &amp; Infrastructure</h3><p>A 4-node Proxmox cluster running media, photos, AI chat and Home Assistant, plus local-first AI experiments.</p><small class="card-meta">4-node cluster running</small><a href="local-ai-infrastructure/index.html">See the workflow</a></article>
+        <article class="card"><span class="tag">Smart Home</span><h3>Home Automation</h3><p>Home Assistant at the centre: ESPHome nodes, a Bluetooth proxy, battery and 3D printer alerts, and phone alerts from the lab.</p><small class="card-meta">running · automations growing</small><a href="home-automation/index.html">See the setup</a></article>
+      </div>
+  </main>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.3.0 · updated Dec 2026</span></footer>
+  <script src="../js/navigation.js?v=0.3.0"></script>
+  <script src="../js/circuit-background.js?v=0.3.0"></script>
+</body>
+</html>

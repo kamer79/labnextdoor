@@ -20,9 +20,9 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/optimized/favicon-32.png">
   <link rel="apple-touch-icon" href="../assets/optimized/apple-touch-icon.png">
   <link rel="preload" href="../assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/style.css?v=0.2.42">
-  <link rel="stylesheet" href="../css/components.css?v=0.2.42">
-  <link rel="stylesheet" href="../css/responsive.css?v=0.2.42">
+  <link rel="stylesheet" href="../css/style.css?v=0.3.0">
+  <link rel="stylesheet" href="../css/components.css?v=0.3.0">
+  <link rel="stylesheet" href="../css/responsive.css?v=0.3.0">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -33,14 +33,15 @@
       <img src="../assets/optimized/lnd-header-logo.webp" alt="" width="44" height="44">
       <span><strong>LAB NEXT DOOR</strong><small>Still Figuring It Out</small></span>
     </a>
-    <nav class="page-nav" aria-label="Main navigation"><a href="../#notes">← Back to the lab</a></nav>
+    <button class="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">☰</button>
+    <nav id="nav" aria-label="Main navigation"><a href="../everyday/">Everyday</a><a href="../projects/">Projects</a><a href="../notes/" aria-current="page">Lessons</a><a href="../videos/">Videos</a><a href="../journey/">My journey</a><a href="../about/">About</a></nav>
   </header>
   <main id="main" class="section section-wrap page-body">
     <p class="eyebrow">Lab notes</p>
     <h1>Break it.<br><span class="accent">Lessons learned.</span></h1>
     <p class="lead">Real failures from building the lab — what broke, why, the fix, and what it taught me. New lessons get added each time a problem is solved.</p>
     <span class="status">28 lessons so far</span>
-    <p class="jump"><a href="#networking">Networking (3)</a> · <a href="#linux-ssh">Linux &amp; SSH (4)</a> · <a href="#proxmox">Proxmox (4)</a> · <a href="#alerts-smart-home">Alerts &amp; smart home (2)</a> · <a href="#esp32-electronics">ESP32 &amp; electronics (7)</a> · <a href="#printing-3d">3D printing (5)</a> · <a href="#lab-doctor-dev">Building Lab Doctor (1)</a> · <a href="#apps">Apps (1)</a></p>
+    <p class="jump" id="topics"><a href="#networking">Networking (3)</a> · <a href="#linux-ssh">Linux &amp; SSH (4)</a> · <a href="#proxmox">Proxmox (4)</a> · <a href="#alerts-smart-home">Alerts &amp; smart home (2)</a> · <a href="#esp32-electronics">ESP32 &amp; electronics (7)</a> · <a href="#printing-3d">3D printing (5)</a> · <a href="#lab-doctor-dev">Building Lab Doctor (1)</a> · <a href="#apps">Apps (1)</a></p>
     <h2 class="group-title" id="networking">Networking</h2>
     <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/networking.webp" width="1600" height="900" loading="lazy" alt="Cartoon of the maker scratching his head: small blue packets queue in a traffic jam on a cable highway, orange ones take the wrong exit, and a smiling router says all is fine."></figure>
     <div class="lessons">
@@ -54,6 +55,7 @@
         <dl><dt>What broke</dt><dd>SSH from the PC timed out; ping was slow (40–2000 ms) and lost packets. A traceroute showed a <code>100.x.x.x</code> first hop.</dd><dt>Why</dt><dd>Tailscale was routing local traffic through a subnet router over the internet — even at home.</dd><dt>The fix</dt><dd>In the Tailscale tray icon, untick “Use Tailscale subnets” while at home, and tick it again when away.</dd></dl>
         <p class="lesson-learned"><strong>Lesson:</strong> A VPN can quietly hijack local traffic. A three-hop traceroute shows the real path in seconds.</p></article>
     </div>
+    <p class="to-topics"><a href="#topics">↑ Back to topics</a></p>
     <h2 class="group-title" id="linux-ssh">Linux &amp; SSH</h2>
     <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/linux-ssh.webp" width="1600" height="900" loading="lazy" alt="Cartoon of the maker holding a large glowing key up to a heavy door, while a suspicious padlock still asks for a password."></figure>
     <div class="lessons">
@@ -70,6 +72,7 @@
         <dl><dt>What broke</dt><dd>Lab Doctor stopped running after logging out of the machine.</dd><dt>Why</dt><dd>Linux user services stop at logout by default.</dd><dt>The fix</dt><dd>Enable lingering for that user: <code>loginctl enable-linger &lt;user&gt;</code>.</dd></dl>
         <p class="lesson-learned"><strong>Lesson:</strong> A service that “works when I’m watching” isn’t done. Test it after you log out.</p></article>
     </div>
+    <p class="to-topics"><a href="#topics">↑ Back to topics</a></p>
     <h2 class="group-title" id="proxmox">Proxmox</h2>
     <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/proxmox.webp" width="1600" height="900" loading="lazy" alt="Cartoon of four nervous mini PCs at a round table, tied two votes against two, as a small fifth machine walks in with the deciding vote."></figure>
     <div class="lessons">
@@ -86,6 +89,7 @@
         <dl><dt>What broke</dt><dd>The cluster lost quorum twice on 16 Dec 2026 while new reporter agents ran on every node. At the same moment, the kernel log showed the agents force-killing mount checks that had hung.</dd><dt>Why</dt><dd>Not proven, but the timing matched: monitoring that runs on the nodes can hurt the cluster it watches.</dd><dt>The fix</dt><dd>The reporters were paused. The next version will be lighter (no forced kills, a longer interval) and tested on one node first.</dd></dl>
         <p class="lesson-learned"><strong>Lesson:</strong> Roll out anything new to one node first, and pause the latest change before you start digging.</p></article>
     </div>
+    <p class="to-topics"><a href="#topics">↑ Back to topics</a></p>
     <h2 class="group-title" id="alerts-smart-home">Alerts &amp; smart home</h2>
     <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/alerts-smart-home.webp" width="1600" height="900" loading="lazy" alt="Cartoon of the maker asleep beside a silent phone, while a worried alarm bell is stuck in a cloud outside the window."></figure>
     <div class="lessons">
@@ -100,6 +104,7 @@
         <p class="lesson-learned"><strong>Lesson:</strong> Sometimes a long wire is smarter than a battery. Solve the real household problem first, and keep a manual way to act when the smart part fails.</p>
         <p class="lesson-source">Told in the <a href="https://www.youtube.com/watch?v=vRmeLGDpkKg&amp;t=210s" target="_blank" rel="noopener">BEITech podcast, from 3:30 ↗</a> (in Arabic)</p></article>
     </div>
+    <p class="to-topics"><a href="#topics">↑ Back to topics</a></p>
     <h2 class="group-title" id="esp32-electronics">ESP32 &amp; electronics</h2>
     <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/esp32-electronics.webp" width="1600" height="900" loading="lazy" alt="Cartoon of the surprised maker holding a smoking development board wired to a power supply, with a large orange lightning bolt above the workbench."></figure>
     <div class="lessons">
@@ -125,6 +130,7 @@
         <dl><dt>The problem</dt><dd>Signals from 5 V parts can damage the board’s 3.3 V inputs.</dd><dt>The fix</dt><dd>Use a voltage divider to bring the signal down to 3.3 V.</dd></dl>
         <p class="lesson-learned"><strong>Lesson:</strong> Check the voltage of every signal before you connect it.</p></article>
     </div>
+    <p class="to-topics"><a href="#topics">↑ Back to topics</a></p>
     <h2 class="group-title" id="printing-3d">3D printing</h2>
     <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/printing-3d.webp" width="1600" height="900" loading="lazy" alt="Cartoon of the maker warming a frozen, shivering touchscreen with a hair dryer, next to a 3D printer, while a tired power adapter sits under the table."></figure>
     <div class="lessons">
@@ -144,6 +150,7 @@
         <dl><dt>The problem</dt><dd>KlipperScreen failed to connect, or showed protocol and timeout errors.</dd><dt>The fix</dt><dd>Check the chain in order: Moonraker is reachable, the printer’s config files are accessible, fan and LED macros are set up in Fluidd, and the printer’s network address hasn’t changed.</dd></dl>
         <p class="lesson-learned"><strong>Lesson:</strong> Work through the connection chain step by step instead of reinstalling.</p></article>
     </div>
+    <p class="to-topics"><a href="#topics">↑ Back to topics</a></p>
     <h2 class="group-title" id="lab-doctor-dev">Building Lab Doctor</h2>
     <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/lab-doctor-dev.webp" width="1600" height="900" loading="lazy" alt="Cartoon of the maker pressing a big orange reload button, while a padlock bouncer keeps a small server with a stethoscope out of a browser window."></figure>
     <div class="lessons">
@@ -153,6 +160,7 @@
         <dt>The fix</dt><dd>After a few seconds the tab now says <strong>“This tab can’t reach Lab Doctor”</strong>, explains why and offers <strong>Reload page</strong>. After an update it reloads by itself. Installing the Lab Doctor certificate authority once per device avoids the problem entirely.</dd></dl>
         <p class="lesson-learned"><strong>Lesson:</strong> A certificate change is a breaking change for every browser that clicked “Proceed.” And never retry silently forever: say what’s wrong and offer the one action that fixes it.</p></article>
     </div>
+    <p class="to-topics"><a href="#topics">↑ Back to topics</a></p>
     <h2 class="group-title" id="apps">Apps</h2>
     <figure class="page-banner lesson-banner"><img src="../assets/images/lessons/apps.webp" width="1600" height="900" loading="lazy" alt="Cartoon of the maker with a coffee, watching a sweating smartphone struggle to lift a heavy glowing AI brain."></figure>
     <div class="lessons">
@@ -160,8 +168,10 @@
         <dl><dt>What broke</dt><dd>MakerMind’s built-in AI model, which ran inside the browser, was slow and gave poor results on mobile.</dd><dt>Why</dt><dd>A small model running inside a phone’s browser isn’t strong enough for useful project plans.</dd><dt>The fix</dt><dd>It was removed and replaced with a choice of online AI engines, including free options that need no account.</dd></dl>
         <p class="lesson-learned"><strong>Lesson:</strong> Test on the real device early. What works on a desktop can be unusable on a phone.</p></article>
     </div>
+    <p class="to-topics"><a href="#topics">↑ Back to topics</a></p>
   </main>
-  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.2.42 · updated Dec 2026</span></footer>
-  <script src="../js/circuit-background.js?v=0.2.42"></script>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.3.0 · updated Dec 2026</span></footer>
+  <script src="../js/navigation.js?v=0.3.0"></script>
+  <script src="../js/circuit-background.js?v=0.3.0"></script>
 </body>
 </html>
