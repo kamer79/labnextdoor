@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.4 — The circuit button shows for everyone
+
+- Visitors whose device asks for reduced motion (for example Windows with animation effects off) now still see "Play with the circuit". The circuit starts still, the panel explains why, and pressing Play turns the moving current on. Before, the button was hidden and the site could look broken.
+
 ## v0.3.3 — How Lab Doctor and MakerMind work
 
 - Projects page: a new "How they work" part with a live map of each app's code. Tap a box to follow what it connects to, or open the map full screen to see what each part does and where it is in the source. The maps load only when you scroll to them, and each one can open full screen.

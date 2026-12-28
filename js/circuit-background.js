@@ -7,6 +7,9 @@
   const ctx = canvas && canvas.getContext('2d');
   if (!ctx) return;
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // With reduced motion the circuit starts still; the visitor can still press Play.
+  let still = reduceMotion;
+  let running = false;
 
   const rnd = (a, b) => a + Math.random() * (b - a);
   const ri = (a, b) => Math.floor(rnd(a, b + 1));
@@ -295,7 +298,7 @@
 
     pulses = [];
     syncPulses(true);
-    if (reduceMotion) draw(0);
+    if (still) draw(0);
   }
 
   // ---------- current ----------
@@ -366,7 +369,7 @@
     if (!layer) return;
     ctx.clearRect(0, 0, W, H);
     ctx.drawImage(layer, 0, 0, W, H);
-    if (reduceMotion) return;
+    if (still) return;
     for (const p of pulses) {
       if (p.wait > 0) { p.wait -= dt; continue; }
       p.d += p.v * settings.speed * dt;
@@ -415,7 +418,7 @@
     return best;
   }
   addEventListener('pointerdown', event => {
-    if (reduceMotion || event.button > 0 || event.target.closest('a,button,input,label,select,textarea,header,footer,article,figure,pre,p,h1,h2,h3,h4,li,dt,dd,img,.circuit-play')) return;
+    if (still || event.button > 0 || event.target.closest('a,button,input,label,select,textarea,header,footer,article,figure,pre,p,h1,h2,h3,h4,li,dt,dd,img,.circuit-play')) return;
     let best = null;
     for (const route of routes) {
       if (route.hidden) continue;
@@ -427,11 +430,18 @@
     pulses.push({ route: best.route, d: best.d, v: 170, trail: 50, wait: 0, oneShot: true });
   }, { passive: true });
 
+  function start() {
+    if (running) return;
+    running = true;
+    last = 0;
+    requestAnimationFrame(frame);
+  }
+
   // ---------- "Play with the circuit" controls ----------
-  if (!reduceMotion) {
+  {
     // The hero hint only shows when tapping really works (no reduced motion).
     const hint = document.querySelector('[data-hint]');
-    if (hint) {
+    if (hint && !reduceMotion) {
       if (matchMedia('(hover: none)').matches) hint.textContent = 'Tap a wire in the background to send current along it.';
       hint.hidden = false;
     }
@@ -441,6 +451,7 @@
       <div class="circuit-panel" id="circuitPanel" hidden>
         <p class="circuit-panel-title">Play with the circuit</p>
         <p class="circuit-panel-note">Tap or click a wire to send current along it.</p>
+        ${reduceMotion ? '<p class="circuit-panel-note" id="circuitStill">Your device asks for less motion, so the circuit starts still. Press Play to turn it on.</p>' : ''}
         <label>Current <input type="range" id="circuitCount" min="0" max="30" step="1"></label>
         <label>Speed <input type="range" id="circuitSpeed" min="0.3" max="2.5" step="0.1"></label>
         <div class="circuit-panel-actions">
@@ -461,6 +472,7 @@
     const pause = play.querySelector('#circuitPause');
     const showValues = () => { count.value = settings.count; speed.value = settings.speed; };
     showValues();
+    if (still) pause.textContent = 'Play';
     toggle.addEventListener('click', () => {
       const open = panel.hidden;
       panel.hidden = !open;
@@ -471,7 +483,16 @@
     });
     count.addEventListener('input', () => { settings.count = +count.value; syncPulses(false); save(); });
     speed.addEventListener('input', () => { settings.speed = +speed.value; save(); });
-    pause.addEventListener('click', () => { paused = !paused; pause.textContent = paused ? 'Play' : 'Pause'; });
+    pause.addEventListener('click', () => {
+      if (still) {
+        still = false;
+        paused = false;
+        const note = play.querySelector('#circuitStill');
+        if (note) note.remove();
+        start();
+      } else paused = !paused;
+      pause.textContent = paused ? 'Play' : 'Pause';
+    });
     play.querySelector('#circuitNew').addEventListener('click', build);
     play.querySelector('#circuitReset').addEventListener('click', () => {
       Object.assign(settings, DEFAULTS);
@@ -491,5 +512,5 @@
   document.addEventListener('visibilitychange', () => { last = 0; });
 
   (document.fonts ? document.fonts.ready : Promise.resolve()).then(build);
-  if (!reduceMotion) requestAnimationFrame(frame);
+  if (!still) start();
 })();
