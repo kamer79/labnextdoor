@@ -137,7 +137,8 @@ body:not(:has(.hero)) #circuitField{opacity:.55}
 /* Reading text never sits straight on the circuit. */
 .about-body > div:first-child{padding:1.6rem;border:1px solid var(--line);border-radius:12px;background:rgba(17,36,59,.86)}
 .page-body > .lead,.page-body > .jump{position:relative}
-.page-body > .lead::before,.page-body > .jump::before{content:"";position:absolute;inset:-1.4rem -2.2rem;z-index:-1;pointer-events:none;background:radial-gradient(farthest-side,rgba(13,27,42,.92) 60%,rgba(13,27,42,0))}
+.maps-lead{position:relative;z-index:0}
+.maps-lead::before,.page-body > .lead::before,.page-body > .jump::before{content:"";position:absolute;inset:-1.4rem -2.2rem;z-index:-1;pointer-events:none;background:radial-gradient(farthest-side,rgba(13,27,42,.92) 60%,rgba(13,27,42,0))}
 .lesson-banner{margin:0 0 1rem}
 /* v0.2.37 — the soft patches behind intro text must not widen the page on small screens */
 @media (max-width:800px){main{overflow-x:clip}}

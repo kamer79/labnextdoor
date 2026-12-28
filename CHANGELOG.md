@@ -1,5 +1,11 @@
 # Lab Next Door Website — Version History
 
+## v0.3.5 — Map details are back
+
+- Correction to v0.3.4: "Open full screen" under the Lab Doctor and MakerMind maps opens the full view again, so clicking a box shows what that part does and where it is in the source, as the Projects page promises.
+- The diagram tool's own feedback menu (with the tool maker's contact address) is now hidden on both maps.
+- The line above the maps on the Projects page sits on a soft dark patch, so the circuit no longer runs through the words.
+
 ## v0.3.4 — The circuit button shows for everyone
 
 - Visitors whose device asks for reduced motion (for example Windows with animation effects off) now still see "Play with the circuit". The circuit starts still, the panel explains why, and pressing Play turns the moving current on. Before, the button was hidden and the site could look broken.
