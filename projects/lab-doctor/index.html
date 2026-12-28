@@ -20,9 +20,9 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/optimized/favicon-32.png">
   <link rel="apple-touch-icon" href="../../assets/optimized/apple-touch-icon.png">
   <link rel="preload" href="../../assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../css/style.css?v=0.3.2">
-  <link rel="stylesheet" href="../../css/components.css?v=0.3.2">
-  <link rel="stylesheet" href="../../css/responsive.css?v=0.3.2">
+  <link rel="stylesheet" href="../../css/style.css?v=0.3.3">
+  <link rel="stylesheet" href="../../css/components.css?v=0.3.3">
+  <link rel="stylesheet" href="../../css/responsive.css?v=0.3.3">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -41,7 +41,7 @@
     <p class="eyebrow">Homelab</p>
     <h1>Lab Doctor</h1>
     <p class="lead">A troubleshooting tool for a Proxmox homelab. It spots known failures, explains them in plain language with the known fix, and alerts your phone. Free and open source since v1.0.</p>
-    <span class="status">v1.1.2 · open source (MIT) · running in the lab</span>
+    <span class="status">v1.2.0 · open source (MIT) · running in the lab</span>
     <figure class="page-banner"><img src="../../assets/images/lab-doctor.webp" width="1600" height="900" alt="Cartoon illustration: a doctor listens to a smiling home server with a glowing stethoscope while a heartbeat line glows behind it and a phone on the desk shows an alert bell"></figure>
     <section class="feature release"><h2>New in Lab Doctor 1.1</h2><p>Released on 27 December 2026, five days after the first public version. It’s still free and open source under the MIT license.</p><ul><li><strong>It checks its own machine too:</strong> updates waiting (security fixes first), a restart still needed, and whether automatic security updates are on. It only looks, and tells you how to do each one yourself</li><li><strong>It can sit on your phone like an app:</strong> its own icon and no browser bar. The phone has to trust Lab Doctor’s certificate first, and that file now downloads properly on Android</li><li><strong>Clearer problem cards:</strong> when a node goes down, apps that Lab Doctor knows only by name now show under that node’s problem too</li><li><strong>Fewer, plainer Telegram messages:</strong> the message that proves the audit log hasn’t been changed now normally comes once a week instead of every day, with a <strong>Check now</strong> link</li></ul><p>Already using it? Update from Lab Doctor’s own page: it shows what changed first, and you can roll back.</p><div class="actions"><a class="btn primary" href="https://github.com/kamer79/lab-doctor" target="_blank" rel="noopener">View on GitHub ↗</a><a class="btn ghost" href="https://github.com/kamer79/lab-doctor/blob/main/INSTALL.md" target="_blank" rel="noopener">Step-by-step install guide ↗</a></div></section>
     <section class="feature"><h2>What it looks like</h2><p>Screenshots from a demo lab with made-up nodes and apps.</p><figure class="shot"><img src="../../assets/images/ld-overview.webp" width="1400" height="653" loading="lazy" alt="Lab Doctor overview page: the status says All good, with tiles for Cluster and nodes, Storage and backups and Services all OK, and nothing needing attention"><figcaption>Everything healthy: one glance at the overview.</figcaption></figure><figure class="shot"><img src="../../assets/images/ld-root-cause.webp" width="1400" height="795" loading="lazy" alt="Lab Doctor showing a critical problem: Node pve1 is offline, affecting 9 apps, with the likely cause (power cut, crash or network cable) and the known fix"><figcaption>One node down: the 9 apps it took with it show as one problem, with the likely cause and the known fix.</figcaption></figure></section>
@@ -56,8 +56,8 @@
     <section class="feature"><h2>What’s next</h2><ul><li>Performance charts for each node and guest, from the history Proxmox already keeps</li><li>Update guides for each app, and help with updates: a snapshot first, and one click to go back if the app doesn’t answer</li><li>A catalog of known apps and a library of known failures that the community can extend</li><li>The built-in AI, judged on real incidents before it is called ready: diagnosis stays rule-based, and the AI explains but never invents a fix</li><li>More one-click fixes, such as restarting an app that stopped answering</li><li>A Windows laptop app for when the whole lab is down</li><li>The <a href="../esp32-sensor-node/index.html">ESP32 Sentinel</a> add-on: a small board on its own power that watches Lab Doctor itself, shows the lab’s state on a rack screen and sounds a local alarm when the network is down</li></ul><p>Ideas, bug reports and stories of what Lab Doctor caught in your lab are welcome on <a href="https://github.com/kamer79/lab-doctor/issues" target="_blank" rel="noopener">GitHub</a>.</p></section>
     <section class="feature"><h2>What went wrong</h2><p>Real incidents from building it, including the update that locked a browser tab out of its own app, are on the <a href="../../notes/index.html#lab-doctor-dev">Lessons learned</a> page. The full list is in the project’s <a href="https://github.com/kamer79/lab-doctor/blob/main/LESSONS-LEARNED.md" target="_blank" rel="noopener">LESSONS-LEARNED.md</a>.</p></section>
   </main>
-  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.3.2 · updated Dec 2026</span></footer>
-  <script src="../../js/navigation.js?v=0.3.2"></script>
-  <script src="../../js/circuit-background.js?v=0.3.2"></script>
+  <footer><span>© Lab Next Door</span><span>Still Figuring It Out.</span><span class="footer-links"><a href="https://www.youtube.com/@Lab.Nextdoor" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61589834021673" target="_blank" rel="noopener">Facebook</a></span><span>v0.3.3 · updated Dec 2026</span></footer>
+  <script src="../../js/navigation.js?v=0.3.3"></script>
+  <script src="../../js/circuit-background.js?v=0.3.3"></script>
 </body>
 </html>

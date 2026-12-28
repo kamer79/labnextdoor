@@ -1,5 +1,10 @@
 # Lab Next Door Website — Version History
 
+## v0.3.3 — How Lab Doctor and MakerMind work
+
+- Projects page: a new "How they work" part with a live map of each app's code. Tap a box to follow what it connects to, or open the map full screen to see what each part does and where it is in the source. The maps load only when you scroll to them, and each one can open full screen.
+- Lab Doctor is shown as v1.2.0.
+
 ## v0.3.2 — A picture for every benefit
 
 - "What a home lab can do for you": each of the eight cards now has its own cartoon, drawn in Penpot, in place of the small icon.

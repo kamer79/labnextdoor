@@ -190,3 +190,11 @@ footer{font-size:.82rem}.footer-links a{display:inline-block;padding:.6rem .3rem
 
 /* v0.3.2: pictures on the everyday cards */
 .benefit{overflow:hidden}.benefit>img{display:block;width:calc(100% + 2.8rem);max-width:none;height:auto;margin:-1.4rem -1.4rem 0}
+.maps-lead{color:#b5c1ce;margin:-.4rem 0 1rem;max-width:75ch}
+.maps{display:grid;grid-template-columns:minmax(0,1fr);gap:1.6rem}
+.map{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:rgba(17,36,59,.86);display:flex;flex-direction:column}
+.map figcaption{flex:1;padding:1rem 1.2rem .8rem;display:flex;flex-direction:column;gap:.25rem}.map figcaption span{color:#b5c1ce;font-size:.9rem}
+.map iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--mid)}
+.map a{padding:.7rem 1.2rem;color:var(--orange);font-weight:700;text-decoration:none}.map a span{display:inline-block;transition:transform .2s ease}.map a:hover span{transform:translate(3px,-3px)}
+@media (max-width:700px){.map iframe{aspect-ratio:4/3}}
+@media (prefers-reduced-motion: reduce){.map a span{transition:none}}
