@@ -3,6 +3,7 @@
 ## v0.3.4 — The circuit button shows for everyone
 
 - Visitors whose device asks for reduced motion (for example Windows with animation effects off) now still see "Play with the circuit". The circuit starts still, the panel explains why, and pressing Play turns the moving current on. Before, the button was hidden and the site could look broken.
+- The "Open full screen" links under the Lab Doctor and MakerMind maps now open the clean dark view, the same one shown on the Projects page, without the diagram tool's own buttons and feedback menu.
 
 ## v0.3.3 — How Lab Doctor and MakerMind work
 
