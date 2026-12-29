@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.3.6 — Meet Dr. Lab, the video
+
+- Videos page: the new film about Lab Doctor is on top of the list. Nine apps stop working, and one cause explains them all.
+- Home page: the Videos card names the new film as the newest one.
+
 ## v0.3.5 — Map details are back
 
 - Correction to v0.3.4: "Open full screen" under the Lab Doctor and MakerMind maps opens the full view again, so clicking a box shows what that part does and where it is in the source, as the Projects page promises.
