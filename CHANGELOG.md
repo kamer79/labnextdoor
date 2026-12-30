@@ -1,5 +1,9 @@
 # Lab Next Door Website — Version History
 
+## v0.3.7 — MakerMind plans anything
+
+- MakerMind page and card: now v2.4.0, for any kind of plan (events, travel, shopping, home repairs, learning), with Investigate and a clear note about what is sent to the AI.
+
 ## v0.3.6 — Meet Dr. Lab, the video
 
 - Videos page: the new film about Lab Doctor is on top of the list. Nine apps stop working, and one cause explains them all.
