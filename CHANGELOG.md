@@ -1,5 +1,10 @@
 # Lab Next Door Website — Version History
 
+## v0.3.9 — Meet MakerMind, the video
+
+- Videos page: the new film about MakerMind is on top of the list. A drawer full of parts became an app that turns ideas into plans.
+- Home page: the Videos card names the new film as the newest one.
+
 ## v0.3.8 — MakerMind keeps answers from other AI apps
 
 - MakerMind page and card: now v2.5.0, with "Paste an answer".
