@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.8 — MakerMind keeps answers from other AI apps
+
+- MakerMind page and card: now v2.5.0, with "Paste an answer".
+
 ## v0.3.7 — MakerMind plans anything
 
 - MakerMind page and card: now v2.4.0, for any kind of plan (events, travel, shopping, home repairs, learning), with Investigate and a clear note about what is sent to the AI.
