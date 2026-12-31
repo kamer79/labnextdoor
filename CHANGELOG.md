@@ -1,5 +1,10 @@
 # Lab Next Door Website — Version History
 
+## v0.3.11 — The puppy gets a neck
+
+- My journey page: the walking puppy in the banner and in the "stronger home" chapter is redrawn, so its head now joins its body.
+- The same picture is updated on the home page card and in the preview shown when the page is shared.
+
 ## v0.3.10 — Say hello
 
 - About page: a new "Say hello" part with an email address for questions and ideas.
