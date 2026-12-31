@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.10 — Say hello
+
+- About page: a new "Say hello" part with an email address for questions and ideas.
+
 ## v0.3.9 — Meet MakerMind, the video
 
 - Videos page: the new film about MakerMind is on top of the list. A drawer full of parts became an app that turns ideas into plans.
