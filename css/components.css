@@ -199,3 +199,6 @@ footer{font-size:.82rem}.footer-links a{display:inline-block;padding:.6rem .3rem
 .map a{padding:.7rem 1.2rem;color:var(--orange);font-weight:700;text-decoration:none}.map a span{display:inline-block;transition:transform .2s ease}.map a:hover span{transform:translate(3px,-3px)}
 @media (max-width:700px){.map iframe{aspect-ratio:4/3}}
 @media (prefers-reduced-motion: reduce){.map a span{transition:none}}
+
+/* say hello on the about page */
+.say-hello .btn{max-width:100%;overflow-wrap:anywhere;text-align:center}
